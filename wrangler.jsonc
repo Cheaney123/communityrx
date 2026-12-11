@@ -1,0 +1,6 @@
+{
+  "name": "communityrx",
+  "compatibility_date": "2026-12-08",
+  "observability": { "enabled": true },
+  "assets": { "directory": "." }
+}
