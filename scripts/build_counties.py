@@ -258,10 +258,8 @@ CSS = '''  /* COUNTY-CSS-START */
 if '/* COUNTY-CSS-START */' in s:
     a = s.index('  /* COUNTY-CSS-START */')
     b = s.index('/* COUNTY-CSS-END */') + len('/* COUNTY-CSS-END */\n')
-else:  # first run: replace the original county CSS block
-    a = s.index('  /* County')
-    b = s.index('  @media print{.utility')
-    b = s.index('\n', b) + 1
+else:
+    raise SystemExit('COUNTY-CSS markers missing from index.html; not touching the styles.')
 s = s[:a] + CSS + s[b:]
 
 JS = '''<script>
