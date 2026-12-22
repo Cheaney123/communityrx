@@ -9,3 +9,18 @@ with food, rides, energy bills, older adult services and emotional health.
 - Hosted on Cloudflare Pages
 
 Phone numbers were checked in December 2026. Recheck them before each newsletter.
+
+## County resources (23 counties)
+
+County and statewide lists come from the staff SDOH resources app
+(github.com/Cheaney123/SDOHresources). Only patient-facing fields are shown:
+the plain-language summary, phone numbers and links. Staff fields (referral
+steps, notes, Z-codes, verification flags) are never published here.
+
+To refresh after the SDOH app's data changes:
+
+1. Copy `data/resources.json` from SDOHresources to `data/sdoh_resources.json` here.
+2. Run `python3 scripts/build_counties.py`.
+3. Commit and push. Cloudflare redeploys automatically.
+
+Each county has its own link for QR codes, for example `/#yolo` or `/#santa-barbara`.
