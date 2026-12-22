@@ -18,6 +18,13 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / 'data' / 'sdoh_resources.json').read_text())
 PAGE = ROOT / 'index.html'
 
+# Counties added here before they reach the staff app (see data/extra_counties.json).
+EXTRA = ROOT / 'data' / 'extra_counties.json'
+if EXTRA.exists():
+    extra = json.loads(EXTRA.read_text())['county']
+    have = {r['county'] for r in DATA['county']}
+    DATA['county'] += [r for r in extra if r['county'] not in have]
+
 # Patient-facing group names, in the order patients see them.
 GROUPS = [
     ('Aging & caregiver info (AAA)', 'Services for older adults'),
