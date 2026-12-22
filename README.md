@@ -24,3 +24,11 @@ To refresh after the SDOH app's data changes:
 3. Commit and push. Cloudflare redeploys automatically.
 
 Each county has its own link for QR codes, for example `/#yolo` or `/#santa-barbara`.
+
+## Checking the information (every 2 days)
+
+1. **Data check:** `python3 scripts/check_data.py` (offline: phone buttons match the text, links are https, no staff wording).
+2. **Link check:** GitHub Actions runs `scripts/linkcheck.py` every 2 days and saves the report to the `reports` branch (`link-report.md`).
+3. **Source check:** a scheduled Claude task re-confirms each phone number and program against the agency's own website.
+
+Nothing changes on the live site until Catherine confirms the proposed updates.

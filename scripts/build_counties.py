@@ -147,8 +147,20 @@ def link_items(links):
     return out
 
 
+def all_buttons(r):
+    """Phone-field buttons, plus any number the patient summary mentions."""
+    out = phone_buttons(r.get('phone', ''))
+    have = {h.split(',')[0] for _, h in out}
+    for pm in PHONE_RE.finditer(r.get('summary', '')):
+        a, b, c, ext = pm.groups()
+        if f'tel:+1{a}{b}{c}' not in have:
+            out.append((f'Call {a}-{b}-{c}' + (f' ext. {ext}' if ext else ''), tel(a, b, c, ext)))
+            have.add(f'tel:+1{a}{b}{c}')
+    return out
+
+
 def card(r):
-    acts = ''.join(f'<a class="act" href="{esc(h)}">{esc(t)}</a>' for t, h in phone_buttons(r.get('phone', '')))
+    acts = ''.join(f'<a class="act" href="{esc(h)}">{esc(t)}</a>' for t, h in all_buttons(r))
     acts += ''.join(f'<a class="act web" href="{esc(u)}" target="_blank" rel="noopener">'
                     f'{esc("Visit website" if t.strip().lower() == r["name"].strip().lower() else t)}</a>'
                     for t, u in link_items(r.get('links', [])))
