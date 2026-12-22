@@ -43,7 +43,7 @@ STATE = [
     ('Help finding any service', ['s16', 's7']),
     ('Medicare and coverage', ['s8', 's10', 's18', 's30', 's19']),
     ('Medicine costs', ['s9']),
-    ('Food benefits', ['s17']),
+    ('Food and meals', ['s35', 's17']),
     ('Bills and phone service', ['s22', 's12', 's13', 's14']),
     ('Someone to talk to', ['s6', 's23', 's21']),
     ('Support for caregivers', ['s31', 's32', 's24']),
