@@ -1,0 +1,3783 @@
+{
+ "date": "2026-12-25",
+ "counts": {
+  "BROKEN": 1,
+  "MANUAL": 2,
+  "MOVED": 1,
+  "CONFIRMED": 20,
+  "OK": 178
+ },
+ "links": [
+  {
+   "url": "https://www.cset.org/energy-assistance",
+   "status": "BROKEN",
+   "code": 404,
+   "final": "https://www.cset.org/energy-assistance",
+   "title": "Community Services Employment Training (CSET)",
+   "why": "HTTP 404",
+   "uses": 1,
+   "resources": [
+    "Tulare: CSET Energy Bill Help"
+   ],
+   "ids": [
+    "tul8"
+   ]
+  },
+  {
+   "url": "https://tchhsa.org/eng/mental-health/",
+   "status": "MANUAL",
+   "code": 403,
+   "final": "https://tchhsa.org/eng/mental-health/",
+   "title": "Just a moment...",
+   "why": "site blocks automated checks",
+   "uses": 1,
+   "resources": [
+    "Tulare: Tulare County Behavioral Health"
+   ],
+   "ids": [
+    "tul10"
+   ]
+  },
+  {
+   "url": "https://www.californialifeline.com",
+   "status": "MANUAL",
+   "code": 403,
+   "final": "https://www.californialifeline.com/",
+   "title": "Attention Required! | Cloudflare",
+   "why": "site blocks automated checks",
+   "uses": 1,
+   "resources": [
+    "Statewide: California LifeLine"
+   ],
+   "ids": [
+    "s14"
+   ]
+  },
+  {
+   "url": "https://sonomacounty.ca.gov/Human-Services/Adult-and-Aging/Care-Management/Multipurpose-Senior-Services-Program",
+   "status": "MOVED",
+   "code": 200,
+   "final": "https://sonomacounty.gov/health-and-human-services/human-services/older-adults-people-with-disabilities/care-management-for-seniors/multipurpose-senior-services-program",
+   "title": "Multipurpose Senior Services Program | Adult and Aging Division | Human Services Department",
+   "why": "redirects to another website",
+   "uses": 1,
+   "resources": [
+    "Sonoma: Sonoma County Area Agency on Aging"
+   ],
+   "ids": [
+    "c175"
+   ]
+  },
+  {
+   "url": "https://bhsd.santaclaracounty.gov",
+   "status": "CONFIRMED",
+   "code": 403,
+   "final": "https://bhsd.santaclaracounty.gov/",
+   "title": "Attention Required! | Cloudflare",
+   "why": "blocks automated checks; confirmed by hand 2026-12-22",
+   "uses": 1,
+   "resources": [
+    "Santa Clara: Santa Clara County Behavioral Health Services Call Center"
+   ],
+   "ids": [
+    "c152"
+   ]
+  },
+  {
+   "url": "https://cottagehealth.org/services/rehabilitation/caregiver-services",
+   "status": "CONFIRMED",
+   "code": 403,
+   "final": "https://www.cottagehealth.org/services/rehabilitation/caregiver-services",
+   "title": "Access Denied",
+   "why": "blocks automated checks; confirmed by hand 2026-11-21",
+   "uses": 1,
+   "resources": [
+    "Santa Barbara: Coast Caregiver Resource Center"
+   ],
+   "ids": [
+    "c143"
+   ]
+  },
+  {
+   "url": "https://foodbankedc.org",
+   "status": "CONFIRMED",
+   "code": null,
+   "final": "https://foodbankedc.org",
+   "title": "",
+   "why": "blocks automated checks; confirmed by hand 2026-11-21",
+   "uses": 2,
+   "resources": [
+    "El Dorado: Food Bank of El Dorado County"
+   ],
+   "ids": [
+    "c39"
+   ]
+  },
+  {
+   "url": "https://hhs.marincounty.gov/services/get-home-supportive-services",
+   "status": "CONFIRMED",
+   "code": 403,
+   "final": "https://hhs.marincounty.gov/services/get-home-supportive-services",
+   "title": "Just a moment...",
+   "why": "blocks automated checks; confirmed by hand 2026-11-21",
+   "uses": 1,
+   "resources": [
+    "Marin: Marin County In-Home Supportive Services (IHSS)"
+   ],
+   "ids": [
+    "c62"
+   ]
+  },
+  {
+   "url": "https://hhs.marincounty.gov/services/get-meals-home-or-community-nutrition-programs-older-adults",
+   "status": "CONFIRMED",
+   "code": 403,
+   "final": "https://hhs.marincounty.gov/services/get-meals-home-or-community-nutrition-programs-older-adults",
+   "title": "Just a moment...",
+   "why": "blocks automated checks; confirmed by hand 2026-12-22",
+   "uses": 2,
+   "resources": [
+    "Marin: Marin County Meals on Wheels"
+   ],
+   "ids": [
+    "c223"
+   ]
+  },
+  {
+   "url": "https://placer.ca.gov/2339/In-Home-Supportive-Services-IHSS",
+   "status": "CONFIRMED",
+   "code": 403,
+   "final": "https://www.placer.ca.gov/2339/In-Home-Supportive-Services-IHSS",
+   "title": "Attention Required! | Cloudflare",
+   "why": "blocks automated checks; confirmed by hand 2026-11-21",
+   "uses": 1,
+   "resources": [
+    "Placer: Placer County In-Home Supportive Services (IHSS)"
+   ],
+   "ids": [
+    "c87"
+   ]
+  },
+  {
+   "url": "https://placercountytransit.com/dial-a-ride",
+   "status": "CONFIRMED",
+   "code": 403,
+   "final": "https://placercountytransit.com/dial-a-ride",
+   "title": "Just a moment...",
+   "why": "blocks automated checks; confirmed by hand 2026-11-21",
+   "uses": 2,
+   "resources": [
+    "Placer: South Placer Transit Information Center"
+   ],
+   "ids": [
+    "c83"
+   ]
+  },
+  {
+   "url": "https://scmetro.org/rider-info/paracruz",
+   "status": "CONFIRMED",
+   "code": null,
+   "final": "https://scmetro.org/rider-info/paracruz",
+   "title": "",
+   "why": "blocks automated checks; confirmed by hand 2026-12-22",
+   "uses": 2,
+   "resources": [
+    "Santa Cruz: Santa Cruz METRO ParaCruz"
+   ],
+   "ids": [
+    "c161"
+   ]
+  },
+  {
+   "url": "https://spectrumcs.org",
+   "status": "CONFIRMED",
+   "code": null,
+   "final": "https://spectrumcs.org",
+   "title": "",
+   "why": "blocks automated checks; confirmed by hand 2026-11-21",
+   "uses": 1,
+   "resources": [
+    "Alameda: Spectrum Community Services"
+   ],
+   "ids": [
+    "c5"
+   ]
+  },
+  {
+   "url": "https://ssa.santaclaracounty.gov/supportive-services/in-home-supportive-services",
+   "status": "CONFIRMED",
+   "code": 403,
+   "final": "https://ssa.santaclaracounty.gov/supportive-services/in-home-supportive-services",
+   "title": "Attention Required! | Cloudflare",
+   "why": "blocks automated checks; confirmed by hand 2026-12-22",
+   "uses": 1,
+   "resources": [
+    "Santa Clara: Santa Clara County In-Home Supportive Services (IHSS)"
+   ],
+   "ids": [
+    "c153"
+   ]
+  },
+  {
+   "url": "https://www.amadorcounty.gov/services/social-services/in-home-supportive-services",
+   "status": "CONFIRMED",
+   "code": 403,
+   "final": "https://www.amadorcounty.gov/services/social-services/in-home-supportive-services",
+   "title": "Access Denied",
+   "why": "blocks automated checks; confirmed by hand 2026-11-21",
+   "uses": 1,
+   "resources": [
+    "Amador: Amador County In-Home Supportive Services (IHSS)"
+   ],
+   "ids": [
+    "c18"
+   ]
+  },
+  {
+   "url": "https://www.amadorseniorcenter.org/programs-services/home-delivered-meals/",
+   "status": "CONFIRMED",
+   "code": null,
+   "final": "https://www.amadorseniorcenter.org/programs-services/home-delivered-meals/",
+   "title": "",
+   "why": "blocks automated checks; confirmed by hand 2026-12-22",
+   "uses": 2,
+   "resources": [
+    "Amador: Amador Senior Center Meals on Wheels"
+   ],
+   "ids": [
+    "c218"
+   ]
+  },
+  {
+   "url": "https://www.cchealth.org/home/showpublisheddocument/32259/639126368135470000",
+   "status": "CONFIRMED",
+   "code": 403,
+   "final": "https://www.cchealth.org/home/showpublisheddocument/32259/639126368135470000",
+   "title": "Access Denied",
+   "why": "blocks automated checks; confirmed by hand 2026-11-21",
+   "uses": 1,
+   "resources": [
+    "Contra Costa: Project Open Hand"
+   ],
+   "ids": [
+    "c29"
+   ]
+  },
+  {
+   "url": "https://www.countyofmerced.com/1492/Nutrition",
+   "status": "CONFIRMED",
+   "code": 403,
+   "final": "https://www.countyofmerced.com/1492/Nutrition",
+   "title": "Attention Required! | Cloudflare",
+   "why": "blocks automated checks; confirmed by hand 2026-12-22",
+   "uses": 2,
+   "resources": [
+    "Merced: Merced County Home-Delivered Meals"
+   ],
+   "ids": [
+    "c224"
+   ]
+  },
+  {
+   "url": "https://www.csd.ca.gov/Pages/Assistance-PayingMyEnergyBills.aspx",
+   "status": "CONFIRMED",
+   "code": null,
+   "final": "https://www.csd.ca.gov/Pages/Assistance-PayingMyEnergyBills.aspx",
+   "title": "",
+   "why": "blocks automated checks; confirmed by hand 2026-11-21",
+   "uses": 24,
+   "resources": [
+    "Alameda: Spectrum Community Services",
+    "Amador: Amador-Tuolumne Community Action Agency",
+    "Contra Costa: Contra Costa County Community Services Bureau",
+    "Del Norte: Del Norte Senior Center",
+    "El Dorado: El Dorado County Health & Human Services",
+    "Lake: North Coast Energy Services",
+    "Marin: Community Action Marin",
+    "Merced: Merced County Community Action Agency",
+    "Nevada: Project GO",
+    "Placer: Project GO",
+    "Sacramento: Community Resource Project",
+    "San Francisco: San Francisco Peninsula Energy Programs",
+    "San Joaquin: San Joaquin County Department of Aging & Community Services",
+    "San Mateo: Central Coast Energy Services",
+    "Santa Barbara: CommUnify",
+    "Santa Clara: Sacred Heart Community Service",
+    "Santa Cruz: Central Coast Energy Services",
+    "Solano: North Coast Energy Services",
+    "Sonoma: North Coast Energy Services",
+    "Stanislaus: Central Valley Opportunity Center",
+    "Statewide: LIHEAP Energy Bill Help",
+    "Sutter: Community Resource Project",
+    "Yolo: North Coast Energy Services",
+    "Yuba: Community Resource Project"
+   ],
+   "ids": [
+    "c104",
+    "c123",
+    "c131",
+    "c142",
+    "c15",
+    "c150",
+    "c162",
+    "c170",
+    "c178",
+    "c187",
+    "c195",
+    "c203",
+    "c211",
+    "c23",
+    "c33",
+    "c42",
+    "c5",
+    "c51",
+    "c59",
+    "c68",
+    "c76",
+    "c84",
+    "c92",
+    "s22"
+   ]
+  },
+  {
+   "url": "https://www.eldoradocounty.ca.gov",
+   "status": "CONFIRMED",
+   "code": 403,
+   "final": "https://www.eldoradocounty.ca.gov/",
+   "title": "Access Denied",
+   "why": "blocks automated checks; confirmed by hand 2026-11-21",
+   "uses": 1,
+   "resources": [
+    "El Dorado: El Dorado County Health & Human Services"
+   ],
+   "ids": [
+    "c42"
+   ]
+  },
+  {
+   "url": "https://www.eldoradocounty.ca.gov/Services/Assistance-Programs/Seniors/Senior-Services/Senior-Nutrition-Services",
+   "status": "CONFIRMED",
+   "code": 403,
+   "final": "https://www.eldoradocounty.ca.gov/Services/Assistance-Programs/Seniors/Senior-Services/Senior-Nutrition-Services",
+   "title": "Access Denied",
+   "why": "blocks automated checks; confirmed by hand 2026-12-22",
+   "uses": 2,
+   "resources": [
+    "El Dorado: El Dorado County Senior Nutrition"
+   ],
+   "ids": [
+    "c221"
+   ]
+  },
+  {
+   "url": "https://www.goldcountryservices.org/meals-on-wheels/",
+   "status": "CONFIRMED",
+   "code": null,
+   "final": "https://www.goldcountryservices.org/meals-on-wheels/",
+   "title": "",
+   "why": "blocks automated checks; confirmed by hand 2026-12-22",
+   "uses": 2,
+   "resources": [
+    "Nevada: Nevada County Meals on Wheels"
+   ],
+   "ids": [
+    "c225"
+   ]
+  },
+  {
+   "url": "https://www.mercedcaa.org",
+   "status": "CONFIRMED",
+   "code": null,
+   "final": "https://www.mercedcaa.org",
+   "title": "",
+   "why": "blocks automated checks; confirmed by hand 2026-11-21",
+   "uses": 1,
+   "resources": [
+    "Merced: Merced County Community Action Agency"
+   ],
+   "ids": [
+    "c68"
+   ]
+  },
+  {
+   "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+   "status": "CONFIRMED",
+   "code": 403,
+   "final": "https://www.ssa.gov/medicare/part-d-extra-help",
+   "title": "Access Denied",
+   "why": "blocks automated checks; confirmed by hand 2026-11-21",
+   "uses": 1,
+   "resources": [
+    "Statewide: Medicare Extra Help"
+   ],
+   "ids": [
+    "s9"
+   ]
+  },
+  {
+   "url": "http://delnorteseniorcenter.org",
+   "status": "OK",
+   "code": 200,
+   "final": "http://delnorteseniorcenter.org/",
+   "title": "Del Norte Senior Center",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Del Norte: Del Norte Senior Center"
+   ],
+   "ids": [
+    "c33"
+   ]
+  },
+  {
+   "url": "https://211bayarea.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://211bayarea.org/",
+   "title": "211 Bay Area Information &amp; Referral Services",
+   "why": "",
+   "uses": 4,
+   "resources": [
+    "San Mateo: 211 San Mateo County",
+    "Santa Clara: 211 Santa Clara County"
+   ],
+   "ids": [
+    "c138",
+    "c157"
+   ]
+  },
+  {
+   "url": "https://988lifeline.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://988lifeline.org/",
+   "title": "988 Lifeline - If you need emotional support, reach out to the national mental health hotline: 988.",
+   "why": "",
+   "uses": 24,
+   "resources": [
+    "Alameda: Alameda County Behavioral Health ACCESS Line",
+    "Amador: Amador County Mental Health Line",
+    "Contra Costa: Contra Costa County Mental Health Line",
+    "Del Norte: Del Norte County Mental Health Line",
+    "El Dorado: El Dorado County Mental Health Line",
+    "Lake: Lake County Mental Health Line",
+    "Marin: Marin County Mental Health Line",
+    "Merced: Merced County Mental Health Line",
+    "Nevada: Nevada County Mental Health Line",
+    "Placer: Placer County Mental Health Line",
+    "Sacramento: Sacramento County Behavioral Health Services",
+    "San Francisco: San Francisco Behavioral Health Access Line",
+    "San Joaquin: San Joaquin County Mental Health Line",
+    "San Mateo: San Mateo County Behavioral Health ACCESS Call Center",
+    "Santa Barbara: Santa Barbara County Mental Health Line",
+    "Santa Clara: Santa Clara County Behavioral Health Services Call Center",
+    "Santa Cruz: Santa Cruz County Mental Health Line",
+    "Solano: Solano County Mental Health Line",
+    "Sonoma: Sonoma County Mental Health Line",
+    "Stanislaus: Stanislaus County Mental Health Line",
+    "Sutter: Sutter County Mental Health Line",
+    "Tulare: Tulare County Behavioral Health",
+    "Yolo: Yolo County Mental Health Line",
+    "Yuba: Yuba County Mental Health Line"
+   ],
+   "ids": [
+    "c106",
+    "c125",
+    "c133",
+    "c144",
+    "c152",
+    "c164",
+    "c17",
+    "c172",
+    "c180",
+    "c189",
+    "c197",
+    "c205",
+    "c213",
+    "c25",
+    "c35",
+    "c44",
+    "c53",
+    "c61",
+    "c7",
+    "c70",
+    "c78",
+    "c86",
+    "c94",
+    "tul10"
+   ]
+  },
+  {
+   "url": "https://accfb.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.accfb.org/",
+   "title": "Food is a basic human right. Help us end hunger in the bay Area.",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Alameda: Alameda County Community Food Bank"
+   ],
+   "ids": [
+    "c3"
+   ]
+  },
+  {
+   "url": "https://accsv.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.accsv.org/",
+   "title": "Home - ACC Senior Services",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Sacramento: ACC Rides"
+   ],
+   "ids": [
+    "c99"
+   ]
+  },
+  {
+   "url": "https://agencyonaging4.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.agencyonaging4.org/",
+   "title": "Homepage Agency on Aging Area 4",
+   "why": "",
+   "uses": 4,
+   "resources": [
+    "Sacramento: Agency on Aging Area 4 (AAA4)",
+    "Yolo: Agency on Aging Area 4 (AAA4)"
+   ],
+   "ids": [
+    "c200",
+    "c89"
+   ]
+  },
+  {
+   "url": "https://agencyonaging4.org/yuba-sutter-meals-on-wheels/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.agencyonaging4.org/yuba-sutter-meals-on-wheels",
+   "title": "Yuba-Sutter Meals on Wheels - Agency on Aging Area 4",
+   "why": "",
+   "uses": 4,
+   "resources": [
+    "Sutter: Meals on Wheels Yuba-Sutter",
+    "Yuba: Meals on Wheels Yuba-Sutter"
+   ],
+   "ids": [
+    "c233",
+    "c235"
+   ]
+  },
+  {
+   "url": "https://aging.ca.gov",
+   "status": "OK",
+   "code": 200,
+   "final": "https://aging.ca.gov/",
+   "title": "Home Page | California Department of Aging - State of California",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Statewide: California Aging & Adult Information Line"
+   ],
+   "ids": [
+    "s7"
+   ]
+  },
+  {
+   "url": "https://aging.ca.gov/Find_Services_In_My_County/My_County/?cc=SJ",
+   "status": "OK",
+   "code": 200,
+   "final": "https://aging.ca.gov/Find_Services_In_My_County/My_County/?cc=SJ",
+   "title": "San Joaquin - Services in my County | California Department of Aging - State of California",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "San Joaquin: San Joaquin County Meals on Wheels"
+   ],
+   "ids": [
+    "c227"
+   ]
+  },
+  {
+   "url": "https://aging.ca.gov/Find_Services_in_My_County",
+   "status": "OK",
+   "code": 200,
+   "final": "https://aging.ca.gov/Find_Services_in_My_County/",
+   "title": "Find Services in My County - Consumer | California Department of Aging - State of California",
+   "why": "",
+   "uses": 36,
+   "resources": [
+    "Alameda: Alameda County Area Agency on Aging",
+    "Amador: Area 12 Agency on Aging",
+    "Contra Costa: Contra Costa County Aging & Adult Services",
+    "Del Norte: Area 1 Agency on Aging",
+    "El Dorado: El Dorado County Area Agency on Aging",
+    "Lake: Area Agency on Aging of Lake and Mendocino Counties",
+    "Marin: Marin County Aging & Adult Services",
+    "Merced: Merced County Area Agency on Aging",
+    "Nevada: Agency on Aging Area 4 (AAA4)",
+    "Placer: Agency on Aging Area 4 (AAA4)",
+    "San Joaquin: San Joaquin County Department of Aging & Community Services",
+    "Santa Barbara: Central Coast Commission for Senior Citizens",
+    "Santa Cruz: Seniors Council of Santa Cruz & San Benito Counties",
+    "Solano: Napa/Solano Area Agency on Aging",
+    "Sonoma: Sonoma County Area Agency on Aging",
+    "Stanislaus: Stanislaus County Department of Aging & Veterans Services",
+    "Sutter: Agency on Aging Area 4 (AAA4)",
+    "Yuba: Agency on Aging Area 4 (AAA4)"
+   ],
+   "ids": [
+    "c119",
+    "c12",
+    "c139",
+    "c159",
+    "c167",
+    "c175",
+    "c184",
+    "c192",
+    "c2",
+    "c20",
+    "c208",
+    "c30",
+    "c38",
+    "c47",
+    "c56",
+    "c65",
+    "c73",
+    "c81"
+   ]
+  },
+  {
+   "url": "https://aging.ca.gov/Find_Services_in_My_County/My_County/?cc=TUL",
+   "status": "OK",
+   "code": 200,
+   "final": "https://aging.ca.gov/Find_Services_in_My_County/My_County/?cc=TUL",
+   "title": "Tulare - Services in my County | California Department of Aging - State of California",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Tulare: Kings/Tulare Area Agency on Aging"
+   ],
+   "ids": [
+    "tul1"
+   ]
+  },
+  {
+   "url": "https://aging.ca.gov/hicap",
+   "status": "OK",
+   "code": 200,
+   "final": "https://aging.ca.gov/Programs_and_Services/Medicare_Counseling/",
+   "title": "Medicare Counseling (HICAP) - Consumer | California Department of Aging - State of California",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Statewide: HICAP Medicare Counseling"
+   ],
+   "ids": [
+    "s8"
+   ]
+  },
+  {
+   "url": "https://alamedaalliance.org/wp-content/uploads/Transportation_Handout_v3_HR_EN.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://alamedaalliance.org/wp-content/uploads/Transportation_Handout_v3_HR_EN.pdf",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Alameda: Medi-Cal Rides to Medical Appointments"
+   ],
+   "ids": [
+    "c9"
+   ]
+  },
+  {
+   "url": "https://amadortransit.com",
+   "status": "OK",
+   "code": 200,
+   "final": "https://amadortransit.com/",
+   "title": "Welcome to Amador Transit - Amador Transit",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Amador: Amador Transit Dial-a-Ride"
+   ],
+   "ids": [
+    "c14"
+   ]
+  },
+  {
+   "url": "https://amadortransit.com/wp-content/uploads/2023/08/DAR-Application-NEW2023.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://amadortransit.com/wp-content/uploads/2023/08/DAR-Application-NEW2023.pdf",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Amador: Amador Transit Dial-a-Ride"
+   ],
+   "ids": [
+    "c14"
+   ]
+  },
+  {
+   "url": "https://atcaa.org/utility-bill-assistance",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.atcaa.org/utility-bill-assistance",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Amador: Amador-Tuolumne Community Action Agency"
+   ],
+   "ids": [
+    "c15"
+   ]
+  },
+  {
+   "url": "https://benefitscal.com",
+   "status": "OK",
+   "code": 200,
+   "final": "https://benefitscal.com/",
+   "title": "BenefitsCal. Together, we benefit.",
+   "why": "",
+   "uses": 30,
+   "resources": [
+    "Alameda: Alameda County Community Food Bank",
+    "Amador: Interfaith Council of Amador",
+    "Contra Costa: Food Bank of Contra Costa & Solano",
+    "Del Norte: Family Resource Center of the Redwoods",
+    "El Dorado: Feeding the Foothills",
+    "El Dorado: Food Bank of El Dorado County",
+    "Lake: Clear Lake Gleaners",
+    "Lake: Redwood Empire Food Bank",
+    "Marin: SF-Marin Food Bank",
+    "Merced: Merced County Food Bank",
+    "Nevada: Feeding the Foothills",
+    "Placer: Feeding the Foothills",
+    "Sacramento: Sacramento Food Bank & Family Services",
+    "San Francisco: SF-Marin Food Bank",
+    "San Joaquin: Emergency Food Bank of Stockton",
+    "San Joaquin: Second Harvest of the Greater Valley",
+    "San Mateo: Second Harvest of Silicon Valley",
+    "Santa Barbara: Foodbank of Santa Barbara County",
+    "Santa Clara: Second Harvest of Silicon Valley",
+    "Santa Cruz: Second Harvest Food Bank Santa Cruz County",
+    "Solano: Food Bank of Contra Costa & Solano",
+    "Sonoma: Redwood Empire Food Bank",
+    "Stanislaus: Second Harvest of the Greater Valley",
+    "Statewide: CalFresh",
+    "Statewide: Medi-Cal Application and Coverage",
+    "Statewide: Medicare Savings Programs",
+    "Sutter: Yuba-Sutter Food Bank",
+    "Tulare: FoodLink for Tulare County",
+    "Yolo: Yolo Food Bank",
+    "Yuba: Yuba-Sutter Food Bank"
+   ],
+   "ids": [
+    "c102",
+    "c120",
+    "c121",
+    "c129",
+    "c13",
+    "c140",
+    "c148",
+    "c160",
+    "c168",
+    "c176",
+    "c185",
+    "c193",
+    "c201",
+    "c209",
+    "c21",
+    "c3",
+    "c31",
+    "c39",
+    "c40",
+    "c48",
+    "c49",
+    "c57",
+    "c66",
+    "c74",
+    "c82",
+    "c90",
+    "s17",
+    "s18",
+    "s30",
+    "tul2"
+   ]
+  },
+  {
+   "url": "https://camarin.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://camarin.org/",
+   "title": "Community Action Marin - Supporting Equity and Well-being",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Marin: Community Action Marin"
+   ],
+   "ids": [
+    "c59"
+   ]
+  },
+  {
+   "url": "https://caregiver.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.caregiver.org/",
+   "title": "Home",
+   "why": "",
+   "uses": 6,
+   "resources": [
+    "Alameda: Family Caregiver Alliance",
+    "Contra Costa: Family Caregiver Alliance",
+    "Marin: Family Caregiver Alliance",
+    "San Francisco: Family Caregiver Alliance",
+    "San Mateo: Family Caregiver Alliance",
+    "Santa Clara: Family Caregiver Alliance"
+   ],
+   "ids": [
+    "c105",
+    "c132",
+    "c151",
+    "c24",
+    "c6",
+    "c60"
+   ]
+  },
+  {
+   "url": "https://cdss.ca.gov/food/home/ssi-and-calfresh",
+   "status": "OK",
+   "code": 200,
+   "final": "https://cdss.ca.gov/food/home/ssi-and-calfresh",
+   "title": "SSI and CalFresh | CalFresh Food",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Statewide: CalFresh"
+   ],
+   "ids": [
+    "s17"
+   ]
+  },
+  {
+   "url": "https://centralcallegal.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://centralcallegal.org/",
+   "title": "Central California Legal Services | Free Legal Aid in Central California",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Tulare: Central California Legal Services"
+   ],
+   "ids": [
+    "tul12"
+   ]
+  },
+  {
+   "url": "https://ceresproject.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.ceresproject.org/",
+   "title": "Ceres Community Project",
+   "why": "",
+   "uses": 4,
+   "resources": [
+    "Marin: Ceres Community Project",
+    "Sonoma: Ceres Community Project"
+   ],
+   "ids": [
+    "c183",
+    "c64"
+   ]
+  },
+  {
+   "url": "https://communifysb.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.communifysb.org/",
+   "title": "CommUnify \u2014 People matter. Education, stability, and support in Santa Barbara County since 1967.",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Santa Barbara: CommUnify"
+   ],
+   "ids": [
+    "c142"
+   ]
+  },
+  {
+   "url": "https://communitybridges.org/meals-on-wheels-client-application/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://communitybridges.org/meals-on-wheels-client-application/",
+   "title": "Meals on Wheels Client Application - Community Bridges",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Santa Cruz: Community Bridges Meals on Wheels"
+   ],
+   "ids": [
+    "c229"
+   ]
+  },
+  {
+   "url": "https://communitybridges.org/mealsonwheels/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://communitybridges.org/mealsonwheels/",
+   "title": "Meals on Wheels for Santa Cruz County - Community Bridges",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Santa Cruz: Community Bridges Meals on Wheels"
+   ],
+   "ids": [
+    "c229"
+   ]
+  },
+  {
+   "url": "https://communityresourceproject.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.communityresourceproject.org/",
+   "title": "Community Resource Project, Inc. > Home",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Sacramento: Community Resource Project"
+   ],
+   "ids": [
+    "c92"
+   ]
+  },
+  {
+   "url": "https://countyconnection.com/paratransit",
+   "status": "OK",
+   "code": 200,
+   "final": "https://countyconnection.com/paratransit/",
+   "title": "LINK Paratransit &#8211; County Connection",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Contra Costa: Way to Go Contra Costa Transportation Helpline"
+   ],
+   "ids": [
+    "c22"
+   ]
+  },
+  {
+   "url": "https://cvoc.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.cvoc.org/",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Stanislaus: Central Valley Opportunity Center"
+   ],
+   "ids": [
+    "c187"
+   ]
+  },
+  {
+   "url": "https://dcfas.saccounty.gov/content/dam/dcfas/docs/sas/IHSS-Application-Process.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://dcfas.saccounty.gov/content/dam/dcfas/docs/sas/IHSS-Application-Process.pdf",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Sacramento: Sacramento County In-Home Supportive Services (IHSS)"
+   ],
+   "ids": [
+    "c95"
+   ]
+  },
+  {
+   "url": "https://delmarcaregiver.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.delmarcaregiver.org/",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Santa Cruz: Del Mar Caregiver Resource Center"
+   ],
+   "ids": [
+    "c163"
+   ]
+  },
+  {
+   "url": "https://deloro.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.deloro.org/",
+   "title": "Del Oro Caregiver Resource Center",
+   "why": "",
+   "uses": 9,
+   "resources": [
+    "Amador: Del Oro Caregiver Resource Center",
+    "El Dorado: Del Oro Caregiver Resource Center",
+    "Nevada: Del Oro Caregiver Resource Center",
+    "Placer: Del Oro Caregiver Resource Center",
+    "Sacramento: Del Oro Caregiver Resource Center",
+    "San Joaquin: Del Oro Caregiver Resource Center",
+    "Sutter: Del Oro Caregiver Resource Center",
+    "Yolo: Del Oro Caregiver Resource Center",
+    "Yuba: Del Oro Caregiver Resource Center"
+   ],
+   "ids": [
+    "c124",
+    "c16",
+    "c196",
+    "c204",
+    "c212",
+    "c43",
+    "c77",
+    "c85",
+    "c93"
+   ]
+  },
+  {
+   "url": "https://dhs.saccounty.gov/us/en/behavioral-health.html",
+   "status": "OK",
+   "code": 200,
+   "final": "https://dhs.saccounty.gov/us/en/behavioral-health.html",
+   "title": "Behavioral Health Services",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Sacramento: Sacramento County Behavioral Health Services"
+   ],
+   "ids": [
+    "c94"
+   ]
+  },
+  {
+   "url": "https://eastbayparatransit.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://eastbayparatransit.org/",
+   "title": "ADA Paratransit Services in Bay Area | East Bay Paratransit",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Alameda: East Bay Paratransit"
+   ],
+   "ids": [
+    "c4"
+   ]
+  },
+  {
+   "url": "https://eastbayparatransit.org/eligibility/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://eastbayparatransit.org/eligibility/",
+   "title": "East Bay Paratransit Eligibility &amp; ADA Certification Guide",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Alameda: East Bay Paratransit"
+   ],
+   "ids": [
+    "c4"
+   ]
+  },
+  {
+   "url": "https://eastbayparatransit.org/wp-content/uploads/2026/06/ADAEligibilityApplicationLongFormENGJUN2026.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://eastbayparatransit.org/wp-content/uploads/2026/06/ADAEligibilityApplicationLongFormENGJUN2026.pdf",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Alameda: East Bay Paratransit"
+   ],
+   "ids": [
+    "c4"
+   ]
+  },
+  {
+   "url": "https://easylift.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.easylift.org/",
+   "title": "Easy Lift Transportation, Inc. - Serving south Santa Barbara County",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Santa Barbara: Easy Lift Dial-A-Ride"
+   ],
+   "ids": [
+    "c141"
+   ]
+  },
+  {
+   "url": "https://ehsd.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://ehsd.org/",
+   "title": "EHSD | Employment &amp; Human Services",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Contra Costa: Contra Costa County Community Services Bureau"
+   ],
+   "ids": [
+    "c23"
+   ]
+  },
+  {
+   "url": "https://ehsd.org/elderly-disabled/in-home-supportive-services-ihss",
+   "status": "OK",
+   "code": 200,
+   "final": "https://ehsd.org/aging-and-adult-services/in-home-supportive-services-ihss/",
+   "title": "In-Home Supportive Services (IHSS) | EHSD",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Contra Costa: Contra Costa County In-Home Supportive Services (IHSS)"
+   ],
+   "ids": [
+    "c26"
+   ]
+  },
+  {
+   "url": "https://eldoradotransit.com/dial-a-ride",
+   "status": "OK",
+   "code": 200,
+   "final": "https://eldoradotransit.com/dial-a-ride-ada-sac-med-intro/",
+   "title": "Dial-a-Ride/ADA/Sac-Med Intro | El Dorado Transit",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "El Dorado: El Dorado Transit Dial-A-Ride"
+   ],
+   "ids": [
+    "c41"
+   ]
+  },
+  {
+   "url": "https://energyservices.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://energyservices.org/",
+   "title": "Central Coast Energy Services - Home",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "San Mateo: Central Coast Energy Services",
+    "Santa Cruz: Central Coast Energy Services"
+   ],
+   "ids": [
+    "c131",
+    "c162"
+   ]
+  },
+  {
+   "url": "https://feedamador.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://feedamador.org/",
+   "title": "Interfaith Food Bank of Amador County \u2013 No one should have to face the day hungry",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Amador: Interfaith Council of Amador"
+   ],
+   "ids": [
+    "c13"
+   ]
+  },
+  {
+   "url": "https://feedingthefoothills.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://feedingthefoothills.org/",
+   "title": "Home - Feeding the Foothills",
+   "why": "",
+   "uses": 6,
+   "resources": [
+    "El Dorado: Feeding the Foothills",
+    "Nevada: Feeding the Foothills",
+    "Placer: Feeding the Foothills"
+   ],
+   "ids": [
+    "c40",
+    "c74",
+    "c82"
+   ]
+  },
+  {
+   "url": "https://feedingys.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.feedingys.org/",
+   "title": "",
+   "why": "",
+   "uses": 4,
+   "resources": [
+    "Sutter: Yuba-Sutter Food Bank",
+    "Yuba: Yuba-Sutter Food Bank"
+   ],
+   "ids": [
+    "c193",
+    "c209"
+   ]
+  },
+  {
+   "url": "https://foodbankccs.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.foodbankccs.org/",
+   "title": "Food Bank of Contra Costa and Solano",
+   "why": "",
+   "uses": 4,
+   "resources": [
+    "Contra Costa: Food Bank of Contra Costa & Solano",
+    "Solano: Food Bank of Contra Costa & Solano"
+   ],
+   "ids": [
+    "c168",
+    "c21"
+   ]
+  },
+  {
+   "url": "https://foodbanksbc.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://foodbanksbc.org/",
+   "title": "Home | FoodBank",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Santa Barbara: Foodbank of Santa Barbara County"
+   ],
+   "ids": [
+    "c140"
+   ]
+  },
+  {
+   "url": "https://foodlocator.sfmfoodbank.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://foodlocator.sfmfoodbank.org/",
+   "title": "Food Locator",
+   "why": "",
+   "uses": 4,
+   "resources": [
+    "Marin: SF-Marin Food Bank",
+    "San Francisco: SF-Marin Food Bank"
+   ],
+   "ids": [
+    "c102",
+    "c57"
+   ]
+  },
+  {
+   "url": "https://frcredwoods.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.frcredwoods.org/",
+   "title": "",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Del Norte: Family Resource Center of the Redwoods"
+   ],
+   "ids": [
+    "c31"
+   ]
+  },
+  {
+   "url": "https://inquiry.momsmeals.com/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://inquiry.momsmeals.com/",
+   "title": "Medi-Cal Community Supports Meals Inquiry | Mom's Meals",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Statewide: Mom's Meals"
+   ],
+   "ids": [
+    "s35"
+   ]
+  },
+  {
+   "url": "https://ioaging.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.ioaging.org/",
+   "title": "Institute on Aging | Bay Area Senior Care &amp; Aging Support",
+   "why": "",
+   "uses": 4,
+   "resources": [
+    "San Francisco: Institute on Aging",
+    "San Francisco: Institute on Aging Temporary Respite Caregiver Support"
+   ],
+   "ids": [
+    "c113",
+    "c116"
+   ]
+  },
+  {
+   "url": "https://ioaging.org/friendship-line",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.ioaging.org/friendship-line/",
+   "title": "Friendship Line: 24/7 Support Line for Older Adults | IOA",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Statewide: Friendship Line California"
+   ],
+   "ids": [
+    "s6"
+   ]
+  },
+  {
+   "url": "https://jfcs-eastbay.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://jfcs-eastbay.org/",
+   "title": "JFCS East Bay - Homepage",
+   "why": "",
+   "uses": 4,
+   "resources": [
+    "Alameda: Jewish Family & Community Services East Bay",
+    "Contra Costa: Jewish Family & Community Services East Bay"
+   ],
+   "ids": [
+    "c10",
+    "c28"
+   ]
+  },
+  {
+   "url": "https://lakecountyca.gov/783/In-Home-Supportive-Services-IHSS",
+   "status": "OK",
+   "code": 200,
+   "final": "https://lakecountyca.gov/783/In-Home-Supportive-Services-IHSS",
+   "title": "In-Home Supportive Services (IHSS) | Lake County, CA",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Lake: Lake County In-Home Supportive Services (IHSS)"
+   ],
+   "ids": [
+    "c54"
+   ]
+  },
+  {
+   "url": "https://laketransit.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://laketransit.org/",
+   "title": "Lake Transit Authority",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Lake: Lake Transit Dial-A-Ride and Flex Stop"
+   ],
+   "ids": [
+    "c50"
+   ]
+  },
+  {
+   "url": "https://laketransit.org/ada-services/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://laketransit.org/ada-services/",
+   "title": "ADA Services",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Lake: Lake Transit Dial-A-Ride and Flex Stop"
+   ],
+   "ids": [
+    "c50"
+   ]
+  },
+  {
+   "url": "https://loavesfishes.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.loavesfishes.org/",
+   "title": "Loaves &amp; Fishes Family Kitchen of San Jose",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Santa Clara: Loaves & Fishes Family Kitchen"
+   ],
+   "ids": [
+    "c158"
+   ]
+  },
+  {
+   "url": "https://localfoodbank.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://localfoodbank.org/",
+   "title": "Second Harvest Food Bank CA | Second Harvest of the Greater Valley",
+   "why": "",
+   "uses": 4,
+   "resources": [
+    "San Joaquin: Second Harvest of the Greater Valley",
+    "Stanislaus: Second Harvest of the Greater Valley"
+   ],
+   "ids": [
+    "c121",
+    "c185"
+   ]
+  },
+  {
+   "url": "https://lsnc.net",
+   "status": "OK",
+   "code": 200,
+   "final": "https://lsnc.net/",
+   "title": "Homepage | Legal Services of Northern California",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Sacramento: Senior Legal Hotline"
+   ],
+   "ids": [
+    "c216"
+   ]
+  },
+  {
+   "url": "https://marintransit.gov/marin-access",
+   "status": "OK",
+   "code": 200,
+   "final": "https://marintransit.gov/marin-access",
+   "title": "Marin Access Mobility Management Center | Marin Transit",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Marin: Marin Access"
+   ],
+   "ids": [
+    "c58"
+   ]
+  },
+  {
+   "url": "https://mealsonwheelssb.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.mealsonwheelssb.org/",
+   "title": "SANTA BARBARA MEALS ON WHEELS - Home",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Santa Barbara: Santa Barbara County Meals on Wheels"
+   ],
+   "ids": [
+    "c228"
+   ]
+  },
+  {
+   "url": "https://mealsonwheelssmv.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://mealsonwheelssmv.org/",
+   "title": "Meals on Wheels Santa Maria Valley",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Santa Barbara: Santa Barbara County Meals on Wheels"
+   ],
+   "ids": [
+    "c228"
+   ]
+  },
+  {
+   "url": "https://mealsonwheelssmv.org/contact/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://mealsonwheelssmv.org/contact/",
+   "title": "Contact &#8211; Meals on Wheels Santa Maria Valley",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Santa Barbara: Santa Barbara County Meals on Wheels"
+   ],
+   "ids": [
+    "c228"
+   ]
+  },
+  {
+   "url": "https://mentalhealthsf.org/peer-run-warmline",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.mentalhealthsf.org/warm-line",
+   "title": "MHASF CA Warm Line",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Statewide: California Peer-Run Warm Line"
+   ],
+   "ids": [
+    "s23"
+   ]
+  },
+  {
+   "url": "https://mercedthebus.com/147/Paratransit",
+   "status": "OK",
+   "code": 200,
+   "final": "https://mercedthebus.com/147/Paratransit",
+   "title": "Paratransit | Merced Transit Authority, CA - Official Website",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Merced: Merced County Transit"
+   ],
+   "ids": [
+    "c67"
+   ]
+  },
+  {
+   "url": "https://mmcfb.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://mmcfb.org/",
+   "title": "Home | Merced &amp; Mariposa Counties | Merced County Food Bank",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Merced: Merced County Food Bank"
+   ],
+   "ids": [
+    "c66"
+   ]
+  },
+  {
+   "url": "https://mowsac.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.mowsac.org/",
+   "title": "Home - Meals on Wheels Sacramento County",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Sacramento: Meals on Wheels Sacramento County"
+   ],
+   "ids": [
+    "c97"
+   ]
+  },
+  {
+   "url": "https://mowsf.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.mowsf.org/",
+   "title": "Meals on Wheels San Francisco | Providing nutritious, home-delivered meals and services to older San Franciscans since 1970.",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "San Francisco: Meals on Wheels San Francisco"
+   ],
+   "ids": [
+    "c118"
+   ]
+  },
+  {
+   "url": "https://my.sparelabs.com/pra",
+   "status": "OK",
+   "code": 200,
+   "final": "https://my.sparelabs.com/pra",
+   "title": "Rider Hub",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Placer: South Placer Transit Information Center"
+   ],
+   "ids": [
+    "c83"
+   ]
+  },
+  {
+   "url": "https://mysourcewise.com",
+   "status": "OK",
+   "code": 200,
+   "final": "https://mysourcewise.com/",
+   "title": "Sourcewise",
+   "why": "",
+   "uses": 4,
+   "resources": [
+    "Santa Clara: Sourcewise"
+   ],
+   "ids": [
+    "c147",
+    "c156"
+   ]
+  },
+  {
+   "url": "https://mysourcewise.com/get-started/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://mysourcewise.com/get-started/",
+   "title": "Get Started | Sourcewise",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Santa Clara: Sourcewise"
+   ],
+   "ids": [
+    "c147"
+   ]
+  },
+  {
+   "url": "https://mysourcewise.com/meals-on-wheels-form/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://mysourcewise.com/meals-on-wheels-form/",
+   "title": "Meals on Wheels Interest Form | Sourcewise Meals on Wheels Interest Form Meals on Wheels Sign Up Form",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Santa Clara: Sourcewise Meals on Wheels"
+   ],
+   "ids": [
+    "c155"
+   ]
+  },
+  {
+   "url": "https://mysourcewise.com/programs-services/meals",
+   "status": "OK",
+   "code": 200,
+   "final": "https://mysourcewise.com/programs-services/meals/",
+   "title": "Home Delivered Meals - Meals on Wheels | Sourcewise",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Santa Clara: Sourcewise Meals on Wheels"
+   ],
+   "ids": [
+    "c155"
+   ]
+  },
+  {
+   "url": "https://mysourcewise.com/programs-services/meals/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://mysourcewise.com/programs-services/meals/",
+   "title": "Home Delivered Meals - Meals on Wheels | Sourcewise",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Santa Clara: Sourcewise Meals on Wheels"
+   ],
+   "ids": [
+    "c155"
+   ]
+  },
+  {
+   "url": "https://nevadacountyca.gov/1311/Apply-for-In-Home-Supportive-Service",
+   "status": "OK",
+   "code": 200,
+   "final": "https://nevadacountyca.gov/1311/Apply-for-In-Home-Supportive-Service",
+   "title": "Apply for In-Home Supportive Service | Nevada County, CA",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Nevada: Nevada County In-Home Supportive Services (IHSS)"
+   ],
+   "ids": [
+    "c79"
+   ]
+  },
+  {
+   "url": "https://nevadacountyconnects.com",
+   "status": "OK",
+   "code": 200,
+   "final": "https://nevadacountyconnects.com/",
+   "title": "Transit Services | Nevada County, CA",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Nevada: Nevada County Now Paratransit"
+   ],
+   "ids": [
+    "c75"
+   ]
+  },
+  {
+   "url": "https://northcoastenergyservices.com",
+   "status": "OK",
+   "code": 200,
+   "final": "https://northcoastenergyservices.com/",
+   "title": "North Coast Energy Services -",
+   "why": "",
+   "uses": 4,
+   "resources": [
+    "Lake: North Coast Energy Services",
+    "Solano: North Coast Energy Services",
+    "Sonoma: North Coast Energy Services",
+    "Yolo: North Coast Energy Services"
+   ],
+   "ids": [
+    "c170",
+    "c178",
+    "c203",
+    "c51"
+   ]
+  },
+  {
+   "url": "https://onedoormarin.org/get-started",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.onedoormarin.org/get-started/",
+   "title": "One Door Marin",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Marin: Marin County Aging & Adult Services"
+   ],
+   "ids": [
+    "c56"
+   ]
+  },
+  {
+   "url": "https://openhand.org/get-meals/how-apply",
+   "status": "OK",
+   "code": 200,
+   "final": "https://openhand.org/get-meals/how-apply",
+   "title": "How to Apply | Project Open Hand",
+   "why": "",
+   "uses": 6,
+   "resources": [
+    "Alameda: Project Open Hand",
+    "Contra Costa: Project Open Hand",
+    "San Francisco: Project Open Hand"
+   ],
+   "ids": [
+    "c11",
+    "c117",
+    "c29"
+   ]
+  },
+  {
+   "url": "https://projectgoinc.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://projectgoinc.org/",
+   "title": "Home",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Nevada: Project GO",
+    "Placer: Project GO"
+   ],
+   "ids": [
+    "c76",
+    "c84"
+   ]
+  },
+  {
+   "url": "https://rebuildingtogethersf.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://rebuildingtogethersf.org/",
+   "title": "Homepage - Community Revitalization - Rebuilding Together SF",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "San Francisco: Rebuilding Together SF Safe at Home"
+   ],
+   "ids": [
+    "c115"
+   ]
+  },
+  {
+   "url": "https://rebuildingtogethersf.org/apply",
+   "status": "OK",
+   "code": 200,
+   "final": "https://rebuildingtogethersf.org/apply/",
+   "title": "Apply - Rebuilding Together SF",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "San Francisco: Rebuilding Together SF Safe at Home"
+   ],
+   "ids": [
+    "c115"
+   ]
+  },
+  {
+   "url": "https://redwoodcoasttransit.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://redwoodcoasttransit.org/",
+   "title": "Redwood Coast Transit - Public Transit for Del Norte County",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Del Norte: Redwood Coast Transit Dial-A-Ride"
+   ],
+   "ids": [
+    "c32"
+   ]
+  },
+  {
+   "url": "https://redwoodcrc.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.redwoodcrc.org/",
+   "title": "",
+   "why": "",
+   "uses": 4,
+   "resources": [
+    "Del Norte: Redwood Caregiver Resource Center",
+    "Lake: Redwood Caregiver Resource Center",
+    "Solano: Redwood Caregiver Resource Center",
+    "Sonoma: Redwood Caregiver Resource Center"
+   ],
+   "ids": [
+    "c171",
+    "c179",
+    "c34",
+    "c52"
+   ]
+  },
+  {
+   "url": "https://refb.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://refb.org/",
+   "title": "Redwood Empire Food Bank",
+   "why": "",
+   "uses": 4,
+   "resources": [
+    "Lake: Redwood Empire Food Bank",
+    "Sonoma: Redwood Empire Food Bank"
+   ],
+   "ids": [
+    "c176",
+    "c49"
+   ]
+  },
+  {
+   "url": "https://res.cloudinary.com/dpmykpsih/image/upload/santa-clara-site-299/media/5ede33c977a94b6397eb08a0ca875d0b/40625-community-supports_meals-referral-form.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://res.cloudinary.com/dpmykpsih/image/upload/santa-clara-site-299/media/5ede33c977a94b6397eb08a0ca875d0b/40625-community-supports_meals-referral-form.pdf",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Santa Clara: Loaves & Fishes Family Kitchen"
+   ],
+   "ids": [
+    "c158"
+   ]
+  },
+  {
+   "url": "https://ridetc.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://ridetc.org/",
+   "title": "Ride Tulare County &#8211; Tulare County Regional Transit Agency",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Tulare: RIDE Tulare County"
+   ],
+   "ids": [
+    "tul4"
+   ]
+  },
+  {
+   "url": "https://sacramentofoodbank.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.sacramentofoodbank.org/",
+   "title": "Sacramento Food Bank &amp; Family Services",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Sacramento: Sacramento Food Bank & Family Services"
+   ],
+   "ids": [
+    "c90"
+   ]
+  },
+  {
+   "url": "https://sacredheartcs.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.sacredheartcs.org/",
+   "title": "Sacred Heart Community Service",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Santa Clara: Sacred Heart Community Service"
+   ],
+   "ids": [
+    "c150"
+   ]
+  },
+  {
+   "url": "https://sacrt.com/sacrt-go-paratransit-service",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.sacrt.com/sacrt-go-paratransit-service/",
+   "title": "SacRT GO Paratransit Service - SacRT",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Sacramento: SacRT GO Paratransit"
+   ],
+   "ids": [
+    "c91"
+   ]
+  },
+  {
+   "url": "https://samtrans.com/accessibility/paratransit",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.samtrans.com/accessibility/paratransit",
+   "title": "Paratransit | SamTrans",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "San Mateo: SamTrans Redi-Wheels and RediCoast"
+   ],
+   "ids": [
+    "c130"
+   ]
+  },
+  {
+   "url": "https://sanjoaquinrtd.com/paratransit",
+   "status": "OK",
+   "code": 200,
+   "final": "https://sanjoaquinrtd.com/paratransit/",
+   "title": "Paratransit - San Joaquin Regional Transit District",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "San Joaquin: Access San Joaquin and RTD Dial-A-Ride"
+   ],
+   "ids": [
+    "c122"
+   ]
+  },
+  {
+   "url": "https://sctransit.com/paratransit",
+   "status": "OK",
+   "code": 200,
+   "final": "https://sctransit.com/paratransit/",
+   "title": "Paratransit &#8211; Sonoma County Transit",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Sonoma: Sonoma County Paratransit"
+   ],
+   "ids": [
+    "c177"
+   ]
+  },
+  {
+   "url": "https://sctransit.com/wp-content/uploads/2026/06/County-wide-Paratransit-Application-English-6-1-2026.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://sctransit.com/wp-content/uploads/2026/06/County-wide-Paratransit-Application-English-6-1-2026.pdf",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Sonoma: Sonoma County Paratransit"
+   ],
+   "ids": [
+    "c177"
+   ]
+  },
+  {
+   "url": "https://selfhelpelderly.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.selfhelpelderly.org/",
+   "title": "Best Elderly Care | Self-Help",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "San Francisco: Self-Help for the Elderly"
+   ],
+   "ids": [
+    "c114"
+   ]
+  },
+  {
+   "url": "https://sfhsa.org/das",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.sfhsa.org/departments/department-disability-and-aging-services-das",
+   "title": "Department of Disability and Aging Services (DAS) | sfhsa.org",
+   "why": "",
+   "uses": 8,
+   "resources": [
+    "San Francisco: SF Disability & Aging Services Benefits & Resources Hub",
+    "San Francisco: SF Disability & Aging Services Caregiver & Dementia Support",
+    "San Francisco: SF Disability & Aging Services Housing Support",
+    "San Francisco: SF Disability & Aging Services Meals",
+    "San Francisco: San Francisco In-Home Supportive Services (IHSS)"
+   ],
+   "ids": [
+    "c101",
+    "c107",
+    "c109",
+    "c110",
+    "c111"
+   ]
+  },
+  {
+   "url": "https://sfhsa.org/node/6371",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.sfhsa.org/services/disability-aging/groceries-meals",
+   "title": "Groceries + Meals | sfhsa.org",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "San Francisco: SF Disability & Aging Services Meals"
+   ],
+   "ids": [
+    "c109"
+   ]
+  },
+  {
+   "url": "https://sfmta.com/paratransit",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.sfmta.com/getting-around/accessibility/paratransit",
+   "title": "Paratransit | SFMTA",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "San Francisco: SF Paratransit"
+   ],
+   "ids": [
+    "c103"
+   ]
+  },
+  {
+   "url": "https://sfpes.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://sfpes.org/",
+   "title": "San Francisco - Peninsula Energy Services - Home",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "San Francisco: San Francisco Peninsula Energy Programs"
+   ],
+   "ids": [
+    "c104"
+   ]
+  },
+  {
+   "url": "https://shfb.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.shfb.org/",
+   "title": "Home | Second Harvest of Silicon Valley",
+   "why": "",
+   "uses": 4,
+   "resources": [
+    "San Mateo: Second Harvest of Silicon Valley",
+    "Santa Clara: Second Harvest of Silicon Valley"
+   ],
+   "ids": [
+    "c129",
+    "c148"
+   ]
+  },
+  {
+   "url": "https://sjchsa.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.sjchsa.org/",
+   "title": "Home",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "San Joaquin: San Joaquin County Department of Aging & Community Services"
+   ],
+   "ids": [
+    "c123"
+   ]
+  },
+  {
+   "url": "https://sjchsa.prod.simpligov.com/prod/portal/ShowWorkFlow/AnonymousEmbed/e44b2ae4-3f41-4eb6-8907-78bfbba9bb87",
+   "status": "OK",
+   "code": 200,
+   "final": "https://sjchsa.prod.simpligov.com/prod/portal/ShowWorkFlow/AnonymousEmbed/e44b2ae4-3f41-4eb6-8907-78bfbba9bb87",
+   "title": "",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "San Joaquin: San Joaquin County Department of Aging & Community Services",
+    "San Joaquin: San Joaquin County Meals on Wheels"
+   ],
+   "ids": [
+    "c119",
+    "c227"
+   ]
+  },
+  {
+   "url": "https://smchealth.org/bhrs",
+   "status": "OK",
+   "code": 200,
+   "final": "https://smchealth.org/division/divisions/behavioral-health-recovery-services/",
+   "title": "Behavioral Health &#038; Recovery Services &#8211; San Mateo County Health",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "San Mateo: San Mateo County Behavioral Health ACCESS Call Center"
+   ],
+   "ids": [
+    "c133"
+   ]
+  },
+  {
+   "url": "https://smchealth.org/division/divisions/aging-and-disability-services",
+   "status": "OK",
+   "code": 200,
+   "final": "https://smchealth.org/division/divisions/aging-and-disability-services/",
+   "title": "Aging &#038; Disability Services &#8211; San Mateo County Health",
+   "why": "",
+   "uses": 3,
+   "resources": [
+    "San Mateo: San Mateo County Aging & Disability Services",
+    "San Mateo: San Mateo County Aging & Disability Services TIES Line"
+   ],
+   "ids": [
+    "c128",
+    "c136",
+    "c137"
+   ]
+  },
+  {
+   "url": "https://smchealth.org/division/divisions/aging-and-disability-services/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://smchealth.org/division/divisions/aging-and-disability-services/",
+   "title": "Aging &#038; Disability Services &#8211; San Mateo County Health",
+   "why": "",
+   "uses": 3,
+   "resources": [
+    "San Mateo: San Mateo County Aging & Disability Services",
+    "San Mateo: San Mateo County Aging & Disability Services TIES Line"
+   ],
+   "ids": [
+    "c128",
+    "c136",
+    "c137"
+   ]
+  },
+  {
+   "url": "https://smchealth.org/home-supportive-services",
+   "status": "OK",
+   "code": 200,
+   "final": "https://smchealth.org/division/divisions/aging-and-disability-services/aging-disability-services-programs-and-services/in-home-supportive-services/",
+   "title": "In-Home Supportive Services &#8211; San Mateo County Health",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "San Mateo: San Mateo County In-Home Supportive Services (IHSS)"
+   ],
+   "ids": [
+    "c134"
+   ]
+  },
+  {
+   "url": "https://socialservices.alamedacountyca.gov/our-services/Health-and-Food/Other-Support/senior-food",
+   "status": "OK",
+   "code": 200,
+   "final": "https://socialservices.alamedacountyca.gov/our-services/Health-and-Food/Other-Support/senior-food",
+   "title": "Food for Older Adults",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Alameda: Alameda County Meals on Wheels"
+   ],
+   "ids": [
+    "c217"
+   ]
+  },
+  {
+   "url": "https://socialservices.alamedacountyca.gov/our-services/Seniors-and-Disabled/IHSS/In-Home-Supportive-Services",
+   "status": "OK",
+   "code": 200,
+   "final": "https://socialservices.alamedacountyca.gov/our-services/Seniors-and-Disabled/IHSS/In-Home-Supportive-Services",
+   "title": "In-Home Supportive Services",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Alameda: Alameda County In-Home Supportive Services (IHSS)"
+   ],
+   "ids": [
+    "c8"
+   ]
+  },
+  {
+   "url": "https://solanomobility.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://solanomobility.org/",
+   "title": "Solano Mobility | Home",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Solano: Solano Mobility Call Center"
+   ],
+   "ids": [
+    "c169"
+   ]
+  },
+  {
+   "url": "https://solanomobility.org/people-with-disabilities/ada-eligibility-program/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://solanomobility.org/people-with-disabilities/ada-eligibility-program/",
+   "title": "Solano Mobility | Partner Programs",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Solano: Solano Mobility Call Center"
+   ],
+   "ids": [
+    "c169"
+   ]
+  },
+  {
+   "url": "https://sonomacounty.gov/health-and-human-services/human-services/older-adults-people-with-disabilities/care-management-for-seniors/linkages-care-management",
+   "status": "OK",
+   "code": 200,
+   "final": "https://sonomacounty.gov/health-and-human-services/human-services/older-adults-people-with-disabilities/care-management-for-seniors/linkages-care-management",
+   "title": "Linkages Care Management | Adult and Aging Division | Human Services Department",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Sonoma: Sonoma County Area Agency on Aging"
+   ],
+   "ids": [
+    "c175"
+   ]
+  },
+  {
+   "url": "https://sonomacounty.gov/health-and-human-services/human-services/older-adults-people-with-disabilities/food/meal-programs",
+   "status": "OK",
+   "code": 200,
+   "final": "https://sonomacounty.gov/health-and-human-services/human-services/older-adults-people-with-disabilities/food/meal-programs",
+   "title": "Meal Programs | Adult and Aging Division | Human Services Department",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Sonoma: Sonoma County Meals on Wheels"
+   ],
+   "ids": [
+    "c231"
+   ]
+  },
+  {
+   "url": "https://stanrta.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://stanrta.org/",
+   "title": "StanRTA, CA | Official Website",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Stanislaus: MOVE Stanislaus"
+   ],
+   "ids": [
+    "c186"
+   ]
+  },
+  {
+   "url": "https://stocktonfoodbank.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.stocktonfoodbank.org/",
+   "title": "Emergency Food Bank Stockton / San Joaquin | Fighting Hunger Since 1968",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "San Joaquin: Emergency Food Bank of Stockton"
+   ],
+   "ids": [
+    "c120"
+   ]
+  },
+  {
+   "url": "https://thefoodbank.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.thefoodbank.org/",
+   "title": "Home - Second Harvest Food Bank Santa Cruz County",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Santa Cruz: Second Harvest Food Bank Santa Cruz County"
+   ],
+   "ids": [
+    "c160"
+   ]
+  },
+  {
+   "url": "https://valleycrc.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.valleycrc.org/",
+   "title": "",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Merced: Valley Caregiver Resource Center",
+    "Stanislaus: Valley Caregiver Resource Center"
+   ],
+   "ids": [
+    "c188",
+    "c69"
+   ]
+  },
+  {
+   "url": "https://vta.org/access",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.vta.org/programs/access",
+   "title": "ACCESS | VTA",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Santa Clara: VTA ACCESS Paratransit"
+   ],
+   "ids": [
+    "c149"
+   ]
+  },
+  {
+   "url": "https://waytogocc.com",
+   "status": "OK",
+   "code": 200,
+   "final": "https://waytogocc.com/",
+   "title": "Way to Go CC",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Contra Costa: Way to Go Contra Costa Transportation Helpline"
+   ],
+   "ids": [
+    "c22"
+   ]
+  },
+  {
+   "url": "https://waytogocc.com/contact",
+   "status": "OK",
+   "code": 200,
+   "final": "https://waytogocc.com/contact-us/",
+   "title": "Contact &#8211; Way to Go CC",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Contra Costa: Way to Go Contra Costa Transportation Helpline"
+   ],
+   "ids": [
+    "c22"
+   ]
+  },
+  {
+   "url": "https://www.211sacramento.org/211",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.211sacramento.org/211/",
+   "title": "211 Sacramento | Connecting you with local services",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Sacramento: 211 Sacramento"
+   ],
+   "ids": [
+    "c98"
+   ]
+  },
+  {
+   "url": "https://www.211sacramento.org/211/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.211sacramento.org/211/",
+   "title": "211 Sacramento | Connecting you with local services",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Sacramento: 211 Sacramento"
+   ],
+   "ids": [
+    "c98"
+   ]
+  },
+  {
+   "url": "https://www.211tularecounty.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.211tularecounty.org/",
+   "title": "211 Tulare County",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Tulare: 211 Tulare County"
+   ],
+   "ids": [
+    "tul11"
+   ]
+  },
+  {
+   "url": "https://www.accsv.org/wp-content/uploads/2024/11/Rider-Intake-Form-Non-Assisted-Riders-10.24.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.accsv.org/wp-content/uploads/2024/11/Rider-Intake-Form-Non-Assisted-Riders-10.24.pdf",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Sacramento: ACC Rides"
+   ],
+   "ids": [
+    "c99"
+   ]
+  },
+  {
+   "url": "https://www.accsv.org/wp-content/uploads/2024/11/Rider-Intake-Form-Private-Rides-or-Assisted-Riders-10.24.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.accsv.org/wp-content/uploads/2024/11/Rider-Intake-Form-Private-Rides-or-Assisted-Riders-10.24.pdf",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Sacramento: ACC Rides"
+   ],
+   "ids": [
+    "c99"
+   ]
+  },
+  {
+   "url": "https://www.adaride.com",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.adaride.com/",
+   "title": "Home - adaride.com",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Merced: Merced County Transit",
+    "Santa Cruz: Santa Cruz METRO ParaCruz"
+   ],
+   "ids": [
+    "c161",
+    "c67"
+   ]
+  },
+  {
+   "url": "https://www.aging.ca.gov/Aging_Resources/Caring_for_the_Caregivers/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.aging.ca.gov/Aging_Resources/Caring_for_the_Caregivers/",
+   "title": "Caring for the Caregivers - Aging Resources | California Department of Aging - State of California",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Statewide: Family Caregiver Support Program"
+   ],
+   "ids": [
+    "s32"
+   ]
+  },
+  {
+   "url": "https://www.alz.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.alz.org/",
+   "title": "Alzheimer&#x27;s Association | Alzheimer&#x27;s Disease &amp; Dementia Help",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Statewide: Alzheimer's Association 24/7 Helpline"
+   ],
+   "ids": [
+    "s24"
+   ]
+  },
+  {
+   "url": "https://www.caregiver.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.caregiver.org/",
+   "title": "Home",
+   "why": "",
+   "uses": 25,
+   "resources": [
+    "Alameda: Family Caregiver Alliance",
+    "Amador: Del Oro Caregiver Resource Center",
+    "Contra Costa: Family Caregiver Alliance",
+    "Del Norte: Redwood Caregiver Resource Center",
+    "El Dorado: Del Oro Caregiver Resource Center",
+    "Lake: Redwood Caregiver Resource Center",
+    "Marin: Family Caregiver Alliance",
+    "Merced: Valley Caregiver Resource Center",
+    "Nevada: Del Oro Caregiver Resource Center",
+    "Placer: Del Oro Caregiver Resource Center",
+    "Sacramento: Del Oro Caregiver Resource Center",
+    "San Francisco: Family Caregiver Alliance",
+    "San Francisco: Institute on Aging Temporary Respite Caregiver Support",
+    "San Francisco: SF Disability & Aging Services Caregiver & Dementia Support",
+    "San Joaquin: Del Oro Caregiver Resource Center",
+    "San Mateo: Family Caregiver Alliance",
+    "Santa Barbara: Coast Caregiver Resource Center",
+    "Santa Clara: Family Caregiver Alliance",
+    "Santa Cruz: Del Mar Caregiver Resource Center",
+    "Solano: Redwood Caregiver Resource Center",
+    "Sonoma: Redwood Caregiver Resource Center",
+    "Stanislaus: Valley Caregiver Resource Center",
+    "Sutter: Del Oro Caregiver Resource Center",
+    "Yolo: Del Oro Caregiver Resource Center",
+    "Yuba: Del Oro Caregiver Resource Center"
+   ],
+   "ids": [
+    "c105",
+    "c110",
+    "c116",
+    "c124",
+    "c132",
+    "c143",
+    "c151",
+    "c16",
+    "c163",
+    "c171",
+    "c179",
+    "c188",
+    "c196",
+    "c204",
+    "c212",
+    "c24",
+    "c34",
+    "c43",
+    "c52",
+    "c6",
+    "c60",
+    "c69",
+    "c77",
+    "c85",
+    "c93"
+   ]
+  },
+  {
+   "url": "https://www.caregivercalifornia.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.caregivercalifornia.org/",
+   "title": "California Caregiver Resource Centers | Caregiver Resources",
+   "why": "",
+   "uses": 24,
+   "resources": [
+    "Alameda: Family Caregiver Alliance",
+    "Amador: Del Oro Caregiver Resource Center",
+    "Contra Costa: Family Caregiver Alliance",
+    "Del Norte: Redwood Caregiver Resource Center",
+    "El Dorado: Del Oro Caregiver Resource Center",
+    "Lake: Redwood Caregiver Resource Center",
+    "Marin: Family Caregiver Alliance",
+    "Merced: Valley Caregiver Resource Center",
+    "Nevada: Del Oro Caregiver Resource Center",
+    "Placer: Del Oro Caregiver Resource Center",
+    "Sacramento: Del Oro Caregiver Resource Center",
+    "San Francisco: Family Caregiver Alliance",
+    "San Francisco: SF Disability & Aging Services Caregiver & Dementia Support",
+    "San Joaquin: Del Oro Caregiver Resource Center",
+    "San Mateo: Family Caregiver Alliance",
+    "Santa Barbara: Coast Caregiver Resource Center",
+    "Santa Clara: Family Caregiver Alliance",
+    "Santa Cruz: Del Mar Caregiver Resource Center",
+    "Solano: Redwood Caregiver Resource Center",
+    "Sonoma: Redwood Caregiver Resource Center",
+    "Stanislaus: Valley Caregiver Resource Center",
+    "Sutter: Del Oro Caregiver Resource Center",
+    "Yolo: Del Oro Caregiver Resource Center",
+    "Yuba: Del Oro Caregiver Resource Center"
+   ],
+   "ids": [
+    "c105",
+    "c110",
+    "c124",
+    "c132",
+    "c143",
+    "c151",
+    "c16",
+    "c163",
+    "c171",
+    "c179",
+    "c188",
+    "c196",
+    "c204",
+    "c212",
+    "c24",
+    "c34",
+    "c43",
+    "c52",
+    "c6",
+    "c60",
+    "c69",
+    "c77",
+    "c85",
+    "c93"
+   ]
+  },
+  {
+   "url": "https://www.caregivercalifornia.org/find-your-local-center/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.caregivercalifornia.org/find-your-local-center/",
+   "title": "Caregiver Resources Near Me | Caregiver Resource Centers",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Statewide: California Caregiver Resource Centers"
+   ],
+   "ids": [
+    "s31"
+   ]
+  },
+  {
+   "url": "https://www.cdss.ca.gov/cdssweb/entres/forms/English/SOC295.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.cdss.ca.gov/cdssweb/entres/forms/English/SOC295.pdf",
+   "title": "",
+   "why": "",
+   "uses": 23,
+   "resources": [
+    "Alameda: Alameda County In-Home Supportive Services (IHSS)",
+    "Amador: Amador County In-Home Supportive Services (IHSS)",
+    "Contra Costa: Contra Costa County In-Home Supportive Services (IHSS)",
+    "Del Norte: Del Norte County In-Home Supportive Services (IHSS)",
+    "El Dorado: El Dorado County In-Home Supportive Services (IHSS)",
+    "Lake: Lake County In-Home Supportive Services (IHSS)",
+    "Marin: Marin County In-Home Supportive Services (IHSS)",
+    "Merced: Merced County In-Home Supportive Services (IHSS)",
+    "Nevada: Nevada County In-Home Supportive Services (IHSS)",
+    "Placer: Placer County In-Home Supportive Services (IHSS)",
+    "Sacramento: Sacramento County In-Home Supportive Services (IHSS)",
+    "San Francisco: San Francisco In-Home Supportive Services (IHSS)",
+    "San Joaquin: San Joaquin County In-Home Supportive Services (IHSS)",
+    "San Mateo: San Mateo County In-Home Supportive Services (IHSS)",
+    "Santa Barbara: Santa Barbara County In-Home Supportive Services (IHSS)",
+    "Santa Clara: Santa Clara County In-Home Supportive Services (IHSS)",
+    "Santa Cruz: Santa Cruz County In-Home Supportive Services (IHSS)",
+    "Solano: Solano County In-Home Supportive Services (IHSS)",
+    "Sonoma: Sonoma County In-Home Supportive Services (IHSS)",
+    "Stanislaus: Stanislaus County In-Home Supportive Services (IHSS)",
+    "Sutter: Sutter County In-Home Supportive Services (IHSS)",
+    "Yolo: Yolo County In-Home Supportive Services (IHSS)",
+    "Yuba: Yuba County In-Home Supportive Services (IHSS)"
+   ],
+   "ids": [
+    "c107",
+    "c126",
+    "c134",
+    "c145",
+    "c153",
+    "c165",
+    "c173",
+    "c18",
+    "c181",
+    "c190",
+    "c198",
+    "c206",
+    "c214",
+    "c26",
+    "c36",
+    "c45",
+    "c54",
+    "c62",
+    "c71",
+    "c79",
+    "c8",
+    "c87",
+    "c95"
+   ]
+  },
+  {
+   "url": "https://www.cdss.ca.gov/cdssweb/entres/forms/English/SOC873.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.cdss.ca.gov/cdssweb/entres/forms/English/SOC873.pdf",
+   "title": "",
+   "why": "",
+   "uses": 23,
+   "resources": [
+    "Alameda: Alameda County In-Home Supportive Services (IHSS)",
+    "Amador: Amador County In-Home Supportive Services (IHSS)",
+    "Contra Costa: Contra Costa County In-Home Supportive Services (IHSS)",
+    "Del Norte: Del Norte County In-Home Supportive Services (IHSS)",
+    "El Dorado: El Dorado County In-Home Supportive Services (IHSS)",
+    "Lake: Lake County In-Home Supportive Services (IHSS)",
+    "Marin: Marin County In-Home Supportive Services (IHSS)",
+    "Merced: Merced County In-Home Supportive Services (IHSS)",
+    "Nevada: Nevada County In-Home Supportive Services (IHSS)",
+    "Placer: Placer County In-Home Supportive Services (IHSS)",
+    "Sacramento: Sacramento County In-Home Supportive Services (IHSS)",
+    "San Francisco: San Francisco In-Home Supportive Services (IHSS)",
+    "San Joaquin: San Joaquin County In-Home Supportive Services (IHSS)",
+    "San Mateo: San Mateo County In-Home Supportive Services (IHSS)",
+    "Santa Barbara: Santa Barbara County In-Home Supportive Services (IHSS)",
+    "Santa Clara: Santa Clara County In-Home Supportive Services (IHSS)",
+    "Santa Cruz: Santa Cruz County In-Home Supportive Services (IHSS)",
+    "Solano: Solano County In-Home Supportive Services (IHSS)",
+    "Sonoma: Sonoma County In-Home Supportive Services (IHSS)",
+    "Stanislaus: Stanislaus County In-Home Supportive Services (IHSS)",
+    "Sutter: Sutter County In-Home Supportive Services (IHSS)",
+    "Yolo: Yolo County In-Home Supportive Services (IHSS)",
+    "Yuba: Yuba County In-Home Supportive Services (IHSS)"
+   ],
+   "ids": [
+    "c107",
+    "c126",
+    "c134",
+    "c145",
+    "c153",
+    "c165",
+    "c173",
+    "c18",
+    "c181",
+    "c190",
+    "c198",
+    "c206",
+    "c214",
+    "c26",
+    "c36",
+    "c45",
+    "c54",
+    "c62",
+    "c71",
+    "c79",
+    "c8",
+    "c87",
+    "c95"
+   ]
+  },
+  {
+   "url": "https://www.cdss.ca.gov/inforesources/ihss",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.cdss.ca.gov/in-home-supportive-services",
+   "title": "In Home Supportive Services",
+   "why": "",
+   "uses": 24,
+   "resources": [
+    "Alameda: Alameda County In-Home Supportive Services (IHSS)",
+    "Amador: Amador County In-Home Supportive Services (IHSS)",
+    "Contra Costa: Contra Costa County In-Home Supportive Services (IHSS)",
+    "Del Norte: Del Norte County In-Home Supportive Services (IHSS)",
+    "El Dorado: El Dorado County In-Home Supportive Services (IHSS)",
+    "Lake: Lake County In-Home Supportive Services (IHSS)",
+    "Marin: Marin County In-Home Supportive Services (IHSS)",
+    "Merced: Merced County In-Home Supportive Services (IHSS)",
+    "Nevada: Nevada County In-Home Supportive Services (IHSS)",
+    "Placer: Placer County In-Home Supportive Services (IHSS)",
+    "Sacramento: Sacramento County In-Home Supportive Services (IHSS)",
+    "San Francisco: San Francisco In-Home Supportive Services (IHSS)",
+    "San Joaquin: San Joaquin County In-Home Supportive Services (IHSS)",
+    "San Mateo: San Mateo County In-Home Supportive Services (IHSS)",
+    "Santa Barbara: Santa Barbara County In-Home Supportive Services (IHSS)",
+    "Santa Clara: Santa Clara County In-Home Supportive Services (IHSS)",
+    "Santa Cruz: Santa Cruz County In-Home Supportive Services (IHSS)",
+    "Solano: Solano County In-Home Supportive Services (IHSS)",
+    "Sonoma: Sonoma County In-Home Supportive Services (IHSS)",
+    "Stanislaus: Stanislaus County In-Home Supportive Services (IHSS)",
+    "Sutter: Sutter County In-Home Supportive Services (IHSS)",
+    "Tulare: Tulare County In-Home Supportive Services (IHSS)",
+    "Yolo: Yolo County In-Home Supportive Services (IHSS)",
+    "Yuba: Yuba County In-Home Supportive Services (IHSS)"
+   ],
+   "ids": [
+    "c107",
+    "c126",
+    "c134",
+    "c145",
+    "c153",
+    "c165",
+    "c173",
+    "c18",
+    "c181",
+    "c190",
+    "c198",
+    "c206",
+    "c214",
+    "c26",
+    "c36",
+    "c45",
+    "c54",
+    "c62",
+    "c71",
+    "c79",
+    "c8",
+    "c87",
+    "c95",
+    "tul7"
+   ]
+  },
+  {
+   "url": "https://www.ceresproject.org/s/Ceres-Medical-Referral-Form-Fillable.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://static1.squarespace.com/static/605b5dc033224821d80ad63a/t/69f8ef6af6f7ab711bdfe6a7/1777921971492/Ceres+Medical+Referral+Form+Fillable.pdf",
+   "title": "",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Marin: Ceres Community Project",
+    "Sonoma: Ceres Community Project"
+   ],
+   "ids": [
+    "c183",
+    "c64"
+   ]
+  },
+  {
+   "url": "https://www.communityresourcefinder.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.communityresourcefinder.org/",
+   "title": "Carelike - Provider Search",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Statewide: Alzheimer's Association 24/7 Helpline"
+   ],
+   "ids": [
+    "s24"
+   ]
+  },
+  {
+   "url": "https://www.communityresourceproject.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.communityresourceproject.org/",
+   "title": "Community Resource Project, Inc. > Home",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Sutter: Community Resource Project",
+    "Yuba: Community Resource Project"
+   ],
+   "ids": [
+    "c195",
+    "c211"
+   ]
+  },
+  {
+   "url": "https://www.dhcs.ca.gov/individuals/medicare-savings-programs-in-california/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.dhcs.ca.gov/individuals/medicare-savings-programs-in-california/",
+   "title": "Medicare Savings Programs in California | DHCS",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Statewide: Medicare Savings Programs"
+   ],
+   "ids": [
+    "s18"
+   ]
+  },
+  {
+   "url": "https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/",
+   "title": "Transportation Services | DHCS",
+   "why": "",
+   "uses": 23,
+   "resources": [
+    "Alameda: Medi-Cal Rides to Medical Appointments",
+    "Amador: Medi-Cal Rides to Medical Appointments",
+    "Contra Costa: Medi-Cal Rides to Medical Appointments",
+    "Del Norte: Medi-Cal Rides to Medical Appointments",
+    "El Dorado: Medi-Cal Rides to Medical Appointments",
+    "Lake: Medi-Cal Rides to Medical Appointments",
+    "Marin: Medi-Cal Rides to Medical Appointments",
+    "Merced: Medi-Cal Rides to Medical Appointments",
+    "Nevada: Medi-Cal Rides to Medical Appointments",
+    "Placer: Medi-Cal Rides to Medical Appointments",
+    "Sacramento: Medi-Cal Rides to Medical Appointments",
+    "San Francisco: Medi-Cal Rides to Medical Appointments",
+    "San Joaquin: Medi-Cal Rides to Medical Appointments",
+    "San Mateo: Medi-Cal Rides to Medical Appointments",
+    "Santa Barbara: Medi-Cal Rides to Medical Appointments",
+    "Santa Clara: Medi-Cal Rides to Medical Appointments",
+    "Santa Cruz: Medi-Cal Rides to Medical Appointments",
+    "Solano: Medi-Cal Rides to Medical Appointments",
+    "Sonoma: Medi-Cal Rides to Medical Appointments",
+    "Stanislaus: Medi-Cal Rides to Medical Appointments",
+    "Sutter: Medi-Cal Rides to Medical Appointments",
+    "Yolo: Medi-Cal Rides to Medical Appointments",
+    "Yuba: Medi-Cal Rides to Medical Appointments"
+   ],
+   "ids": [
+    "c108",
+    "c127",
+    "c135",
+    "c146",
+    "c154",
+    "c166",
+    "c174",
+    "c182",
+    "c19",
+    "c191",
+    "c199",
+    "c207",
+    "c215",
+    "c27",
+    "c37",
+    "c46",
+    "c55",
+    "c63",
+    "c72",
+    "c80",
+    "c88",
+    "c9",
+    "c96"
+   ]
+  },
+  {
+   "url": "https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/",
+   "title": "Transportation Services | DHCS",
+   "why": "",
+   "uses": 24,
+   "resources": [
+    "Alameda: Medi-Cal Rides to Medical Appointments",
+    "Amador: Medi-Cal Rides to Medical Appointments",
+    "Contra Costa: Medi-Cal Rides to Medical Appointments",
+    "Del Norte: Medi-Cal Rides to Medical Appointments",
+    "El Dorado: Medi-Cal Rides to Medical Appointments",
+    "Lake: Medi-Cal Rides to Medical Appointments",
+    "Marin: Medi-Cal Rides to Medical Appointments",
+    "Merced: Medi-Cal Rides to Medical Appointments",
+    "Nevada: Medi-Cal Rides to Medical Appointments",
+    "Placer: Medi-Cal Rides to Medical Appointments",
+    "Sacramento: Medi-Cal Rides to Medical Appointments",
+    "San Francisco: Medi-Cal Rides to Medical Appointments",
+    "San Joaquin: Medi-Cal Rides to Medical Appointments",
+    "San Mateo: Medi-Cal Rides to Medical Appointments",
+    "Santa Barbara: Medi-Cal Rides to Medical Appointments",
+    "Santa Clara: Medi-Cal Rides to Medical Appointments",
+    "Santa Cruz: Medi-Cal Rides to Medical Appointments",
+    "Solano: Medi-Cal Rides to Medical Appointments",
+    "Sonoma: Medi-Cal Rides to Medical Appointments",
+    "Stanislaus: Medi-Cal Rides to Medical Appointments",
+    "Sutter: Medi-Cal Rides to Medical Appointments",
+    "Tulare: Medi-Cal Rides to Medical Appointments",
+    "Yolo: Medi-Cal Rides to Medical Appointments",
+    "Yuba: Medi-Cal Rides to Medical Appointments"
+   ],
+   "ids": [
+    "c108",
+    "c127",
+    "c135",
+    "c146",
+    "c154",
+    "c166",
+    "c174",
+    "c182",
+    "c19",
+    "c191",
+    "c199",
+    "c207",
+    "c215",
+    "c27",
+    "c37",
+    "c46",
+    "c55",
+    "c63",
+    "c72",
+    "c80",
+    "c88",
+    "c9",
+    "c96",
+    "tul5"
+   ]
+  },
+  {
+   "url": "https://www.easylift.org/dial-a-ride/new-passenger-application/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.easylift.org/dial-a-ride/new-passenger-application/",
+   "title": "Eligibility &amp; Services",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Santa Barbara: Easy Lift Dial-A-Ride"
+   ],
+   "ids": [
+    "c141"
+   ]
+  },
+  {
+   "url": "https://www.foodlinktc.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://foodlinktc.org/",
+   "title": "FoodLink for Tulare County &#8211; Helping Those in Need in Tulare County",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Tulare: FoodLink for Tulare County"
+   ],
+   "ids": [
+    "tul2"
+   ]
+  },
+  {
+   "url": "https://www.getcalfresh.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.getcalfresh.org/en/",
+   "title": "CalFresh (SNAP) in California \u2013 What to Expect | GetCalFresh",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Statewide: CalFresh"
+   ],
+   "ids": [
+    "s17"
+   ]
+  },
+  {
+   "url": "https://www.mealsonwheelssb.org/get-meals.html",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.mealsonwheelssb.org/get-meals.html",
+   "title": "Get Meals - SANTA BARBARA MEALS ON WHEELS",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Santa Barbara: Santa Barbara County Meals on Wheels"
+   ],
+   "ids": [
+    "c228"
+   ]
+  },
+  {
+   "url": "https://www.mealsonwheelssolano.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.mealsonwheelssolano.org/",
+   "title": "Home - Meals on Wheels Solano County",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Solano: Meals on Wheels of Solano County"
+   ],
+   "ids": [
+    "c230"
+   ]
+  },
+  {
+   "url": "https://www.mealsonwheelssolano.org/request-meals/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.mealsonwheelssolano.org/request-meals/",
+   "title": "Request Meals - Meals on Wheels Solano County",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Solano: Meals on Wheels of Solano County"
+   ],
+   "ids": [
+    "c230"
+   ]
+  },
+  {
+   "url": "https://www.medicare.gov",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.medicare.gov/",
+   "title": "Welcome to Medicare | Medicare",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Statewide: 1-800-MEDICARE"
+   ],
+   "ids": [
+    "s10"
+   ]
+  },
+  {
+   "url": "https://www.medicare.gov/publications/11358-medicare-and-your-mental-health-benefits-getting-started.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.medicare.gov/publications/11358-medicare-and-your-mental-health-benefits-getting-started.pdf",
+   "title": "",
+   "why": "",
+   "uses": 24,
+   "resources": [
+    "Alameda: Alameda County Behavioral Health ACCESS Line",
+    "Amador: Amador County Mental Health Line",
+    "Contra Costa: Contra Costa County Mental Health Line",
+    "Del Norte: Del Norte County Mental Health Line",
+    "El Dorado: El Dorado County Mental Health Line",
+    "Lake: Lake County Mental Health Line",
+    "Marin: Marin County Mental Health Line",
+    "Merced: Merced County Mental Health Line",
+    "Nevada: Nevada County Mental Health Line",
+    "Placer: Placer County Mental Health Line",
+    "Sacramento: Sacramento County Behavioral Health Services",
+    "San Francisco: San Francisco Behavioral Health Access Line",
+    "San Joaquin: San Joaquin County Mental Health Line",
+    "San Mateo: San Mateo County Behavioral Health ACCESS Call Center",
+    "Santa Barbara: Santa Barbara County Mental Health Line",
+    "Santa Clara: Santa Clara County Behavioral Health Services Call Center",
+    "Santa Cruz: Santa Cruz County Mental Health Line",
+    "Solano: Solano County Mental Health Line",
+    "Sonoma: Sonoma County Mental Health Line",
+    "Stanislaus: Stanislaus County Mental Health Line",
+    "Statewide: Medicare Counseling Benefit",
+    "Sutter: Sutter County Mental Health Line",
+    "Yolo: Yolo County Mental Health Line",
+    "Yuba: Yuba County Mental Health Line"
+   ],
+   "ids": [
+    "c106",
+    "c125",
+    "c133",
+    "c144",
+    "c152",
+    "c164",
+    "c17",
+    "c172",
+    "c180",
+    "c189",
+    "c197",
+    "c205",
+    "c213",
+    "c25",
+    "c35",
+    "c44",
+    "c53",
+    "c61",
+    "c7",
+    "c70",
+    "c78",
+    "c86",
+    "c94",
+    "s21"
+   ]
+  },
+  {
+   "url": "https://www.momsmeals.com",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.momsmeals.com/",
+   "title": "Nutritious, Home-Delivered Meals | Mom's Meals",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Statewide: Mom's Meals"
+   ],
+   "ids": [
+    "s35"
+   ]
+  },
+  {
+   "url": "https://www.momsmeals.com/communitysupports",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.momsmeals.com/communitysupports/",
+   "title": "CalAIM Community Supports | Mom&#39;s Meals",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Statewide: Mom's Meals"
+   ],
+   "ids": [
+    "s35"
+   ]
+  },
+  {
+   "url": "https://www.momsmeals.com/our-food/nutrition/heart-friendly/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.momsmeals.com/our-food-programs/medically-tailored-meals/heart-friendly/?gad_source=1",
+   "title": "Heart-Friendly Meal Delivery | Mom&#39;s Meals",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Statewide: Mom's Meals"
+   ],
+   "ids": [
+    "s35"
+   ]
+  },
+  {
+   "url": "https://www.mowdiabloregion.org/apply-meals",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.mowdiabloregion.org/apply-meals",
+   "title": "Apply for Meals | Meals on Wheels Diablo Region",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Contra Costa: Meals on Wheels Diablo Region"
+   ],
+   "ids": [
+    "c219"
+   ]
+  },
+  {
+   "url": "https://www.mowyolo.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://mowyolo.org/",
+   "title": "Home - Meals on Wheels Yolo County",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Yolo: Meals on Wheels Yolo County"
+   ],
+   "ids": [
+    "c234"
+   ]
+  },
+  {
+   "url": "https://www.nevadacountyconnects.com",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.nevadacountyconnects.com/",
+   "title": "Transit Services | Nevada County, CA",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Nevada: Nevada County Now Paratransit"
+   ],
+   "ids": [
+    "c75"
+   ]
+  },
+  {
+   "url": "https://www.nevadacountyconnects.com/DocumentCenter/View/54840",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.nevadacountyconnects.com/DocumentCenter/View/54840/NCT2024_ADA-APP_10102024_fillable?bidId=",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Nevada: Nevada County Now Paratransit"
+   ],
+   "ids": [
+    "c75"
+   ]
+  },
+  {
+   "url": "https://www.openhand.org/sites/openhand.org/files/AAH-CS_POH_Referral%20%281%29_0.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.openhand.org/sites/openhand.org/files/AAH-CS_POH_Referral%20%281%29_0.pdf",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Alameda: Project Open Hand"
+   ],
+   "ids": [
+    "c11"
+   ]
+  },
+  {
+   "url": "https://www.openhand.org/sites/openhand.org/files/NEW%20CLIENT%20-%20Wellness%20Program%20Application%20-%20SF.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.openhand.org/sites/openhand.org/files/NEW%20CLIENT%20-%20Wellness%20Program%20Application%20-%20SF.pdf",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "San Francisco: Project Open Hand"
+   ],
+   "ids": [
+    "c117"
+   ]
+  },
+  {
+   "url": "https://www.pge.com/assets/pge/localized/en/docs/account/billing-and-assistance/care-fera-application.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.pge.com/assets/pge/localized/en/docs/account/billing-and-assistance/care-fera-application.pdf",
+   "title": "",
+   "why": "",
+   "uses": 24,
+   "resources": [
+    "Alameda: Spectrum Community Services",
+    "Amador: Amador-Tuolumne Community Action Agency",
+    "Contra Costa: Contra Costa County Community Services Bureau",
+    "Del Norte: Del Norte Senior Center",
+    "El Dorado: El Dorado County Health & Human Services",
+    "Lake: North Coast Energy Services",
+    "Marin: Community Action Marin",
+    "Merced: Merced County Community Action Agency",
+    "Nevada: Project GO",
+    "Placer: Project GO",
+    "Sacramento: Community Resource Project",
+    "San Francisco: San Francisco Peninsula Energy Programs",
+    "San Joaquin: San Joaquin County Department of Aging & Community Services",
+    "San Mateo: Central Coast Energy Services",
+    "Santa Barbara: CommUnify",
+    "Santa Clara: Sacred Heart Community Service",
+    "Santa Cruz: Central Coast Energy Services",
+    "Solano: North Coast Energy Services",
+    "Sonoma: North Coast Energy Services",
+    "Stanislaus: Central Valley Opportunity Center",
+    "Statewide: PG&E CARE and FERA Bill Discounts",
+    "Sutter: Community Resource Project",
+    "Yolo: North Coast Energy Services",
+    "Yuba: Community Resource Project"
+   ],
+   "ids": [
+    "c104",
+    "c123",
+    "c131",
+    "c142",
+    "c15",
+    "c150",
+    "c162",
+    "c170",
+    "c178",
+    "c187",
+    "c195",
+    "c203",
+    "c211",
+    "c23",
+    "c33",
+    "c42",
+    "c5",
+    "c51",
+    "c59",
+    "c68",
+    "c76",
+    "c84",
+    "c92",
+    "s12"
+   ]
+  },
+  {
+   "url": "https://www.pge.com/care",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.pge.com/en/account/billing-and-assistance/financial-assistance/california-alternate-rates-for-energy-program.html?vnt=care",
+   "title": "California Alternate Rates for Energy Program | PG&amp;E",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Statewide: PG&E CARE and FERA Bill Discounts"
+   ],
+   "ids": [
+    "s12"
+   ]
+  },
+  {
+   "url": "https://www.pge.com/medicalbaseline",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.pge.com/en/account/billing-and-assistance/financial-assistance/medical-baseline-program.html?vnt=medicalbaseline",
+   "title": "Medical Baseline Program | PG&amp;E",
+   "why": "",
+   "uses": 24,
+   "resources": [
+    "Alameda: Spectrum Community Services",
+    "Amador: Amador-Tuolumne Community Action Agency",
+    "Contra Costa: Contra Costa County Community Services Bureau",
+    "Del Norte: Del Norte Senior Center",
+    "El Dorado: El Dorado County Health & Human Services",
+    "Lake: North Coast Energy Services",
+    "Marin: Community Action Marin",
+    "Merced: Merced County Community Action Agency",
+    "Nevada: Project GO",
+    "Placer: Project GO",
+    "Sacramento: Community Resource Project",
+    "San Francisco: San Francisco Peninsula Energy Programs",
+    "San Joaquin: San Joaquin County Department of Aging & Community Services",
+    "San Mateo: Central Coast Energy Services",
+    "Santa Barbara: CommUnify",
+    "Santa Clara: Sacred Heart Community Service",
+    "Santa Cruz: Central Coast Energy Services",
+    "Solano: North Coast Energy Services",
+    "Sonoma: North Coast Energy Services",
+    "Stanislaus: Central Valley Opportunity Center",
+    "Statewide: PG&E Medical Baseline",
+    "Sutter: Community Resource Project",
+    "Yolo: North Coast Energy Services",
+    "Yuba: Community Resource Project"
+   ],
+   "ids": [
+    "c104",
+    "c123",
+    "c131",
+    "c142",
+    "c15",
+    "c150",
+    "c162",
+    "c170",
+    "c178",
+    "c187",
+    "c195",
+    "c203",
+    "c211",
+    "c23",
+    "c33",
+    "c42",
+    "c5",
+    "c51",
+    "c59",
+    "c68",
+    "c76",
+    "c84",
+    "c92",
+    "s13"
+   ]
+  },
+  {
+   "url": "https://www.sacramentofoodbank.org/find-food",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.sacramentofoodbank.org/find-food",
+   "title": "Find Food &mdash; Sacramento Food Bank &amp; Family Services",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Sacramento: Sacramento Food Bank & Family Services"
+   ],
+   "ids": [
+    "c90"
+   ]
+  },
+  {
+   "url": "https://www.sacrt.com/accessible-services/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.sacrt.com/accessible-services/",
+   "title": "Accessible Services - SacRT",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Sacramento: SacRT GO Paratransit"
+   ],
+   "ids": [
+    "c91"
+   ]
+  },
+  {
+   "url": "https://www.sacrt.com/application-for-ada-paratransit-eligibility/",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.sacrt.com/application-for-ada-paratransit-eligibility/",
+   "title": "Application for ADA Paratransit Eligibility - SacRT",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Sacramento: SacRT GO Paratransit"
+   ],
+   "ids": [
+    "c91"
+   ]
+  },
+  {
+   "url": "https://www.samtrans.com/media/34041",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.samtrans.com/media/34041",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "San Mateo: SamTrans Redi-Wheels and RediCoast"
+   ],
+   "ids": [
+    "c130"
+   ]
+  },
+  {
+   "url": "https://www.sce.com/carefera",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.sce.com/save-money/income-qualified-programs/care-fera",
+   "title": "CARE &amp; FERA | SCE",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Tulare: Southern California Edison CARE and FERA Discounts"
+   ],
+   "ids": [
+    "tul9"
+   ]
+  },
+  {
+   "url": "https://www.seniorsfirst.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://seniorsfirst.org/",
+   "title": "Seniors First &#8211; Caring for the Senior Community",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Placer: Meals on Wheels Placer County"
+   ],
+   "ids": [
+    "c226"
+   ]
+  },
+  {
+   "url": "https://www.sfmta.com/reports/applications-ada-paratransit-service",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.sfmta.com/reports/applications-ada-paratransit-service",
+   "title": "Applications for ADA Paratransit Service | SFMTA",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "San Francisco: SF Paratransit"
+   ],
+   "ids": [
+    "c103"
+   ]
+  },
+  {
+   "url": "https://www.sierraseniors.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.sierraseniors.org/",
+   "title": "Sierra Senior Services &#8211; Sierra Senior Services",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Nevada: Nevada County Meals on Wheels"
+   ],
+   "ids": [
+    "c225"
+   ]
+  },
+  {
+   "url": "https://www.sjchsa.org/Aging-Services",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.sjchsa.org/Aging-Services",
+   "title": "Aging Services",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "San Joaquin: San Joaquin County In-Home Supportive Services (IHSS)"
+   ],
+   "ids": [
+    "c126"
+   ]
+  },
+  {
+   "url": "https://www.smchealth.org/home-supportive-services",
+   "status": "OK",
+   "code": 200,
+   "final": "https://smchealth.org/division/divisions/aging-and-disability-services/aging-disability-services-programs-and-services/in-home-supportive-services/",
+   "title": "In-Home Supportive Services &#8211; San Mateo County Health",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "San Mateo: San Mateo County Aging & Disability Services TIES Line"
+   ],
+   "ids": [
+    "c128"
+   ]
+  },
+  {
+   "url": "https://www.smud.org/EAPR",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.smud.org/rebates-and-savings/discount-programs/income-eligible-discounts",
+   "title": "EAPR | SMUD",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Sacramento: SMUD Bill Discounts"
+   ],
+   "ids": [
+    "c100"
+   ]
+  },
+  {
+   "url": "https://www.smud.org/MED",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.smud.org/rebates-and-savings/discount-programs/medical-equipment-discount",
+   "title": "Medical equipment discount | SMUD",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Sacramento: SMUD Bill Discounts"
+   ],
+   "ids": [
+    "c100"
+   ]
+  },
+  {
+   "url": "https://www.stancounty.com/aging/htc-senior-meals.shtm",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.stancounty.com/aging/htc-senior-meals.shtm",
+   "title": "Senior Lunch Programs - Aging &amp; Veterans Services - Stanislaus County",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Stanislaus: Stanislaus County Meals on Wheels"
+   ],
+   "ids": [
+    "c232"
+   ]
+  },
+  {
+   "url": "https://www.valleycrc.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.valleycrc.org/",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Tulare: Valley Caregiver Resource Center"
+   ],
+   "ids": [
+    "tul6"
+   ]
+  },
+  {
+   "url": "https://www.waytogocc.com",
+   "status": "OK",
+   "code": 200,
+   "final": "https://waytogocc.com/",
+   "title": "Way to Go CC",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Contra Costa: Way to Go Contra Costa Transportation Helpline"
+   ],
+   "ids": [
+    "c22"
+   ]
+  },
+  {
+   "url": "https://www.yubasuttertransit.com/files/4600dffa3/Disability+Cert+Form+6-1-17_new+branding+01-26.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.yubasuttertransit.com/files/4600dffa3/Disability+Cert+Form+6-1-17_new+branding+01-26.pdf",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Sutter: Yuba-Sutter Transit Dial-A-Ride"
+   ],
+   "ids": [
+    "c194"
+   ]
+  },
+  {
+   "url": "https://www.yubasuttertransit.com/files/8d3f6adc9/ADA+Paratransit+Eligibility+Application+JUN+2015+_updated.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.yubasuttertransit.com/files/8d3f6adc9/ADA+Paratransit+Eligibility+Application+JUN+2015+_updated.pdf",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Sutter: Yuba-Sutter Transit Dial-A-Ride"
+   ],
+   "ids": [
+    "c194"
+   ]
+  },
+  {
+   "url": "https://yolobus.com/paratransit",
+   "status": "OK",
+   "code": 200,
+   "final": "https://yolobus.com/paratransit/",
+   "title": "Yolobus Special ADA Paratransit - Yolobus",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Yolo: Yolobus Special"
+   ],
+   "ids": [
+    "c202"
+   ]
+  },
+  {
+   "url": "https://yolobus.com/wp-content/uploads/2022/03/YolobusSpecial-Application-2013-EN.pdf",
+   "status": "OK",
+   "code": 200,
+   "final": "https://yolobus.com/wp-content/uploads/2022/03/YolobusSpecial-Application-2013-EN.pdf",
+   "title": "",
+   "why": "",
+   "uses": 1,
+   "resources": [
+    "Yolo: Yolobus Special"
+   ],
+   "ids": [
+    "c202"
+   ]
+  },
+  {
+   "url": "https://yolofoodbank.org",
+   "status": "OK",
+   "code": 200,
+   "final": "https://yolofoodbank.org/",
+   "title": "Yolo Food Bank \u2014 Nourishing Yolo County",
+   "why": "",
+   "uses": 2,
+   "resources": [
+    "Yolo: Yolo Food Bank"
+   ],
+   "ids": [
+    "c201"
+   ]
+  },
+  {
+   "url": "https://yubasuttertransit.com/dial-a-ride",
+   "status": "OK",
+   "code": 200,
+   "final": "https://www.yubasuttertransit.com/dial-a-ride-paratransit",
+   "title": "Dial-A-Ride/Paratransit - Yuba-Sutter Transit",
+   "why": "",
+   "uses": 4,
+   "resources": [
+    "Sutter: Yuba-Sutter Transit Dial-A-Ride",
+    "Yuba: Yuba-Sutter Transit Dial-A-Ride"
+   ],
+   "ids": [
+    "c194",
+    "c210"
+   ]
+  }
+ ]
+}
