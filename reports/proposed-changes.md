@@ -2,6 +2,54 @@
 
 Nothing in this file is on the live site. Each item is applied only after Catherine confirms it.
 
+## 2026-12-27 (Triple Check)
+
+Checked: 274 resources (265 on the site in 24 counties plus statewide, and the 9 Monterey resources waiting in the staff app), about 250 distinct phone numbers and 202 site links. Data check: no problems. Link check: cvoc.org (Stanislaus CVOC) returned 503 to the robot but is back up at the same address (no change); CSET still broken (item 53); Sonoma MSSP still moved (item 54); Tulare Behavioral Health and California LifeLine block robots but were confirmed through official sibling pages. Staff app (SDOHresources): no changes since Dec 23, so items 1–3 are unchanged.
+
+None of the 12-25 items has been applied. Items 1–57 in the 12-25 list below still hold, with these updates:
+
+### Updates to the 12-25 list
+- **Item 2 (changed):** the Alliance transportation page now lists the ride line as 800-700-3874, ext. 5577 (Mon–Sat 8–7). 833-244-1678 is still on the Alliance new-member page and callthecar.com/contact. Proposed: list both for Merced c72, Santa Cruz c166 and Monterey c244: "Call the Car 833-244-1678, or Alliance Member Services 800-700-3874, ext. 5577." Sources: https://thealliance.health/medi-cal-health-care/get-care/transportation-services/ ; https://thealliance.health/medi-cal-health-care/get-started/your-first-steps-as-a-new-alliance-member/
+- **Item 16 (added):** Stanislaus c186: also drop "The agency has up to 21 days to decide" (not on stanrta.org/479/ADA-Paratransit or turlocktransit.com/paratransit.html).
+- **Item 19 (changed):** Solano c169: "Call the Solano Paratransit Eligibility Call Center at 707-541-7184 (Mon–Fri, 8 to 5) to set up an in-person eligibility visit. Questions: 800-535-6883." Drop "up to 21 days". Sources: riovistacity.com/deltabreeze/page/ada-paratransit ; admin.solanocounty.com/depts/rm/public_works/paratransit.asp
+- **Item 25 (added):** San Mateo c136: add "There may be a waitlist." (1pvi.org/mealsonwheels ; 1pvi.org/nutrition-services)
+- **Item 34 (withdrawn):** Solano c173 IHSS: keep 707-784-8259 with no extension ("option 1" on the county page is for fraud reports).
+- **Item 35 (changed for c146):** Santa Barbara c146: "CenCal asks for at least 5 business days' notice." Sources: CenCal 2026 member handbook (cencalhealth.org/wp-content/uploads/2026/07/D25-26061-Member-Handbook...pdf); cencalhealth.org transportation-benefit flyer.
+- **Item 45 (added):** SF c117: relabel the link "Wellness application, only after recent major surgery (PDF)". Source: the PDF itself (Dec 2026 version); openhand.org/get-meals/how-apply.
+- **Item 49 (added):** El Dorado c42: may add "The 2027 program year is expected to open in January 2027" (county HEAP page).
+- **Item 52 (added):** apply the same Project GO wording to Placer c84 (projectgoinc.org/heap.html).
+- **Resolved, no change needed:** El Dorado c221 530-573-3130 (county Dec 2026 phone directory); Amador c15 ext. 221/290 (atcaa.org); Placer c83 "21 days" (PCT application packet); California LifeLine 866-272-0357 and 866-272-0349 are both official (CPUC LifeLine Contacts page); Alameda c5, Contra Costa c23, Marin c59 photo ID wording (agency pages); Santa Barbara c228 805-683-1565 (mealsonwheelssb.org); Sacramento c92 916-567-5200 (smud.org/EAPR); Lake c50, SF c103, SamTrans c130, Nevada c75, Amador c14 "21 days" (their applications).
+
+### New proposed changes (nothing applied)
+58. **Sutter c197 / Yuba c213 Sutter-Yuba Behavioral Health:** phone "888-923-3800" → "530-822-7200; 24/7 crisis 888-923-3800". Summary: "Call Sutter-Yuba Behavioral Health at 530-822-7200 (Monday to Friday, 8 to 5) to ask about counseling or mental health care. In a crisis, call 888-923-3800 any time, day or night." Sources: sutter.gov Sutter-Yuba Behavioral Health page; sutter.gov psychiatric emergency services page.
+59. **Statewide s31 Caregiver Resource Centers:** "...someone with an ongoing health condition, including heart conditions" → "...an adult with an ongoing, disabling health condition, such as dementia, stroke or Parkinson's." Neither official page mentions heart conditions. Sources: https://caregiver.org/californias-caregiver-resource-centers ; https://aging.ca.gov/providers_and_partners/caregiver_resource_centers/Program_Narrative_and_Fact_Sheets
+60. **Statewide s14 California LifeLine:** "Call 866-272-0357 or apply through your phone company..." → "Apply online at californialifeline.com for a discount on home or cell phone service if your income is limited or you get benefits like Medi-Cal or CalFresh. For help, call the LifeLine Call Center at 866-272-0357." Sources: https://www.cpuc.ca.gov/LifeLine ; CPUC LifeLine one-sheet 05/2026.
+61. **Statewide s23 Warm Line (with item 4):** add hours "(Mon–Wed and Fri 7 AM–11 PM; Thu 8 AM–10 PM)". Sources: cdph.ca.gov Crisis Hotlines & Resources; mentalhealthsf.org/warm-line.
+62. **Statewide s8 HICAP:** "unbiased... They don't sell anything" → "free, confidential". Sources: aging.ca.gov/HICAP ; aging.ca.gov/contact_us.
+63. **Nevada c75 Nevada County Now:** "Call 530-271-7433 to ask for an application" → "Call Nevada County Connects at 530-477-0103 (toll-free 888-660-7433) to ask for an application. Once approved, call Nevada County Now at 530-271-7433 to book rides." Links nevadacountyconnects.com → https://nevadacountyca.gov/2262/Nevada-County-Now-Paratransit-Services and https://nevadacountyca.gov/DocumentCenter/View/54840. Sources: those two county pages.
+64. **Placer c81:** name "Agency on Aging Area 4 (AAA4)" → "Aging and Disability Resource Connection (ADRC) of Placer County" (same number 800-211-4545, Mon–Fri 9–4). Sources: adrc4.specialdistrict.org/adrc-of-placer-county ; aging.ca.gov ?cc=PLA.
+65. **Marin c64 Ceres:** "free, healthy meals" → "healthy meals made for your health condition, at no cost or low cost ($15 to $35 a week) for households with limited income, in qualifying Marin ZIP codes." Sources: ceresproject.org/get-meals/for-myself-or-loved-one ; ceresproject.org/get-meals/for-your-patient.
+66. **Contra Costa c21 and Solano c168 Food Bank of Contra Costa and Solano:** add "For help applying for CalFresh, call the Food Bank's CalFresh team at 925-603-3316." Sources: foodbankccs.org/get-help/calfresh/apply-for-calfresh.html ; foodbankccs.org CalFresh brochure 2025.
+67. **Santa Clara c158 Loaves & Fishes (with item 23):** "For medically tailored meals, call 408-961-9880. They are for Santa Clara Family Health Plan Medi-Cal members with long-term health conditions or a recent hospital stay; your care team can send a referral. For Meals on Wheels (age 60+), call 408-961-9870." Sources: loavesfishes.org/meal-programs-2025 ; loavesfishes.org/keep-in-touch-2025.
+68. **Santa Barbara c141 Easy Lift:** add "Easy Lift serves the South Coast (Goleta to Carpinteria). In the Santa Maria Valley, call Santa Maria Regional Transit ADA paratransit at 805-928-5624." Sources: sbcag.org/projects/traveler-services/access ; cityofsantamaria ADA service page.
+69. **Santa Barbara c142 CommUnify (with item 43):** add "or apply online at https://www.communifysb.org/enrollment-application"; "gas or electric bill" → "gas, electric or propane bill". Sources: communifysb.org utility-payment-assistance; communifysb.org/services/community.
+70. **Santa Cruz c163 / Monterey c241 Del Mar Caregiver Resource Center:** add "for caregivers of someone with memory loss or a brain or nerve condition (such as stroke or Parkinson's) that began in adulthood. Respite may have a small sliding-scale co-pay." Source: delmarcaregiver.org/services (caregivercalifornia.org less specific).
+71. **Stanislaus c232 meals:** add "for adults 60 and older who are homebound. Frozen meals come once a week." (stancounty.com/aging/htc-senior-meals.shtm). **Merced c224:** add "for adults 60 and older who are homebound because of illness or disability" (countyofmerced.com/1492/Nutrition).
+72. **San Francisco c102 SF-Marin Food Bank:** "Call 415-824-3663 to find free groceries..." → "Find free groceries near you with the online Food Locator, or call 2-1-1. Call 415-824-3663 for help applying for CalFresh." Sources: sfmfoodbank.org/calfresh ; sfmfoodbank.org/find-food.
+
+### Could not confirm (check by phone or by hand)
+- Tulare tul1: 559-624-8000 is only on aging.ca.gov; the county page gives 559-623-0199 and 800-321-2462.
+- Merced c71 IHSS: county referral page now lists 209-354-2561 (one source); 209-385-3105 is still the Adult and Aging line.
+- Sacramento c216 Senior Legal Hotline: LSNC and the court list 916-551-2150; AAA4 lists 916-551-2140; 800-222-1753 only on a Solano page.
+- Yolo c203 / Solano c170 NCES (530-669-5700, 707-422-3200) and Lake c51 NCES 707-463-0303: official pages show only 800-233-4480.
+- Sutter c195 / Yuba c211 Community Resource Project 530-671-7590: not found on an official page this round.
+- SF c115 Rebuilding Together: funding through Dec 31, 2026; recheck in January.
+- San Mateo c137 county rides; c133 ACCESS line is for Medi-Cal or uninsured residents (one page).
+- Statewide s22 CSD hours; s21 "ask your doctor for a referral"; s35 Mom's Meals second number 866-971-6667.
+- Monterey c239 RIDES questions line (831-264-5869 on the application).
+- Nevada c73 ADRC number (one source); Del Norte c30 local line.
+- Carried over: CalFresh-help and "photo ID" wording not stated by several agencies (see 12-25 list).
+
 ## 2026-12-25 (Triple Check)
 
 Checked: 274 resources (265 on the site in 24 counties plus statewide, and the 9 new Monterey resources from the staff app). About 250 distinct phone numbers and 202 site links. Data check: no problems. Link check: 1 broken (Tulare CSET), 1 moved (Sonoma MSSP), 2 blocked (Tulare Behavioral Health: confirmed from a stored copy, heading and 800-320-1616 match; California LifeLine: CPUC names californialifeline.com as the place to apply). None of the 2026-12-23 proposals has been applied yet, so each was re-checked; the ones that still hold are repeated below. Items that changed since 12-23 are marked **(changed)** or **NEW**.
