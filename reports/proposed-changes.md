@@ -2,6 +2,51 @@
 
 Nothing in this file is on the live site. Each item is applied only after Catherine confirms it.
 
+## 2026-12-29 (Triple Check)
+
+Checked: 274 resources (265 on the site in 24 counties plus statewide, and the 9 Monterey resources waiting in the staff app), about 220 distinct phone numbers and 202 site links. Data check (scripts/check_data.py): no problems. Link check (reports branch, 2026-12-29): 200 of 202 links are fine. CSET is still broken (item 53) and Sonoma MSSP has still moved (item 54). Tulare Behavioral Health and California LifeLine block robots but were confirmed again on official sibling pages (tchhsa.org 24-hour crisis line page; cpuc.ca.gov/LifeLine). Staff app (SDOHresources): no changes since Dec 23, so items 1–3 are unchanged.
+
+None of the earlier items has been applied (main is unchanged since 9d7c5a6). Items 1–72 below still hold, with these updates.
+
+### Updates to Earlier Items
+- **Item 3, Monterey c239 MST RIDES (changed):** KEEP the 21 days. The MST RIDES brochure says "within 21 days" once all steps are done, and the steps now include an in-person interview. Proposed: "A California-licensed health care professional, such as your doctor, fills out part of the form. MST may then call you to set up an in-person interview. MST decides within 21 days after all steps are done, so apply early." Questions line: keep 1-888-MST-BUS1 (Dec 2026 MST Riders Guide). Do not use 831-264-5869 (2023 guide only) or 831-241-9028 (on no MST page). Source: https://mst.org/wp-content/media/MST_BRO_RIDES_web.pdf
+- **Item 9, Ceres extensions, Marin c64 / Sonoma c183 (on hold):** ceresproject.org/get-meals/for-your-patient now shows only "(707) 829-5833 Ext. 201", which contradicts "ext. 2 (Spanish ext. 1)". Moved to Could Not Confirm. Keep the site as it is until someone calls.
+- **Item 65, Ceres (changed):** use the safer wording "healthy meals made for your health condition, at no cost or low cost depending on your income", for Marin c64 and Sonoma c183. The $15–$35 figure and the ZIP-code limit could not be re-checked. Source: https://ceresproject.org/get-meals/for-your-patient
+- **Item 25, San Mateo c136:** still holds on 1pvi.org/mealsonwheels and 1pvi.org/nutrition-services. The county handbook shows PVI's main line (650-326-2025), not 323-2022, so it no longer counts as a source. PVI serves central and south San Mateo County.
+- **Item 69, Santa Barbara c142:** widen "gas or electric bill" to "gas, electric, oil, wood or propane bill" (communifysb.org utility-payment-assistance).
+- **Item 5, PG&E:** still holds. 800-743-5000 is a working PG&E line (outages and downed lines), not only a gas-leak line.
+- **Resolved, no change needed:** Contra Costa c29 CCHP referral PDF (June 2025 form, self-referral 877-661-6230); Alameda c7 hours; Sutter c195 / Yuba c211 530-671-7590 (communityresourceproject.org Utility-Assistance); Nevada c73 800-211-4545 (adrc4.specialdistrict.org); Santa Clara c155 "option 1", c158 408-961-9880, c152 area codes; Santa Cruz c229 ext. 100; CCES photo ID (energyservices.org/faq); San Joaquin c123 and Merced c68 photo ID (2026 LIHEAP packets); Sacramento c96 Molina ride page loads (844-292-2688); Solano c173 keep 707-784-8259 with no extension; Solano c168 CalFresh line 925-603-3316 now has two sources (foodbankccs.org/find-food/calfresh; CalFresh brochure 2025).
+
+### New Proposed Changes (nothing applied)
+73. **Nevada c80 Medi-Cal rides:** "most plans ask for 3 to 5 business days' notice" → "Partnership asks for at least 5 days' notice". It was left out of item 35. Sources: Partnership TransportationBenefitsFlyer.pdf; Partnership Nevada_Transportation.pdf (08/2026).
+74. **Santa Cruz c163 Del Mar Caregiver Resource Center (number change):** phone "831-459-6639" → "800-624-8304 (or 831-459-6639)", leading with 800-624-8304 in the summary, the same as Monterey c241. Sources: https://delmarcaregiver.org/contact ; https://caregiver.org/californias-caregiver-resource-centers
+75. **Marin c57 SF-Marin Food Bank:** same wording as item 72: "Find free groceries near you with the online Food Locator, or call 2-1-1. Call 415-824-3663 for help applying for CalFresh." Sources: sfmfoodbank.org/calfresh ; sfmfoodbank.org/find-food
+76. **Marin c58 Marin Access:** "Call 415-454-0902 to ask for an application" → "Call 415-454-0902 and choose Travel Navigators to start (or fill out the intake form online). A Travel Navigator will call you back to set up a short interview." Keep "up to 21 days". Source: marintransit.gov/marin-access-enrollment-process
+77. **Marin c223 Meals on Wheels:** add "for adults 60 and older who are homebound or frail. There is no income limit, and there may be a waiting list." Source: hhs.marincounty.gov get-meals-home page.
+78. **San Mateo c133 Behavioral Health ACCESS:** "Call 800-686-0101..." → "If you have Medi-Cal or no health insurance, call 800-686-0101..." Sources: smchealth.org/post/bhrs-access-call-center ; smchealth.org/bhrs-contacts
+79. **Santa Clara c150 Sacred Heart energy help:** "Have a recent utility bill, proof of income and a photo ID ready." → "Have your full energy bill from the last 30 days and proof of income for everyone in your home age 18 or older ready. You can also apply online at caliheapapply.com." Sources: sacredheartcs.org/energy-service-faq ; sacredheartcs.org/utility-assistance
+80. **Sutter c195 / Yuba c211 Community Resource Project:** "Call 530-671-7590 (Monday to Friday, 7:30 to 4:30) or apply online for help paying your gas, electric, propane or wood heating bill if your income is limited. Adults 60 and older get priority. Have your utility bills, proof of income (last 6 weeks of pay stubs), Social Security number and a photo ID ready. The credit can take 8 to 12 weeks." Add link https://www.communityresourceproject.org/Services/Utility-Assistance (source).
+81. **Sutter c233 / Yuba c235 Meals on Wheels:** add "for adults 60 and older. There may be a waitlist." Sources: Sutter Sheriff senior directory; agencyonaging.specialdistrict.org waitlist page.
+82. **Santa Barbara c143 Coast Caregiver Resource Center:** drop "training" and add "a free consultation" (the center lists consultation, support groups, counseling and respite). Sources: cottagehealth.org/services/rehabilitation/caregiver-services ; CCRC flyer 11/2025.
+83. **Santa Barbara c228 Meals on Wheels:** add "for adults 60 and older." Source: mealsonwheelssb.org
+84. **El Dorado c42 HEAP (optional):** "Have a recent utility bill, proof of income and a photo ID ready." → "Have your recent energy bills, proof of income for the past 30 days, a government ID and proof of citizenship (such as a birth certificate) ready." Sources: county heap-application-new.pdf ; county required-documents.pdf
+85. **Optional small additions, each from the agency's own page:** San Joaquin c123 "or apply online at CaliHeapApply.com" (sjchsa.org); CCES c131/c162/c240 "apply online at caliheapapply.com; funds are limited" (energyservices.org); Santa Clara c155 "for adults 60 and older who are homebound" (mysourcewise.com); Santa Barbara c141 Easy Lift application line 805-845-8963 (easylift.org/programs-services); Sutter c197 / Yuba c213 local crisis line 530-673-8255 (sutter.gov); Alameda c217 add Albany 510-524-9124 and Emeryville 510-596-4309 to the summary (county senior-food page).
+
+### Could Not Confirm (check by phone or by hand)
+- Ceres c64/c183 extensions (ext. 201 vs ext. 2 / Spanish ext. 1).
+- Tulare tul1/tul3 559-624-8000: only on aging.ca.gov. The county and OPA pages give 559-623-0199 and 800-321-2462.
+- Merced c71 IHSS 209-354-2561 (one county page) vs 209-385-3105.
+- Sacramento c216 Senior Legal Hotline: LSNC and the court list 916-551-2150; the site has 916-551-2140 and 800-222-1753.
+- Del Norte c33 energy help: Pacific Power lists 707-464-9013; the site has 707-464-3069. Also c30 local line; c220 meals 707-464-5511 (cited pages would not open).
+- Yolo c203 / Solano c170 / Lake c51 NCES local numbers (agency site down; PG&E shows only 800-233-4480).
+- Nevada c76 Project GO apply line 888-524-5705 (press 2) vs 916-782-3443.
+- Del Norte c31 Family Resource Center: may need ext. 2115 (one health-plan source).
+- Solano c230 Meals on Wheels 707-425-0638; Santa Barbara c145 IHSS 805-681-4550; Monterey c238 831-758-6325 (one source each).
+- Monterey c236 "Social workers there" (county page blocked this round).
+- San Mateo c137 county rides; SF c111, c113, c114, c115 wording (Rebuilding Together funding through Dec 31, 2026: recheck in January).
+- Statewide s22 CSD hours; s35 Mom's Meals second number 866-971-6667; s12 CARE 866-743-2273 (PG&E's web page now lists it only for farmworker housing, but the application and CPUC still list it for CARE).
+- Carried over: "help you apply for CalFresh" and "photo ID" wording not stated by several agencies.
+
 ## 2026-12-27 (Triple Check)
 
 Checked: 274 resources (265 on the site in 24 counties plus statewide, and the 9 Monterey resources waiting in the staff app), about 250 distinct phone numbers and 202 site links. Data check: no problems. Link check: cvoc.org (Stanislaus CVOC) returned 503 to the robot but is back up at the same address (no change); CSET still broken (item 53); Sonoma MSSP still moved (item 54); Tulare Behavioral Health and California LifeLine block robots but were confirmed through official sibling pages. Staff app (SDOHresources): no changes since Dec 23, so items 1–3 are unchanged.
