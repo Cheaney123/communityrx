@@ -182,7 +182,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Ride scheduling: Alameda Alliance (ModivCare) 855-891-7171. Member services: Alliance 877-932-2738; Kaiser 855-839-7613",
+   "phone": "Ride scheduling: Alameda Alliance (ModivCare) 855-891-7171. Member services: Alliance 877-932-2738",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -190,14 +190,14 @@
    "notes": "Alameda Alliance rides confirmed for booking; routine trips need 3 business days' notice. Other plan numbers are member services.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/",
     "Alameda Alliance ride flyer (PDF): https://alamedaalliance.org/wp-content/uploads/Transportation_Handout_v3_HR_EN.pdf"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Alameda Alliance (ModivCare) 855-891-7171. For other plans, call the member services number on your plan card and ask for a ride: Alliance 877-932-2738; Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Alameda Alliance (ModivCare) 855-891-7171. For other plans, call the member services number on your plan card and ask for a ride: Alliance 877-932-2738.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c10",
@@ -425,7 +425,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Ride scheduling: Anthem Blue Cross 877-931-4755; Health Net 855-253-6863. Member services: Anthem Blue Cross 800-407-4627; Health Net 800-675-6110; Kaiser 855-839-7613",
+   "phone": "Ride scheduling: Anthem Blue Cross 877-931-4755; Health Net 855-253-6863. Member services: Anthem Blue Cross 800-407-4627; Health Net 800-675-6110",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -433,13 +433,13 @@
    "notes": "Plans serving this county per DHCS (Apr 2026). Numbers are general member services; plans may route rides to a separate transportation line.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Anthem Blue Cross 877-931-4755; Health Net 855-253-6863. For other plans, call the member services number on your plan card and ask for a ride: Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Anthem Blue Cross 877-931-4755; Health Net 855-253-6863. For other plans, call the member services number on your plan card and ask for a ride.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c20",
@@ -621,7 +621,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Member services: Contra Costa Health Plan 877-661-6230; Kaiser 855-839-7613",
+   "phone": "Member services: Contra Costa Health Plan 877-661-6230",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -629,13 +629,13 @@
    "notes": "Plans serving this county per DHCS (Apr 2026). Numbers are general member services; plans may route rides to a separate transportation line.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). For other plans, call the member services number on your plan card and ask for a ride: Contra Costa Health Plan 877-661-6230; Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). For other plans, call the member services number on your plan card and ask for a ride: Contra Costa Health Plan 877-661-6230.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c28",
@@ -670,7 +670,7 @@
    "who": "Contra Costa Health Plan Medi-Cal members with qualifying chronic conditions (e.g., heart failure, diabetes, hypertension)",
    "how": "Provider submits CCHP MTM referral (CCHPCalAIMReferrals@cchealth.org or CCHP provider portal). Eligibility and referral pathway vary by county, diagnosis and health plan.",
    "web": "openhand.org/get-meals/how-apply",
-   "notes": "Through Contra Costa Health Plan. Kaiser Medi-Cal members: ask Kaiser (855-839-7613) about its MTM provider.",
+   "notes": "Through Contra Costa Health Plan.",
    "source": "openhand.org – How to Apply; Contra Costa Health MTM referral form (June 2025)",
    "verified": "2026-11-20",
    "flag": null,
@@ -680,7 +680,7 @@
    ],
    "summary": "Call Contra Costa Health Plan 877-661-6230 to see if you qualify. They provide healthy meals and groceries made for health conditions like heart disease or diabetes. Who qualifies depends on your diagnosis and health plan, and your care team can send a referral.",
    "zcodes": "Z59.41 Food insecurity; Z59.48 Other specified lack of adequate food",
-   "updated": "2026-11-22",
+   "updated": "2026-12-23",
    "refForm": [
     "CCHP meals referral form (PDF): https://www.cchealth.org/home/showpublisheddocument/32259/639126368135470000"
    ],
@@ -868,13 +868,13 @@
    "notes": "Partnership ride line confirmed on Partnership's transportation flyer: M–F 7–7, call 5+ days ahead. Other plan numbers are member services.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
    "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Partnership 866-828-2303.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c38",
@@ -1073,7 +1073,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Ride scheduling: Anthem Blue Cross 877-931-4755. Member services: Anthem Blue Cross 800-407-4627; Mountain Valley Health Plan 888-936-7526; Kaiser 855-839-7613",
+   "phone": "Ride scheduling: Anthem Blue Cross 877-931-4755. Member services: Anthem Blue Cross 800-407-4627; Mountain Valley Health Plan 888-936-7526",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -1081,13 +1081,13 @@
    "notes": "Plans serving this county per DHCS (Apr 2026). Numbers are general member services; plans may route rides to a separate transportation line.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Anthem Blue Cross 877-931-4755. For other plans, call the member services number on your plan card and ask for a ride: Mountain Valley Health Plan 888-936-7526; Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Anthem Blue Cross 877-931-4755. For other plans, call the member services number on your plan card and ask for a ride: Mountain Valley Health Plan 888-936-7526.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c47",
@@ -1296,13 +1296,13 @@
    "notes": "Partnership ride line confirmed on Partnership's transportation flyer: M–F 7–7, call 5+ days ahead. Other plan numbers are member services.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
    "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Partnership 866-828-2303.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c56",
@@ -1485,7 +1485,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Ride scheduling: Partnership 866-828-2303. Member services: Partnership 800-863-4155; Kaiser 855-839-7613",
+   "phone": "Ride scheduling: Partnership 866-828-2303. Member services: Partnership 800-863-4155",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -1493,13 +1493,13 @@
    "notes": "Partnership ride line confirmed on Partnership's transportation flyer: M–F 7–7, call 5+ days ahead. Other plan numbers are member services.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Partnership 866-828-2303. For other plans, call the member services number on your plan card and ask for a ride: Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Partnership 866-828-2303. For other plans, call the member services number on your plan card and ask for a ride.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c64",
@@ -1706,7 +1706,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Member services: Central California Alliance 800-700-3874",
+   "phone": "Ride scheduling: Central California Alliance (Call the Car) 833-244-1678. Member services: Central California Alliance 800-700-3874",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -1714,13 +1714,13 @@
    "notes": "Plans serving this county per DHCS (Apr 2026). Numbers are general member services; plans may route rides to a separate transportation line.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). For other plans, call the member services number on your plan card and ask for a ride: Central California Alliance 800-700-3874.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). Central California Alliance members can schedule a ride by calling 833-244-1678. For other plans, call the member services number on your plan card and ask for a ride: Central California Alliance 800-700-3874.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c73",
@@ -1909,13 +1909,13 @@
    "notes": "Partnership ride line confirmed on Partnership's transportation flyer: M–F 7–7, call 5+ days ahead. Other plan numbers are member services.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
    "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Partnership 866-828-2303.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c81",
@@ -2096,7 +2096,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Ride scheduling: Partnership 866-828-2303. Member services: Partnership 800-863-4155; Kaiser 855-839-7613",
+   "phone": "Ride scheduling: Partnership 866-828-2303. Member services: Partnership 800-863-4155",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -2104,13 +2104,13 @@
    "notes": "Partnership ride line confirmed on Partnership's transportation flyer: M–F 7–7, call 5+ days ahead. Other plan numbers are member services.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Partnership 866-828-2303. For other plans, call the member services number on your plan card and ask for a ride: Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Partnership 866-828-2303. For other plans, call the member services number on your plan card and ask for a ride.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c89",
@@ -2294,7 +2294,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Ride scheduling: Anthem Blue Cross 877-931-4755; Health Net 855-253-6863; Molina 844-292-2688. Member services: Anthem Blue Cross 800-407-4627; Health Net 800-675-6110; Molina 888-665-4621; Kaiser 855-839-7613",
+   "phone": "Ride scheduling: Anthem Blue Cross 877-931-4755; Health Net 855-253-6863; Molina 844-292-2688. Member services: Anthem Blue Cross 800-407-4627; Health Net 800-675-6110; Molina 888-665-4621",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -2302,13 +2302,13 @@
    "notes": "Plans serving this county per DHCS (Apr 2026). Numbers are general member services; plans may route rides to a separate transportation line.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Anthem Blue Cross 877-931-4755; Health Net 855-253-6863; Molina 844-292-2688. For other plans, call the member services number on your plan card and ask for a ride: Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Anthem Blue Cross 877-931-4755; Health Net 855-253-6863; Molina 844-292-2688. For other plans, call the member services number on your plan card and ask for a ride.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c97",
@@ -2585,7 +2585,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Ride scheduling: Anthem Blue Cross 877-931-4755. Member services: Anthem Blue Cross 800-407-4627; SF Health Plan 800-288-5555; Kaiser 855-839-7613",
+   "phone": "Ride scheduling: Anthem Blue Cross 877-931-4755. Member services: Anthem Blue Cross 800-407-4627; SF Health Plan 800-288-5555",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -2593,13 +2593,13 @@
    "notes": "Plans serving this county per DHCS (Apr 2026). Numbers are general member services; plans may route rides to a separate transportation line.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Anthem Blue Cross 877-931-4755. For other plans, call the member services number on your plan card and ask for a ride: SF Health Plan 800-288-5555; Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Anthem Blue Cross 877-931-4755. For other plans, call the member services number on your plan card and ask for a ride: SF Health Plan 800-288-5555.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c109",
@@ -3016,7 +3016,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Ride scheduling: Health Net 855-253-6863. Member services: Health Net 800-675-6110; Health Plan of San Joaquin 888-936-7526; Kaiser 855-839-7613",
+   "phone": "Ride scheduling: Health Net 855-253-6863. Member services: Health Net 800-675-6110; Health Plan of San Joaquin 888-936-7526",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -3024,13 +3024,13 @@
    "notes": "Plans serving this county per DHCS (Apr 2026). Numbers are general member services; plans may route rides to a separate transportation line.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Health Net 855-253-6863. For other plans, call the member services number on your plan card and ask for a ride: Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Health Net 855-253-6863. For other plans, call the member services number on your plan card and ask for a ride.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c128",
@@ -3214,7 +3214,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Member services: Health Plan of San Mateo 800-750-4776; Kaiser 855-839-7613",
+   "phone": "Member services: Health Plan of San Mateo 800-750-4776",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -3222,13 +3222,13 @@
    "notes": "Plans serving this county per DHCS (Apr 2026). Numbers are general member services; plans may route rides to a separate transportation line.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). For other plans, call the member services number on your plan card and ask for a ride: Health Plan of San Mateo 800-750-4776; Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). For other plans, call the member services number on your plan card and ask for a ride: Health Plan of San Mateo 800-750-4776.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c136",
@@ -3483,13 +3483,13 @@
    "notes": "Book with VTS at least 2 business days ahead (5 business days for provider-prescribed NEMT). Previous number 877-814-1862 was incorrect.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
    "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: CenCal (Ventura Transit System) 855-659-4600.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c147",
@@ -3667,7 +3667,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Ride scheduling: Anthem Blue Cross 877-931-4755. Member services: Anthem Blue Cross 800-407-4627; Santa Clara Family Health Plan 800-260-2055; Kaiser 855-839-7613",
+   "phone": "Ride scheduling: Anthem Blue Cross 877-931-4755. Member services: Anthem Blue Cross 800-407-4627; Santa Clara Family Health Plan 800-260-2055",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -3675,13 +3675,13 @@
    "notes": "Plans serving this county per DHCS (Apr 2026). Numbers are general member services; plans may route rides to a separate transportation line.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Anthem Blue Cross 877-931-4755. For other plans, call the member services number on your plan card and ask for a ride: Santa Clara Family Health Plan 800-260-2055; Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Anthem Blue Cross 877-931-4755. For other plans, call the member services number on your plan card and ask for a ride: Santa Clara Family Health Plan 800-260-2055.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c155",
@@ -3960,7 +3960,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Member services: Central California Alliance 800-700-3874; Kaiser 855-839-7613",
+   "phone": "Ride scheduling: Central California Alliance (Call the Car) 833-244-1678. Member services: Central California Alliance 800-700-3874",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -3968,13 +3968,13 @@
    "notes": "Plans serving this county per DHCS (Apr 2026). Numbers are general member services; plans may route rides to a separate transportation line.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). For other plans, call the member services number on your plan card and ask for a ride: Central California Alliance 800-700-3874; Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). Central California Alliance members can schedule a ride by calling 833-244-1678. For other plans, call the member services number on your plan card and ask for a ride: Central California Alliance 800-700-3874.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c167",
@@ -4153,7 +4153,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Ride scheduling: Partnership 866-828-2303. Member services: Partnership 800-863-4155; Kaiser 855-839-7613",
+   "phone": "Ride scheduling: Partnership 866-828-2303. Member services: Partnership 800-863-4155",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -4161,13 +4161,13 @@
    "notes": "Partnership ride line confirmed on Partnership's transportation flyer: M–F 7–7, call 5+ days ahead. Other plan numbers are member services.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Partnership 866-828-2303. For other plans, call the member services number on your plan card and ask for a ride: Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Partnership 866-828-2303. For other plans, call the member services number on your plan card and ask for a ride.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c175",
@@ -4353,7 +4353,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Ride scheduling: Partnership 866-828-2303. Member services: Partnership 800-863-4155; Kaiser 855-839-7613",
+   "phone": "Ride scheduling: Partnership 866-828-2303. Member services: Partnership 800-863-4155",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -4361,13 +4361,13 @@
    "notes": "Partnership ride line confirmed on Partnership's transportation flyer: M–F 7–7, call 5+ days ahead. Other plan numbers are member services.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Partnership 866-828-2303. For other plans, call the member services number on your plan card and ask for a ride: Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Partnership 866-828-2303. For other plans, call the member services number on your plan card and ask for a ride.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c183",
@@ -4568,7 +4568,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Ride scheduling: Health Net 855-253-6863. Member services: Health Net 800-675-6110; Health Plan of San Joaquin 888-936-7526; Kaiser 855-839-7613",
+   "phone": "Ride scheduling: Health Net 855-253-6863. Member services: Health Net 800-675-6110; Health Plan of San Joaquin 888-936-7526",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -4576,13 +4576,13 @@
    "notes": "Plans serving this county per DHCS (Apr 2026). Numbers are general member services; plans may route rides to a separate transportation line.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Health Net 855-253-6863. For other plans, call the member services number on your plan card and ask for a ride: Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Health Net 855-253-6863. For other plans, call the member services number on your plan card and ask for a ride.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c192",
@@ -4765,7 +4765,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Ride scheduling: Partnership 866-828-2303. Member services: Partnership 800-863-4155; Kaiser 855-839-7613",
+   "phone": "Ride scheduling: Partnership 866-828-2303. Member services: Partnership 800-863-4155",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -4773,13 +4773,13 @@
    "notes": "Partnership ride line confirmed on Partnership's transportation flyer: M–F 7–7, call 5+ days ahead. Other plan numbers are member services.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Partnership 866-828-2303. For other plans, call the member services number on your plan card and ask for a ride: Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Partnership 866-828-2303. For other plans, call the member services number on your plan card and ask for a ride.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c200",
@@ -4960,7 +4960,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Ride scheduling: Partnership 866-828-2303. Member services: Partnership 800-863-4155; Kaiser 855-839-7613",
+   "phone": "Ride scheduling: Partnership 866-828-2303. Member services: Partnership 800-863-4155",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -4968,13 +4968,13 @@
    "notes": "Partnership ride line confirmed on Partnership's transportation flyer: M–F 7–7, call 5+ days ahead. Other plan numbers are member services.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Partnership 866-828-2303. For other plans, call the member services number on your plan card and ask for a ride: Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Partnership 866-828-2303. For other plans, call the member services number on your plan card and ask for a ride.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c208",
@@ -5150,7 +5150,7 @@
    "need": "Transportation",
    "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
    "name": "Medi-Cal Rides to Medical Appointments",
-   "phone": "Ride scheduling: Partnership 866-828-2303. Member services: Partnership 800-863-4155; Kaiser 855-839-7613",
+   "phone": "Ride scheduling: Partnership 866-828-2303. Member services: Partnership 800-863-4155",
    "medi": "Yes",
    "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
    "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
@@ -5158,13 +5158,13 @@
    "notes": "Partnership ride line confirmed on Partnership's transportation flyer: M–F 7–7, call 5+ days ahead. Other plan numbers are member services.",
    "source": "Anthem, Health Net and Molina Medi-Cal transportation pages; DHCS Transportation Services",
    "verified": "2026-11-20",
-   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line; the Kaiser ride line is not confirmed.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
    "links": [
     "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
    ],
-   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Partnership 866-828-2303. For other plans, call the member services number on your plan card and ask for a ride: Kaiser 855-839-7613.",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Partnership 866-828-2303. For other plans, call the member services number on your plan card and ask for a ride.",
    "zcodes": "Z59.82 Transportation insecurity",
-   "updated": "2026-11-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "c216",
@@ -5639,6 +5639,752 @@
    "summary": "Call Meals on Wheels Yuba-Sutter at 530-670-0033 to sign up. They deliver healthy meals to your home if shopping or cooking is hard for you.",
    "zcodes": "Z59.41 Food insecurity; Z59.48 Other specified lack of adequate food",
    "updated": "2026-11-22"
+  },
+  {
+   "county": "Monterey",
+   "id": "c236",
+   "need": "Aging & caregiver info (AAA)",
+   "label": "Monterey County Area Agency on Aging (Information, Referral & Assistance)",
+   "name": "Monterey County Area Agency on Aging",
+   "phone": "831-755-4466 (King City office 831-385-7400)",
+   "medi": "No",
+   "who": "Adults 60+, adults with disabilities and family caregivers; any insurance",
+   "how": "Patient/caregiver calls, or SW 3-way warm call. Ask about home-delivered meals, family caregiver support, transportation programs, HICAP.",
+   "web": "countyofmonterey.gov/aaa/resources",
+   "notes": "Same line as County Aging & Adult Services (also takes APS reports 24/7). HICAP (Alliance on Aging): 800-434-0222.",
+   "source": "County of Monterey Area Agency on Aging and Aging & Adult Services pages; CA Dept of Aging (Monterey); OPA Monterey resources",
+   "flag": null,
+   "links": [
+    "Monterey County AAA resources: https://www.countyofmonterey.gov/government/departments-i-z/social-services/area-agency-on-aging/resources",
+    "Find local services for older adults: https://aging.ca.gov/Find_Services_in_My_County"
+   ],
+   "summary": "Call 831-755-4466 and tell them what would be most helpful to you. Social workers there can help you find local services like meals delivered to your home, rides, help at home, Medicare counseling, and support for family caregivers.",
+   "zcodes": "Z74.2 Need for assistance at home and no other household member able to render care; Z60.2 Problems related to living alone",
+   "refHow": "Call the Information, Referral & Assistance helpline at 831-755-4466 (King City 831-385-7400). No online referral form found.",
+   "refForm": [],
+   "verified": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  {
+   "county": "Monterey",
+   "id": "c237",
+   "need": "Food",
+   "label": "Food bank / pantry – Food Bank for Monterey County",
+   "name": "Food Bank for Monterey County",
+   "phone": "831-758-1523",
+   "medi": "No",
+   "who": "Open to all; senior food box (CSFP) is 60+ and income-based",
+   "how": "Give number; patient calls for nearest distribution, senior box or delivery options. Pair with CalFresh screen (see Statewide) and Nutritionist.",
+   "web": "foodbankformontereycounty.org",
+   "notes": null,
+   "source": "County of Monterey food security resources page; Feeding America food bank locator",
+   "flag": null,
+   "links": [
+    "Apply for CalFresh online (BenefitsCal): https://benefitscal.com",
+    "https://www.foodbankformontereycounty.org"
+   ],
+   "summary": "Call 831-758-1523 to find a free food distribution near your home. They can also help you apply for CalFresh, which gives you money each month for groceries.",
+   "zcodes": "Z59.41 Food insecurity; Z59.48 Other specified lack of adequate food",
+   "verified": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  {
+   "county": "Monterey",
+   "id": "c238",
+   "need": "Food",
+   "label": "Home-delivered meals – Meals on Wheels (Monterey Peninsula / Salinas Valley)",
+   "name": "Monterey County Meals on Wheels",
+   "phone": "Monterey Peninsula: 831-375-4454; Salinas and Salinas Valley: 831-758-6325",
+   "medi": "No",
+   "who": "Homebound adults 60+ who can't shop or cook for themselves (spouse may also qualify)",
+   "how": "Patient, family or SW calls the program for their area to request intake; the program does a phone or home assessment. Suggested donation; no one turned away.",
+   "web": "mowmp.org; mowsalinas.org",
+   "notes": "Peninsula: Monterey, Pacific Grove, Carmel, Seaside, Marina and nearby. Salinas Valley: Salinas, Castroville, Prunedale, Gonzales, Soledad, Greenfield, King City and nearby.",
+   "source": "County of Monterey Area Agency on Aging resources page (Home Delivered Meals)",
+   "flag": null,
+   "links": [
+    "[Meals on Wheels of the Monterey Peninsula](https://www.mowmp.org)",
+    "[Meals on Wheels of the Salinas Valley](https://www.mowsalinas.org)"
+   ],
+   "summary": "Call Meals on Wheels to sign up for healthy meals delivered to your home if shopping or cooking is hard for you. Monterey Peninsula: 831-375-4454. Salinas and Salinas Valley: 831-758-6325.",
+   "zcodes": "Z59.41 Food insecurity; Z59.48 Other specified lack of adequate food",
+   "refHow": "Call the program for the patient's area (Peninsula 831-375-4454; Salinas Valley 831-758-6325) to start intake. No online referral form found.",
+   "refForm": [],
+   "verified": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  {
+   "county": "Monterey",
+   "id": "c239",
+   "need": "Transportation",
+   "label": "Paratransit / dial-a-ride – MST RIDES",
+   "name": "MST RIDES (Monterey-Salinas Transit)",
+   "phone": "1-888-MST-BUS1 (1-888-678-2871), Mon–Fri 8–5",
+   "medi": "No",
+   "who": "Disability or health condition that prevents using the fixed-route bus; any insurance",
+   "how": "Check MA plan transportation benefit first. Patient (or SW on 3-way) calls MST Mobility to request the RIDES application; a medical provider completes a form and the patient has an interview with MST's eligibility specialist. MST has up to 21 days after a complete application, so start before cardiac rehab begins.",
+   "web": "mst.org",
+   "notes": "MST Mobility also runs travel training, taxi vouchers and the TRIP mileage reimbursement program. TDD 831-393-8111. Email mobility@mst.org.",
+   "source": "MST Mobility RIDES application and Mobility Advisory Committee documents (mst.org); CSUMB accessibility page; confirmed by Catherine Heaney 2026-12-23",
+   "flag": null,
+   "links": [
+    "https://mst.org"
+   ],
+   "summary": "Call MST at 1-888-MST-BUS1 (1-888-678-2871), Monday to Friday, 8 to 5, to ask for a RIDES application. RIDES is a shared-ride van for people who have trouble using the regular bus because of a health condition or disability. Your doctor fills out part of the form, and MST has up to 21 days to decide, so apply early. If you have an appointment before then, call the number on your health plan card to ask about rides.",
+   "zcodes": "Z59.82 Transportation insecurity",
+   "refHow": "Call MST at 1-888-MST-BUS1 (1-888-678-2871), Mon–Fri 8–5, or email mobility@mst.org to request the RIDES application; the patient's medical provider completes the professional verification and MST schedules an eligibility interview.",
+   "refForm": [],
+   "verified": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  {
+   "county": "Monterey",
+   "id": "c240",
+   "need": "Utilities",
+   "label": "Energy bill help (LIHEAP) – Central Coast Energy Services",
+   "name": "Central Coast Energy Services",
+   "phone": "888-728-3637",
+   "medi": "No",
+   "who": "Income-based (federal LIHEAP guidelines); any insurance",
+   "how": "Patient calls to apply; have recent utility bill, income proof and ID ready. Also screen for PG&E CARE/FERA and Medical Baseline (Statewide).",
+   "web": "energyservices.org",
+   "notes": null,
+   "source": "CA Dept of Community Services & Development – LIHEAP provider allocations (Monterey: Central Coast Energy Services)",
+   "flag": null,
+   "links": [
+    "Energy bill help: https://www.csd.ca.gov/Pages/Assistance-PayingMyEnergyBills.aspx",
+    "PG&E CARE/FERA application (PDF): https://www.pge.com/assets/pge/localized/en/docs/account/billing-and-assistance/care-fera-application.pdf",
+    "PG&E Medical Baseline: https://www.pge.com/medicalbaseline"
+   ],
+   "summary": "Call 888-728-3637 to apply for help paying your gas or electric bill if your income is limited. Have a recent utility bill, proof of income and a photo ID ready.",
+   "zcodes": "Z59.861 Financial insecurity, difficulty paying for utilities; Z59.12 Inadequate housing utilities",
+   "verified": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  {
+   "county": "Monterey",
+   "id": "c241",
+   "need": "Caregiver (strain, lack of support)",
+   "label": "Caregiver support & respite – Del Mar Caregiver Resource Center",
+   "name": "Del Mar Caregiver Resource Center",
+   "phone": "831-459-6639",
+   "medi": "No",
+   "who": "Unpaid family caregivers of adults with chronic or disabling conditions (e.g., dementia, stroke)",
+   "how": "Caregiver self-refers by phone; free consultation, respite, support groups, training.",
+   "web": "delmarcaregiver.org",
+   "notes": "Serves Monterey, San Benito and Santa Cruz counties. Toll-free 800-624-8304.",
+   "source": "Family Caregiver Alliance – CA Caregiver Resource Centers list (caregiver.org)",
+   "flag": null,
+   "links": [
+    "California Caregiver Resource Centers: https://www.caregivercalifornia.org",
+    "[Family Caregiver Alliance](https://www.caregiver.org)"
+   ],
+   "summary": "Your caregiver can call 831-459-6639 (toll-free 800-624-8304) to set up a free consultation. They offer free support for family members who help care for you, including counseling, support groups, training and short breaks (respite).",
+   "zcodes": "Z63.6 Dependent relative needing care at home; Z74.2 Need for assistance at home and no other household member able to render care",
+   "verified": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  {
+   "county": "Monterey",
+   "id": "c242",
+   "need": "Behavioral health",
+   "label": "Mental health access & crisis line – Monterey County Behavioral Health",
+   "name": "Monterey County Behavioral Health ACCESS Line",
+   "phone": "888-258-6029",
+   "medi": "Ongoing specialty MH: Yes. Crisis: No",
+   "who": "County specialty mental health is a Medi-Cal benefit; crisis response is open to all",
+   "how": "Medicare/commercial patients: use for crisis only and route ongoing care via MD/plan BH benefit. Imminent risk: 988 or 911. Routine positive mood screens go to AI-CBT, not here.",
+   "web": "countyofmonterey.gov (Behavioral Health)",
+   "notes": "County lists ACCESS as its access and after-hours line. Community Crisis Line of Monterey County (24/7, English and Spanish): 866-615-1060.",
+   "source": "County of Monterey Behavioral Health – Contact Us and crisis services pages",
+   "flag": null,
+   "links": [
+    "Medicare mental health benefits (PDF): https://www.medicare.gov/publications/11358-medicare-and-your-mental-health-benefits-getting-started.pdf",
+    "988 Lifeline: https://988lifeline.org"
+   ],
+   "summary": "Call 888-258-6029 to talk with someone who can connect you to counseling or mental health care. If you have Medicare, your doctor can also refer you to a counselor.",
+   "summaryByMedi": {
+    "yes": "If you have Medi-Cal, call 888-258-6029 to get connected to county mental health care, like counseling.",
+    "no": "For ongoing counseling, ask your doctor for a referral or call the number on your health plan card. If you are ever in crisis, you can call or text 988 anytime.",
+    "unsure": "If you have Medi-Cal, call 888-258-6029 to get connected to county mental health care. If you have Medicare or other insurance, ask your doctor for a referral or call the number on your plan card."
+   },
+   "zcodes": "N/A: not an SDOH Z-code (clinical diagnosis applies)",
+   "verified": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  {
+   "county": "Monterey",
+   "id": "c243",
+   "need": "Caregiver (strain, lack of support)",
+   "label": "In-home help for Medi-Cal members (IHSS) – Monterey County IHSS",
+   "name": "Monterey County In-Home Supportive Services (IHSS)",
+   "phone": "831-755-4466 (King City 831-385-7400)",
+   "medi": "Yes",
+   "who": "Medi-Cal enrollees who need help to stay safely at home",
+   "how": "Patient applies with county IHSS (phone or SOC 295). Requires health care certification (SOC 873) from a licensed provider. Not Medi-Cal? Refer to AAA instead.",
+   "web": "countyofmonterey.gov (Aging & Adult Services)",
+   "notes": "IHSS is run by County Aging & Adult Services, which shares the 831-755-4466 line with the AAA helpline.",
+   "source": "County of Monterey Aging & Adult Services and DSS office locations pages",
+   "flag": null,
+   "links": [
+    "IHSS application (SOC 295): https://www.cdss.ca.gov/cdssweb/entres/forms/English/SOC295.pdf",
+    "Doctor's form (SOC 873): https://www.cdss.ca.gov/cdssweb/entres/forms/English/SOC873.pdf",
+    "About IHSS: https://www.cdss.ca.gov/inforesources/ihss"
+   ],
+   "summary": "Call 831-755-4466 (King City 831-385-7400) to apply. In-Home Supportive Services (IHSS) can pay for a caregiver to help you at home with bathing, meals, housekeeping and errands. The county will check your Medi-Cal eligibility and what help you need to live safely at home. A family member can become your paid caregiver after you're approved and they enroll as a provider. Your doctor will need to fill out a health form.",
+   "zcodes": "Z63.6 Dependent relative needing care at home; Z74.2 Need for assistance at home and no other household member able to render care",
+   "refHow": "Call Aging & Adult Services at 831-755-4466 to start an IHSS application, or send a completed SOC 295. The provider completes the SOC 873 health certification.",
+   "refForm": [
+    "IHSS application (SOC 295): https://www.cdss.ca.gov/cdssweb/entres/forms/English/SOC295.pdf"
+   ],
+   "verified": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  {
+   "county": "Monterey",
+   "id": "c244",
+   "need": "Transportation",
+   "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
+   "name": "Medi-Cal Rides to Medical Appointments",
+   "phone": "Ride scheduling: Central California Alliance (Call the Car) 833-244-1678. Member services: Alliance 800-700-3874",
+   "medi": "Yes",
+   "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
+   "how": "Alliance members: schedule with Call the Car at least 7 business days ahead. Wheelchair or litter van (NEMT): call the Alliance at 800-700-3874; needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
+   "web": "thealliance.health/for-members/get-care/transportation-services",
+   "notes": "Central California Alliance for Health is Monterey's Medi-Cal plan.",
+   "source": "Central California Alliance for Health – Living Healthy (transportation); DHCS ACWDL 23-32E; DHCS Transportation Services; Call the Car number confirmed by Catherine Heaney 2026-12-23",
+   "flag": null,
+   "links": [
+    "Alliance transportation: https://thealliance.health/for-members/get-care/transportation-services",
+    "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
+   ],
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Central California Alliance members can schedule a ride by calling 833-244-1678 at least 7 business days before the appointment. For other plans, call the member services number on your plan card and ask for a ride.",
+   "zcodes": "Z59.82 Transportation insecurity",
+   "verified": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "c245",
+   "county": "Tulare",
+   "need": "Aging & caregiver info (AAA)",
+   "name": "Kings/Tulare Area Agency on Aging",
+   "phone": "559-624-8000; toll-free 800-321-2462",
+   "medi": "No",
+   "summary": "Call 559-624-8000 (toll-free 800-321-2462) and tell them what would be most helpful to you. They can help you find local services like meals delivered to your home, rides, help at home, Medicare counseling, and support for family caregivers.",
+   "links": [
+    "Find local services for older adults: https://aging.ca.gov/Find_Services_in_My_County/My_County/?cc=TUL"
+   ],
+   "source": "CA Dept of Aging, Find Services in My County (Kings/Tulare); City of Visalia FAQ (800-321-2462)",
+   "who": "Adults 60+ and family caregivers; any insurance",
+   "how": "Patient/caregiver calls, or SW 3-way warm call. Ask about home-delivered meals, family caregiver support, transportation programs, HICAP.",
+   "zcodes": "Z74.2 Need for assistance at home and no other household member able to render care; Z60.2 Problems related to living alone",
+   "label": "Senior information & assistance – Kings/Tulare Area Agency on Aging",
+   "web": "aging.ca.gov/Find_Services_in_My_County/My_County/?cc=TUL",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-22",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c246",
+   "county": "Tulare",
+   "need": "Food",
+   "name": "FoodLink for Tulare County",
+   "phone": "559-651-3663",
+   "medi": "No",
+   "summary": "Call FoodLink at 559-651-3663 to find free groceries and food distributions near you, with days and times. It's a good idea to call before you go to confirm hours.",
+   "links": [
+    "FoodLink for Tulare County: https://www.foodlinktc.org",
+    "Apply for CalFresh online (BenefitsCal): https://benefitscal.com"
+   ],
+   "source": "Assembly District 33 resource list; feedam.org listing (Exeter main office)",
+   "who": "Open to all; senior food box (CSFP) is 60+ and income-based",
+   "how": "Give number; patient calls for nearest pantry, senior box or delivery options. Pair with CalFresh screen (see Statewide) and Nutritionist.",
+   "zcodes": "Z59.41 Food insecurity; Z59.48 Other specified lack of adequate food",
+   "label": "Food bank / pantry – FoodLink for Tulare County",
+   "web": "www.foodlinktc.org",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-22",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c247",
+   "county": "Tulare",
+   "need": "Food",
+   "name": "Home-Delivered Meals for Older Adults",
+   "phone": "800-321-2462",
+   "medi": "No",
+   "summary": "If you are 60 or older and it's hard to shop or cook, call the Kings/Tulare Area Agency on Aging at 800-321-2462 to ask about meals delivered to your home or served at a senior center near you.",
+   "links": [],
+   "source": "City of Visalia FAQ on meal delivery; Fresno State Tulare Longevity report",
+   "who": "Homebound adults 60+ who can't shop or cook for themselves (spouse may also qualify)",
+   "how": "Patient or caregiver calls to register; an assessment is usually required before meals start.",
+   "zcodes": "Z59.41 Food insecurity; Z59.48 Other specified lack of adequate food",
+   "label": "Home-delivered meals – Home-Delivered Meals for Older Adults",
+   "web": null,
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-22",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c248",
+   "county": "Tulare",
+   "need": "Transportation",
+   "name": "RIDE Tulare County",
+   "phone": "559-372-2290",
+   "medi": "No",
+   "summary": "Call RIDE Tulare County at 559-372-2290 to book a shared ride or ask about dial-a-ride and paratransit for people who have trouble using the regular bus. Wheelchair-accessible vehicles are available. If you live in Visalia, ask about Visalia Transit Dial-A-Ride.",
+   "links": [
+    "RIDE Tulare County: https://ridetc.org"
+   ],
+   "source": "TCAG/TCRTA Transport flyer; City of Tulare transit page; City of Exeter RIDE page",
+   "who": "Older adults and people with disabilities (see eligibility in the patient text); any insurance",
+   "how": "Check MA plan transportation benefit first. Patient (or SW on 3-way) calls to book; book at least a day ahead.",
+   "zcodes": "Z59.82 Transportation insecurity",
+   "label": "Dial-a-ride / paratransit – RIDE Tulare County",
+   "web": "ridetc.org",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-22",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c249",
+   "county": "Tulare",
+   "need": "Transportation",
+   "name": "Medi-Cal Rides to Medical Appointments",
+   "phone": "Ride scheduling: Anthem Blue Cross 877-931-4755; Health Net 855-253-6863. Member services: Anthem Blue Cross 800-407-4627; Health Net 800-675-6110",
+   "medi": "Yes",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Anthem Blue Cross 877-931-4755; Health Net 855-253-6863. For other plans, call the member services number on your plan card and ask for a ride.",
+   "links": [
+    "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
+   ],
+   "source": "Ride lines from SDOHresources verified records (Anthem, Health Net); DHCS Tulare HCBS list (plans)",
+   "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
+   "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
+   "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
+   "web": "www.dhcs.ca.gov/services/medi-cal-resources/transportation-services",
+   "notes": "Plans serving this county per DHCS (Apr 2026). Numbers are general member services; plans may route rides to a separate transportation line.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
+   "zcodes": "Z59.82 Transportation insecurity",
+   "verified": "2026-12-22",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c250",
+   "county": "Tulare",
+   "need": "Caregiver (strain, lack of support)",
+   "name": "Valley Caregiver Resource Center",
+   "phone": "559-224-9154; toll-free 800-541-8614",
+   "medi": "No",
+   "summary": "Your caregiver can call 559-224-9154 (toll-free 800-541-8614) to set up a free consultation. They offer free support for family members who help care for you, including counseling, support groups, training and short breaks (respite).",
+   "links": [
+    "Valley Caregiver Resource Center: https://www.valleycrc.org"
+   ],
+   "source": "DHCS Caregiver Resource Centers list (Valley CRC serves Tulare); Family Caregiver Alliance CRC directory",
+   "who": "Unpaid family caregivers of adults with chronic or disabling conditions (e.g., dementia, stroke)",
+   "how": "Caregiver self-refers by phone; free consultation, respite, support groups, training.",
+   "zcodes": "Z63.6 Dependent relative needing care at home; Z74.2 Need for assistance at home and no other household member able to render care",
+   "label": "Caregiver support & respite – Valley Caregiver Resource Center",
+   "web": "www.valleycrc.org",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-22",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c251",
+   "county": "Tulare",
+   "need": "Caregiver (strain, lack of support)",
+   "name": "Tulare County In-Home Supportive Services (IHSS)",
+   "phone": "559-623-0600; toll-free 800-571-9555",
+   "medi": "Yes",
+   "summary": "Call 559-623-0600 (toll-free 800-571-9555) to apply. In-Home Supportive Services (IHSS) can pay for a caregiver to help you at home with bathing, meals, housekeeping and errands. The county will check your Medi-Cal eligibility and what help you need.",
+   "links": [
+    "About IHSS: https://www.cdss.ca.gov/inforesources/ihss"
+   ],
+   "source": "DHCS Tulare County HCBS resource list",
+   "flag": "Number from DHCS county list; confirm on the county website.",
+   "who": "Medi-Cal enrollees who need help to stay safely at home",
+   "how": "Patient applies with county IHSS (phone or SOC 295). Requires health care certification (SOC 873) from a licensed provider. Not Medi-Cal? Refer to AAA instead.",
+   "zcodes": "Z63.6 Dependent relative needing care at home; Z74.2 Need for assistance at home and no other household member able to render care",
+   "label": "In-home help for Medi-Cal members (IHSS) – Tulare County In-Home Supportive Services (IHSS)",
+   "web": null,
+   "notes": null,
+   "verified": "2026-12-22",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c252",
+   "county": "Tulare",
+   "need": "Utilities",
+   "name": "CSET Energy Bill Help",
+   "phone": "844-224-1316",
+   "medi": "No",
+   "summary": "Call CSET's Energy Assistance Hotline at 844-224-1316 to apply for help paying your gas, electric or propane bill if your income is limited. A representative will set up an appointment with you.",
+   "links": [
+    "CSET energy assistance: https://www.cset.org/energy-assistance"
+   ],
+   "source": "CSET press release and LIHEAP flyer",
+   "who": "Income-based (federal LIHEAP guidelines); any insurance",
+   "how": "Patient calls to apply; have recent utility bill, income proof and ID ready. Also screen for PG&E CARE/FERA and Medical Baseline (Statewide).",
+   "zcodes": "Z59.861 Financial insecurity, difficulty paying for utilities; Z59.12 Inadequate housing utilities",
+   "label": "Energy bill help (LIHEAP) – CSET Energy Bill Help",
+   "web": "www.cset.org/energy-assistance",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-22",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c253",
+   "county": "Tulare",
+   "need": "Utilities",
+   "name": "Southern California Edison CARE and FERA Discounts",
+   "phone": "800-798-5723",
+   "medi": "No",
+   "summary": "If Southern California Edison is your electric company, call 800-798-5723 or apply online for a monthly discount on your bill if your income is limited. No extra paperwork is needed to apply. If PG&E is your electric company, see PG&E bill discounts under Help anywhere in California.",
+   "links": [
+    "Apply online: https://www.sce.com/carefera"
+   ],
+   "source": "sce.com CARE/FERA pages",
+   "label": "Utility bill discount – Southern California Edison CARE and FERA Discounts",
+   "who": "Income-based; SCE customers",
+   "how": "Patient applies online or by phone. Also screen for LIHEAP (county agency) and Medical Baseline.",
+   "zcodes": "Z59.861 Financial insecurity, difficulty paying for utilities; Z59.12 Inadequate housing utilities",
+   "web": "www.sce.com/carefera",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-22",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c254",
+   "county": "Tulare",
+   "need": "Behavioral health",
+   "name": "Tulare County Behavioral Health",
+   "phone": "800-320-1616",
+   "medi": "Ongoing specialty MH: Yes. Crisis: No",
+   "summary": "Call 800-320-1616, any time, to talk with someone who can connect you to counseling or mental health care. Help is available in English and Spanish. If you have Medicare, your doctor can also refer you to a counselor.",
+   "links": [
+    "Tulare County Behavioral Health: https://tchhsa.org/eng/mental-health/",
+    "988 Lifeline: https://988lifeline.org"
+   ],
+   "source": "tchhsa.org 24-Hour Crisis and Access Line page",
+   "who": "County specialty mental health is a Medi-Cal benefit; crisis response is open to all",
+   "how": "Medicare/commercial patients: use for crisis only and route ongoing care via MD/plan BH benefit. Imminent risk: 988 or 911. Routine positive mood screens go to AI-CBT, not here.",
+   "zcodes": "N/A: not an SDOH Z-code (clinical diagnosis applies)",
+   "label": "Mental health access & crisis line – Tulare County Behavioral Health",
+   "summaryByMedi": {
+    "yes": "If you have Medi-Cal, call 800-320-1616 to get connected to county mental health care, like counseling.",
+    "no": "For ongoing counseling, ask your doctor for a referral or call the number on your health plan card. If you are ever in crisis, you can call or text 988 anytime.",
+    "unsure": "If you have Medi-Cal, call 800-320-1616 to get connected to county mental health care. If you have Medicare or other insurance, ask your doctor for a referral or call the number on your plan card."
+   },
+   "web": "tchhsa.org/eng/mental-health",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-22",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c255",
+   "county": "Tulare",
+   "need": "Housing & legal",
+   "name": "211 Tulare County",
+   "phone": "2-1-1 or 800-283-9323, or text your ZIP code to 898211",
+   "medi": "No",
+   "summary": "Call 2-1-1 or 800-283-9323, or text your ZIP code to 898211, to get connected with local help for housing, utility bills, food and more.",
+   "links": [
+    "211 Tulare County: https://www.211tularecounty.org"
+   ],
+   "source": "United Way of Tulare County 211 page",
+   "who": "Anyone",
+   "how": "Patient calls for housing, shelter, utility and food referrals.",
+   "zcodes": "Z59.811 Housing instability, housed, with risk of homelessness; Z59.0- Homelessness; Z59.2 Discord with neighbors, lodgers and landlord; Z65.3 Problems related to other legal circumstances",
+   "label": "2-1-1 (housing, utility and food help) – 211 Tulare County",
+   "web": "www.211tularecounty.org",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-22",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c256",
+   "county": "Tulare",
+   "need": "Housing & legal",
+   "name": "Central California Legal Services",
+   "phone": "800-675-8001",
+   "medi": "No",
+   "summary": "Call the Legal Advice Line at 800-675-8001 for free legal help if your income is limited or you are 60 or older, including help with housing, benefits and wills or powers of attorney.",
+   "links": [
+    "Central California Legal Services: https://centralcallegal.org"
+   ],
+   "source": "centralcallegal.org; WomensLaw Tulare listing",
+   "label": "Free legal help – Central California Legal Services",
+   "who": "Low-income residents; ask about senior and health-coverage help",
+   "how": "Patient calls for housing/eviction, public benefits and health coverage problems.",
+   "zcodes": "Z59.811 Housing instability, housed, with risk of homelessness; Z65.3 Problems related to other legal circumstances",
+   "web": "centralcallegal.org",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-22",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c257",
+   "county": "Tuolumne",
+   "need": "Aging & caregiver info (AAA)",
+   "name": "Area 12 Agency on Aging",
+   "phone": "209-532-6272",
+   "medi": "No",
+   "summary": "Call 209-532-6272 and tell them what would be most helpful to you. They can help you find local services like meals delivered to your home, rides, help at home, Medicare counseling, and support for family caregivers.",
+   "links": [
+    "Find local services for older adults: https://aging.ca.gov/Find_Services_in_My_County/My_County/?cc=TUO"
+   ],
+   "source": "CA Dept of Aging, Find Services in My County (Tuolumne): Area 12 Agency on Aging, 19074 Standard Rd, Sonora",
+   "who": "Adults 60+ and family caregivers; any insurance",
+   "how": "Patient/caregiver calls, or SW 3-way warm call. Ask about home-delivered meals, family caregiver support, transportation programs, HICAP.",
+   "zcodes": "Z74.2 Need for assistance at home and no other household member able to render care; Z60.2 Problems related to living alone",
+   "label": "Senior information & assistance – Area 12 Agency on Aging",
+   "web": "aging.ca.gov/Find_Services_in_My_County/My_County/?cc=TUO",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c258",
+   "county": "Tuolumne",
+   "need": "Food",
+   "name": "ATCAA Food Bank",
+   "phone": "209-984-3960",
+   "medi": "No",
+   "summary": "Call the ATCAA Food Bank at 209-984-3960 (press 101) to find free groceries and food pantries near you in Tuolumne County, with days and times. They can also help you apply for CalFresh, which gives you money each month for groceries.",
+   "links": [
+    "ATCAA Food Bank: https://www.atcaa.org/food-bank",
+    "Apply for CalFresh online (BenefitsCal): https://benefitscal.com"
+   ],
+   "source": "Columbia College basic needs page; myMotherLode ATCAA Food Bank listing (209-984-3960 press 101)",
+   "who": "Open to all; senior food box (CSFP) is 60+ and income-based",
+   "how": "Give number; patient calls for nearest pantry, senior box or delivery options. Pair with CalFresh screen (see Statewide) and Nutritionist.",
+   "zcodes": "Z59.41 Food insecurity; Z59.48 Other specified lack of adequate food",
+   "label": "Food bank / pantry – ATCAA Food Bank",
+   "web": "www.atcaa.org/food-bank",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c259",
+   "county": "Tuolumne",
+   "need": "Food",
+   "name": "Meals on Wheels (Sierra Senior Providers)",
+   "phone": "209-533-2622",
+   "medi": "No",
+   "summary": "Call Sierra Senior Providers at 209-533-2622 to ask about Meals on Wheels. They deliver meals to people 60 and older in Tuolumne County who are homebound or can't easily shop or cook. Meals are based on need, not income.",
+   "links": [
+    "Sierra Senior Providers: https://sierraseniorproviders.com"
+   ],
+   "source": "Tuolumne County Chamber nonprofit listing (209-533-2622, 540 Greenley Rd, Sonora); myMotherLode reporting on program eligibility",
+   "who": "Homebound adults 60+ who can't shop or cook for themselves (spouse may also qualify)",
+   "how": "Patient or caregiver calls to register; an assessment is usually required before meals start.",
+   "zcodes": "Z59.41 Food insecurity; Z59.48 Other specified lack of adequate food",
+   "label": "Home-delivered meals – Meals on Wheels (Sierra Senior Providers)",
+   "web": "sierraseniorproviders.com",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c260",
+   "county": "Tuolumne",
+   "need": "Transportation",
+   "name": "Tuolumne County Transit Dial-A-Ride",
+   "phone": "209-532-0404; Groveland 209-962-4098",
+   "medi": "No",
+   "summary": "Call 209-532-0404 (Groveland area: 209-962-4098) to book a ride at least one day ahead. Dial-A-Ride picks you up at the curb and is open to people 55 and older and people with disabilities, and to anyone in some areas. There is no Sunday service.",
+   "links": [
+    "Tuolumne County Transit: https://www.tuolumnecountytransit.com"
+   ],
+   "source": "Tuolumne County Transit rider's guide (county DocumentCenter 996); Columbia College transportation page",
+   "who": "Older adults and people with disabilities (see eligibility in the patient text); any insurance",
+   "how": "Check MA plan transportation benefit first. Patient (or SW on 3-way) calls to book; book at least a day ahead.",
+   "zcodes": "Z59.82 Transportation insecurity",
+   "label": "Dial-a-ride / paratransit – Tuolumne County Transit Dial-A-Ride",
+   "web": "www.tuolumnecountytransit.com",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c261",
+   "county": "Tuolumne",
+   "need": "Transportation",
+   "name": "Medi-Cal Rides to Medical Appointments",
+   "phone": "Ride scheduling: Anthem Blue Cross 877-931-4755; Health Net 855-253-6863. Member services: Anthem Blue Cross 800-407-4627; Health Net 800-675-6110",
+   "medi": "Yes",
+   "summary": "If you have Medi-Cal, your health plan gives free rides to covered medical appointments, including picking up prescriptions. Call as early as you can (most plans ask for 3 to 5 business days' notice). To schedule a ride, call your plan's ride line: Anthem Blue Cross 877-931-4755; Health Net 855-253-6863. For other plans, call the member services number on your plan card and ask for a ride.",
+   "links": [
+    "Medi-Cal rides: https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
+   ],
+   "source": "DHCS Medi-Cal plan contact list by county (Tuolumne: Anthem Blue Cross, Health Net); ride lines as in the Amador record",
+   "label": "Medi-Cal rides to medical appointments (NEMT/NMT) – patient's Medi-Cal plan",
+   "who": "Medi-Cal members going to Medi-Cal-covered appointments. Ask the plan to confirm the visit (e.g., cardiac rehab) and the ride are covered.",
+   "how": "Use the plan's ride scheduling line, not member services. Anthem rides Mon–Fri 7–7, 5 business days' notice (7 for new riders); Health Net (ModivCare) Mon–Fri 7–7; Molina (American Logistics) 24/7, 3 business days. NEMT (wheelchair or litter van) needs a provider-signed PCS form. Medicare-only patients: check MA plan transportation benefit instead.",
+   "web": "www.dhcs.ca.gov/services/medi-cal-resources/transportation-services",
+   "notes": "Plans serving this county per DHCS (Apr 2026). Numbers are general member services; plans may route rides to a separate transportation line.",
+   "flag": "Ride numbers confirmed for Anthem, Health Net and Molina. Other plans show their member services line.",
+   "zcodes": "Z59.82 Transportation insecurity",
+   "verified": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c262",
+   "county": "Tuolumne",
+   "need": "Caregiver (strain, lack of support)",
+   "name": "Valley Caregiver Resource Center",
+   "phone": "559-224-9154; toll-free 800-541-8614",
+   "medi": "No",
+   "summary": "Your caregiver can call 559-224-9154 (toll-free 800-541-8614) to set up a free consultation. They offer free support for family members who help care for you, including counseling, support groups, training and short breaks (respite).",
+   "links": [
+    "Valley Caregiver Resource Center: https://www.valleycrc.org",
+    "California Caregiver Resource Centers: https://www.caregivercalifornia.org"
+   ],
+   "source": "DHCS Caregiver Resource Centers list (Valley CRC serves Tuolumne); phone as in the Tulare record",
+   "who": "Unpaid family caregivers of adults with chronic or disabling conditions (e.g., dementia, stroke)",
+   "how": "Caregiver self-refers by phone; free consultation, respite, support groups, training.",
+   "zcodes": "Z63.6 Dependent relative needing care at home; Z74.2 Need for assistance at home and no other household member able to render care",
+   "label": "Caregiver support & respite – Valley Caregiver Resource Center",
+   "web": "www.valleycrc.org",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c263",
+   "county": "Tuolumne",
+   "need": "Caregiver (strain, lack of support)",
+   "name": "Tuolumne County In-Home Supportive Services (IHSS)",
+   "phone": "209-533-5711",
+   "medi": "Yes",
+   "summary": "Call 209-533-5711 to apply. In-Home Supportive Services (IHSS) can pay for a caregiver to help you at home with bathing, meals, housekeeping and errands. A county social worker will visit your home to see what help you need. A family member can become your paid caregiver after you're approved and they enroll as a provider. Your doctor will need to fill out a health form.",
+   "links": [
+    "Tuolumne County IHSS: https://tuolumnecounty.ca.gov/280/In-Home-Supportive-Services",
+    "IHSS application (SOC 295): https://www.cdss.ca.gov/cdssweb/entres/forms/English/SOC295.pdf",
+    "Doctor's form (SOC 873): https://www.cdss.ca.gov/cdssweb/entres/forms/English/SOC873.pdf"
+   ],
+   "source": "Tuolumne County IHSS page (apply: 209-533-5711)",
+   "who": "Medi-Cal enrollees who need help to stay safely at home",
+   "how": "Patient applies with county IHSS (phone or SOC 295). Requires health care certification (SOC 873) from a licensed provider. Not Medi-Cal? Refer to AAA instead.",
+   "zcodes": "Z63.6 Dependent relative needing care at home; Z74.2 Need for assistance at home and no other household member able to render care",
+   "label": "In-home help for Medi-Cal members (IHSS) – Tuolumne County In-Home Supportive Services (IHSS)",
+   "web": "tuolumnecounty.ca.gov/280/In-Home-Supportive-Services",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c264",
+   "county": "Tuolumne",
+   "need": "Utilities",
+   "name": "ATCAA Energy Bill Help",
+   "phone": "209-533-1397",
+   "medi": "No",
+   "summary": "Call ATCAA's Sonora office at 209-533-1397 and ask for the energy program to apply for help paying your gas, electric or propane bill if your income is limited. Have a recent utility bill, proof of income and a photo ID ready.",
+   "links": [
+    "Energy bill help: https://www.csd.ca.gov/Pages/Assistance-PayingMyEnergyBills.aspx",
+    "PG&E CARE/FERA application (PDF): https://www.pge.com/assets/pge/localized/en/docs/account/billing-and-assistance/care-fera-application.pdf",
+    "PG&E Medical Baseline: https://www.pge.com/medicalbaseline"
+   ],
+   "source": "ATCAA HEAP application (Tuolumne office 427 N Hwy 49, Sonora); myMotherLode listing (Sonora 209-533-1397, energy ext. 232/250)",
+   "flag": "Sonora office number from secondary listings; confirm energy intake line by phone.",
+   "who": "Income-based (federal LIHEAP guidelines); any insurance",
+   "how": "Patient calls to apply; have recent utility bill, income proof and ID ready. Also screen for PG&E CARE/FERA and Medical Baseline (Statewide).",
+   "zcodes": "Z59.861 Financial insecurity, difficulty paying for utilities; Z59.12 Inadequate housing utilities",
+   "label": "Energy bill help (LIHEAP) – ATCAA Energy Bill Help",
+   "web": "www.csd.ca.gov/Pages/Assistance-PayingMyEnergyBills.aspx",
+   "notes": null,
+   "verified": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c265",
+   "county": "Tuolumne",
+   "need": "Behavioral health",
+   "name": "Tuolumne County Behavioral Health",
+   "phone": "209-533-6245; 24/7 line 209-533-7000 or 800-630-1130",
+   "medi": "Ongoing specialty MH: Yes. Crisis: No",
+   "summary": "Call 209-533-6245 (weekdays) to talk with someone who can connect you to counseling or mental health care. If you are having a hard time and need to talk now, call 209-533-7000 or 800-630-1130, any time, day or night. If you have Medicare, your doctor can also refer you to a counselor.",
+   "links": [
+    "Tuolumne County Behavioral Health: https://tuolumnecounty.ca.gov/220/Behavioral-Health",
+    "988 Lifeline: https://988lifeline.org"
+   ],
+   "source": "Tuolumne County Behavioral Health brochures and FAQ (209-533-6245; crisis 209-533-7000 / 800-630-1130)",
+   "who": "County specialty mental health is a Medi-Cal benefit; crisis response is open to all",
+   "how": "Medicare/commercial patients: use for crisis only and route ongoing care via MD/plan BH benefit. Imminent risk: 988 or 911. Routine positive mood screens go to AI-CBT, not here.",
+   "zcodes": "N/A: not an SDOH Z-code (clinical diagnosis applies)",
+   "label": "Mental health access & crisis line – Tuolumne County Behavioral Health",
+   "summaryByMedi": {
+    "yes": "If you have Medi-Cal, call 209-533-6245 to get connected to county mental health care, like counseling.",
+    "no": "For ongoing counseling, ask your doctor for a referral or call the number on your health plan card. If you are ever in crisis, you can call or text 988 anytime.",
+    "unsure": "If you have Medi-Cal, call 209-533-6245 to get connected to county mental health care. If you have Medicare or other insurance, ask your doctor for a referral or call the number on your plan card."
+   },
+   "web": "tuolumnecounty.ca.gov/220/Behavioral-Health",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c266",
+   "county": "Tuolumne",
+   "need": "Housing & legal",
+   "name": "211 Tuolumne County",
+   "phone": "2-1-1",
+   "medi": "No",
+   "summary": "Dial 2-1-1 to talk with someone who can help you find local services, including housing, food, rides and help paying bills.",
+   "links": [
+    "211 Tuolumne: https://211tuolumne.com"
+   ],
+   "source": "CPUC Resolution T-17811 (Tuolumne County Public Health is the 2-1-1 provider); CalCTRA 211 directory",
+   "who": "Anyone",
+   "how": "Patient calls for housing, shelter, utility and food referrals.",
+   "zcodes": "Z59.811 Housing instability, housed, with risk of homelessness; Z59.0- Homelessness; Z59.2 Discord with neighbors, lodgers and landlord; Z65.3 Problems related to other legal circumstances",
+   "label": "2-1-1 (housing, utility and food help) – 211 Tuolumne County",
+   "web": "211tuolumne.com",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "c267",
+   "county": "Tuolumne",
+   "need": "Housing & legal",
+   "name": "Central California Legal Services",
+   "phone": "800-675-8001",
+   "medi": "No",
+   "summary": "Call 800-675-8001 for free legal help if your income is limited, including problems with housing, public benefits and health coverage.",
+   "links": [
+    "Central California Legal Services: https://www.centralcallegal.org"
+   ],
+   "source": "CA Office of the Patient Advocate, Tuolumne resources (Health Consumer Center: CCLS 800-675-8001)",
+   "label": "Free legal help – Central California Legal Services",
+   "who": "Low-income residents; ask about senior and health-coverage help",
+   "how": "Patient calls for housing/eviction, public benefits and health coverage problems.",
+   "zcodes": "Z59.811 Housing instability, housed, with risk of homelessness; Z65.3 Problems related to other legal circumstances",
+   "web": "www.centralcallegal.org",
+   "notes": null,
+   "flag": null,
+   "verified": "2026-12-29",
+   "updated": "2026-12-29"
   }
  ],
  "state": [
@@ -6129,16 +6875,17 @@
    "name": "Eldercare Locator",
    "phone": "800-677-1116",
    "medi": "No",
-   "who": "Older adults or families outside California; long-distance caregivers",
+   "who": "Older adults and families anywhere in the US; especially helpful when a family member lives in another state, and for long-distance caregivers",
    "how": "Finds the Area Agency on Aging in any US county.",
-   "flag": "Not yet re-confirmed with the agency.",
    "ql": "Aging & caregiver info (AAA)",
    "links": [
     "https://eldercare.acl.gov"
    ],
    "summary": "Call 800-677-1116 to find senior services anywhere in the U.S. This is especially helpful if a parent or family member lives in another state.",
    "zcodes": "Z74.2 Need for assistance at home and no other household member able to render care; Z60.2 Problems related to living alone",
-   "updated": "2026-11-22"
+   "updated": "2026-12-29",
+   "source": "eldercare.acl.gov (1-800-677-1116, call or text), checked 2026-12-29",
+   "verified": "2026-12-29"
   },
   {
    "id": "s30",
