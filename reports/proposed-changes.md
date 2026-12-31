@@ -2,6 +2,61 @@
 
 Nothing in this file is on the live site. Each item is applied only after Catherine confirms it.
 
+## 2026-12-31 (Triple Check)
+
+Checked: 295 resources on the site (27 counties plus 20 statewide; Monterey, Tuolumne and Colusa went live Dec 29), about 330 distinct phone numbers and 230 site links. Data check (scripts/check_data.py): no problems. Link check (reports branch, 2026-12-31): 3 broken, 1 moved, 7 check-by-hand; all resolved below. Staff app (SDOHresources data/resources.json): identical to data/sdoh_resources.json, so no staff-app updates to copy.
+
+None of the earlier items has been applied (main unchanged since 0ffd155). Items 1-85 still hold, with these updates.
+
+### Updates to Earlier Items
+- **Item 1 (Kaiser):** done already; no ride entry shows Kaiser.
+- **Item 9 (Ceres extensions, c64/c183):** still on hold. Two checks today disagree: one found "Ext. 201" on ceresproject.org/get-meals/for-your-patient, the other found "Ext 2 English, Ext 1 Spanish" on ceresproject.org/contact and the referral form. Needs a phone call.
+- **Item 34 (Solano c173 ext. 1):** withdrawn (as on 12-27).
+- **Item 38 (San Joaquin c122):** keep the interview wording; drop "21 days" only because RTD states no timeframe (the "30 days" in the Oct 2026 guide is for visitors).
+- **Item 56 (IHSS link):** optional; the old link still loads.
+- **Item 56 (Mom's Meals link):** withdrawn; the link loads directly.
+- **Item 60 (s14 LifeLine):** keep both ways to apply: "Apply online at californialifeline.com, or through a LifeLine phone company, for a discount on home or cell phone service if your income is limited or you get benefits like Medi-Cal or CalFresh. For help, call the LifeLine Call Center at 866-272-0357." Sources: cpuc.ca.gov LifeLine page; CPUC LifeLine one-sheet 05/2026.
+- **Item 63 (Nevada c75):** withdrawn. The county page now says applications come from either Nevada County Now 530-271-7433 or the Transit Office 530-477-0103 (nevadacountyca.gov/2262; ADA application DocumentCenter/View/54840).
+- **Item 79 (Santa Clara c150):** keep the documents wording but drop "apply online at caliheapapply.com" (Sacred Heart says call 877-278-6455 or email; sacredheartcs.org/energy-service-faq; sacredheartcs.org/utility-assistance).
+- **Item 80 (Sutter/Yuba c195/c211):** "Monday to Friday" only; the 7:30-4:30 hours are no longer shown (communityresourceproject.org/Services/Utility-Assistance).
+- **Resolved, no change needed:** s22 CSD hours (csd.ca.gov Language-Resources page); s12 CARE 866-743-2273 (cpuc.ca.gov/care; PG&E CARE/FERA application Rev. 6.26); Sacramento c216 916-551-2140 and 800-222-1753 (saccourt.ca.gov/ud/resources.aspx; agencyonaging.specialdistrict.org/sacramento-county; solanocounty.com seniors page); Monterey c238 831-758-6325 (mowsalinas.org/contact plus county AAA page); Santa Barbara c145 805-681-4550 (CWDA IHSS list plus county); Del Norte c31 no extension (frcredwoods.org); Lake c51 707-463-0303 (nces.org); Tuolumne links /220 Behavioral Health and /280 IHSS are correct; mst.org loads (the 520 was temporary); Monterey AAA long link loads.
+
+### New Proposed Changes (nothing applied)
+86. **URGENT Colusa c277 211:** dialing 2-1-1 does not work in Colusa yet (disasters only). Phone "2-1-1" -> "Text your ZIP code to 898211". Summary -> "In Colusa County, dialing 2-1-1 works only during disasters for now. To find local help with housing, food, rides or paying bills, text your ZIP code to 898211, or search online at helpcentral.org." Add link https://www.helpcentral.org. Sources: https://211colusacounty.org/ ("211 Service is Not Available... coming to Colusa County"); https://www.helpcentral.org/ ; https://www.cpuc.ca.gov/industries-and-topics/internet-and-phone/211-information-services/2-1-1-counties-in-the-north-state ("during disasters only").
+87. **Colusa c271 Transit:** "Medical rides must be for appointments before 1 pm." -> "Call by 2 pm the day before to book a medical ride. These rides depend on grant money and may stop if the money runs out." Replace broken link /440/Out-of-County-Medical-Trips (404) with https://www.countyofcolusaca.gov/433/Transit-Information. Sources: countyofcolusaca.gov/433/Transit-Information; countyofcolusaca.gov/DocumentCenter/View/253 (Transit Policies).
+88. **Colusa c272 Medi-Cal rides:** Partnership is Colusa's only plan. Summary -> "If you have Medi-Cal, your health plan (Partnership) gives free rides to covered medical appointments, including picking up prescriptions. Call at least 5 days before your appointment. To schedule a ride, call 866-828-2303 (Monday to Friday, 7 am to 7 pm). For other questions, call Partnership Member Services at 800-863-4155." Sources: dhcs.ca.gov Colusa County plan directory; Partnership TransportationBenefitsFlyer.pdf (Apr 2026).
+89. **Del Norte c33 energy help (number change):** 707-464-3069 (Senior Center general line) -> 707-464-9013 (Energy Assistance line). Summary: "Call the Del Norte Senior Center's energy help line at 707-464-9013 to apply for help paying your electric or heating bill if your income is limited. Have copies of your utility bills, proof of income and ID for everyone in your home ready." Sources: delnorteseniorcenter.org/contact-us.html; pacificpower.net California LIHEAP/weatherization page.
+90. **Tuolumne c260 Dial-A-Ride:** "55 and older... and to anyone in some areas" -> "Call Tuolumne County Transit at 209-532-0404 to book a ride at least one day ahead. Dial-A-Ride picks you up at the curb. On weekdays it is for people 60 and older and people with disabilities. On Saturdays anyone can ride if there is room. There is no Sunday service." Groveland 209-962-4098 moves to Could Not Confirm (only in an undated guide). Sources: tuolumnecountytransit.com/dial-a-ride; tuolumnecountytransit.com/transportationresources.
+91. **Tuolumne c264 ATCAA energy (number change):** "209-533-1397" -> "209-533-1397, ext. 232 or 287". Summary: "Call ATCAA's Sonora office at 209-533-1397, ext. 232 or 287, to apply for help paying your PG&E or propane bill if your income is limited. You can also apply online at caliheapapply.com. Help depends on available funding, so call early." Sources: atcaa.org/energy; atcaa.org/utility-bill-assistance.
+92. **Tuolumne c261 Medi-Cal rides:** "most plans ask for 3 to 5 business days' notice" -> "many plans ask for 5 business days' notice, or more for your first ride" (same as item 35). Sources: mss.anthem.com Medi-Cal transportation page; dhcs.ca.gov Tuolumne plan directory.
+93. **Tuolumne c258 ATCAA Food Bank:** remove "(press 101)" (not on atcaa.org/food-bank or atcaa.org/contact-us).
+94. **Monterey c241 Del Mar (number order):** phone "831-459-6639" -> "800-624-8304 (or 831-459-6639)"; summary leads with 800-624-8304, same as item 74 for Santa Cruz. Sources: delmarcaregiver.org/contact; caregiver.org CRC list.
+95. **Monterey c239 MST RIDES link:** https://mst.org -> https://mst.org/mobility/ada-paratransit-rides/ (mst.org home page and mst.org/mobility link to it).
+96. **Tulare c254 Behavioral Health link:** https://tchhsa.org/eng/mental-health/ -> https://tchhsa.org/eng/behavioral-health (same 800-320-1616). Sources: that page; tchhsa.org/eng/behavioral-health/consumer-family-resources.
+97. **Tulare c245 AAA (optional, number change):** 559-624-8000 is the county HHSA general line. -> "559-623-0199; toll-free 800-321-2462" (Mon-Thu 8-5, Fri 8-12). Sources: tchhsa.org/eng/human-services/senior-information-assistance; opa.ca.gov resources_tulare. (aging.ca.gov still lists 559-624-8000.)
+98. **El Dorado c221 Senior Nutrition:** "...if shopping or cooking is hard for you." -> "...for adults 60 and older who have a health condition or disability that makes it hard to leave home. Staff will talk with you to see if you qualify." Sources: county Senior Nutrition Services page; county community assistance brochure.
+99. **San Francisco c104 SF-Peninsula Energy Services (with item 40):** drop "ext. 402". Summary: "Call San Francisco-Peninsula Energy Services at 415-416-6660, or apply online at caliheapapply.com, for help paying your gas or electric bill if your income is limited. Money for this program is limited this year, so apply early." Sources: sfpes.org; sfpes.org/limitedfunding.
+100. **San Francisco c110 caregiver support:** "Your caregiver can call Family Caregiver Alliance at 415-434-3388, or Disability and Aging Services at 415-355-6700. They offer counseling, training and short breaks (respite) for family members who help care for you." Sources: sfhsa.org family-caregiver-support-program; caregiver.org/bay-area-caregiver-resource-center.
+101. **Alameda c4 East Bay Paratransit (optional):** "Call 510-287-5000 and press 5 to ask for an application." Sources: eastbayparatransit.org/?p=320; actransit.org/paratransit.
+102. **Marin c58 (with item 76):** "choose Travel Navigators" -> "press 1 for a Travel Navigator". Sources: Marin Access Call Center Options PDF (March 2026); marintransit.gov/marin-access-enrollment-process.
+103. **Links:** Sonoma MSSP -> https://sonomacounty.gov/health-and-human-services/human-services/older-adults-people-with-disabilities/care-management-for-seniors/multipurpose-senior-services-program (confirmed; same as item 54). Tulare CSET -> https://www.cset.org/energy-services (item 53).
+104. **Staff app only (not shown to patients):** Lake c51 / Sonoma c178 web field northcoastenergyservices.com is now an unrelated blog. Change to https://nces.org (nces.org; fortbraggca.gov HEAP page).
+
+### Could Not Confirm (check by phone or by hand)
+- Ceres c64/c183 extensions (sources disagree today).
+- Tuolumne c260 Groveland 209-962-4098; c259 "based on need, not income".
+- Tulare c245 559-624-8000 as an aging line (see item 97).
+- Merced c71 IHSS 209-354-2561 vs 209-385-3105; Merced c68 Utility Assistance 209-723-3201 (one source).
+- Yolo c203 / Solano c170 NCES local numbers (530-669-5700, 707-422-3200).
+- Solano c230 Meals on Wheels 707-425-0638 (one source; older county pages say 707-426-3079).
+- Project GO apply line 888-524-5705 (press 1 Placer c84, press 2 Nevada c76), one source.
+- Santa Barbara c228 805-683-1565 (agency site would not open); c141 Easy Lift items.
+- Lake c48 Clear Lake Gleaners 707-263-8082 (one source); Del Norte c30 local A1AA line.
+- Monterey c239 hours for 1-888-MST-BUS1.
+- SF c115 Rebuilding Together funding ends today (Dec 31, 2026): recheck in January. El Dorado c42 2027 HEAP opening: recheck in January.
+- s21 "ask your doctor for a referral"; s31 caregivercalifornia.org link would not open.
+- Carried over: "help you apply for CalFresh" and "photo ID" wording not stated by several agencies.
+
 ## 2026-12-29 (Triple Check)
 
 Checked: 274 resources (265 on the site in 24 counties plus statewide, and the 9 Monterey resources waiting in the staff app), about 220 distinct phone numbers and 202 site links. Data check (scripts/check_data.py): no problems. Link check (reports branch, 2026-12-29): 200 of 202 links are fine. CSET is still broken (item 53) and Sonoma MSSP has still moved (item 54). Tulare Behavioral Health and California LifeLine block robots but were confirmed again on official sibling pages (tchhsa.org 24-hour crisis line page; cpuc.ca.gov/LifeLine). Staff app (SDOHresources): no changes since Dec 23, so items 1–3 are unchanged.
