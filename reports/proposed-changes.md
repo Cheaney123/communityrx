@@ -2,6 +2,61 @@
 
 Nothing in this file is on the live site. Each item is applied only after Catherine confirms it.
 
+## 2027-01-01 (Triple Check)
+
+Checked: 295 resources on the site (27 counties plus 20 statewide), about 260 phone numbers confirmed on official sources, and 230 site links. Data check (scripts/check_data.py): no problems. Link check (reports branch, 2027-01-01): 3 broken, 1 moved, 12 check-by-hand (see Links below). Staff app (SDOHresources data/resources.json): identical to data/sdoh_resources.json, so no staff-app updates to copy.
+
+None of the earlier items has been applied (main unchanged since 0ffd155). Items 1-104 still hold, with these updates.
+
+### Updates to Earlier Items
+- **Item 86 (URGENT, Colusa c277 2-1-1):** still holds. 211colusacounty.org today: "211 Service is Not Available... coming to Colusa County"; cpuc.ca.gov North State 2-1-1 page: Colusa "during disasters only".
+- **Item 9 (Ceres extensions, Marin c64 / Sonoma c183): now HOLDS, off hold.** Both agency pages today say "(707) 829-5833 Ext 2 for English, Ext 1 for Spanish" and neither shows Ext. 201: https://www.ceresproject.org/get-meals/for-your-patient ; https://www.ceresproject.org/contact
+- **Item 8 (Marin c59 415-526-7550 -> 415-526-7500): put ON HOLD.** The Marin County Free Library 2025 Community Resource Guide lists 526-7550 as the "CAM LIHEAP Energy Program" line and 526-7500 as the main line, so the current number may be the direct energy line. Call to check.
+- **Item 19 (Solano c169): keep "up to 21 days".** solanomobility.org now says "It can take up to 21 days to receive your welcome packet." Revised text: "Call the Solano ADA Paratransit Eligibility Center at 707-541-7184 (Monday to Friday, 8 to 5) to set up an in-person eligibility visit. It can take up to 21 days to hear back, so apply early. Questions: 800-535-6883." Sources: solanomobility.org/people-with-disabilities/ada-eligibility-program/ ; riovistacity.com/deltabreeze/page/ada-paratransit ; admin.solanocounty.com/depts/rm/public_works/paratransit.asp
+- **Item 80 (Sutter c195 / Yuba c211): the 12-31 update is withdrawn.** The hours "Monday - Friday 7:30 a.m. to 4:30 p.m." are back on communityresourceproject.org/Services/Utility-Assistance, so use the original item 80 wording.
+- **Item 35 (ride notice) for Sacramento c96: keep "3 to 5 business days".** Only Anthem asks for 5 (mss.anthem.com); Molina asks for 3 (molinahealthcare.com transport page); Health Net asks 24-48 hours (Health Net ModivCare flyer). For Partnership counties (Nevada c80, Lake c55, Placer c88, Sonoma/Solano/Del Norte, Colusa) say "at least 5 business days" (partnershiphp.org Benefits page; TransportationBenefitsFlyer.pdf).
+- **Item 49 (El Dorado c42):** do NOT use "expected to open in January 2027". The 2027 HEAP year could not be confirmed open (newest county page copy, Dec 23, says 2026 funds fully committed). Use only "Funds can run out; call 530-621-6150 to ask whether applications are open."
+- **Item 91 (Tuolumne c264 "ext. 232 or 287"): put ON HOLD.** PG&E's COC list shows ext. 250; Columbia College shows "ext. 250 or 232"; atcaa.org could not be opened today.
+- **Item 90 (Tuolumne c260):** could not re-check today (tuolumnecountytransit.com blocked). The county's undated rider guide still says 55 and older. Recheck before applying.
+- **Item 95 (Monterey c239 MST link): ON HOLD.** mst.org returned error 520 all day today (six tries), so patients may not be able to open the current link either. The RIDES brochure PDF on mst.org does load: https://mst.org/wp-content/media/MST_BRO_RIDES_web.pdf (one source; not proposed).
+- **Item 102 (Marin c58 "press 1"): withdrawn.** The March 2026 PDF lists option 1 in the menu but "option 3" in its hours note. Keep item 76's "choose Travel Navigators".
+- **Item 25 (San Mateo c136 PVI):** replaced by new item 106 (PVI serves only central and south county, per the county's 2026 handbook).
+- **Items 53 and 96 (Tulare links):** confirmed. tchhsa.org/eng/behavioral-health shows 800-320-1616 (24/7); CSET's energy page (cset.org/energy-services) shows 844-224-1316.
+- **Item 54/103 (Sonoma MSSP link):** confirmed; the old address redirects to the new one.
+- **Resolved, no change needed:** Yolo c203 530-669-5700 and Solano c170 707-422-3200 (both on nces.org and the NCES 2026 HEAP application); NCES photo ID wording c170/c178 (same application); Solano c230 707-425-0638 (mealsonwheelssolano.org/request-meals; the county pages are the outdated ones); Merced c71 209-385-3105 (countyofmerced.com/1488 now shows only this number; CWDA list); Lake c48 707-263-8082 (cdss.ca.gov food bank providers).
+
+### New Proposed Changes (nothing applied)
+105. **Alameda c9 Medi-Cal rides:** "For other plans, call the member services number on your plan card and ask for a ride: Alliance 877-932-2738." -> "For other questions, call Alameda Alliance Member Services at 877-932-2738 (Monday to Friday, 8 am to 5 pm)." (Kaiser was already removed, so "other plans" no longer fits.) Sources: alamedaalliance.org/contact-us/ ; alamedaalliance.org/wp-content/uploads/Transportation_Handout_v3_HR_EN.pdf
+106. **San Mateo c136 meals (number change, replaces item 25):** "Call 800-675-8437 to sign up..." -> phone "844-868-0938"; summary "Call San Mateo County Aging and Disability Services at 844-868-0938 (24 hours) to find a home-delivered meals program near you. Meals are for older adults who have a hard time shopping or cooking." Sources: aging.ca.gov/Find_Services_in_My_County/My_County/?cc=sm ; smchealth.org/ties (800-675-8437 not listed on either).
+107. **San Mateo c137 rides (number change):** "Call 800-675-8437 to sign up..." -> phone "844-868-0938"; summary "Call San Mateo County Aging and Disability Services at 844-868-0938 (24 hours) to ask about ride programs for older adults near you." Sources: smchealth.org/ties ; aging.ca.gov ?cc=sm.
+108. **Sonoma c231 Meals on Wheels:** "...if shopping or cooking is hard for you." -> "...if you are 60 or older and can't easily leave home because of illness or disability. They will check over the phone whether you qualify." Sources: sonomacounty.gov/health-and-human-services/human-services/older-adults-people-with-disabilities/food/meal-programs ; councilonaging.com/mow-faqs
+109. **Amador c17 Behavioral Health (optional, adds a number):** phone "888-310-6555" -> "209-223-6412; 24/7 line 888-310-6555". Summary: "Call Amador County Behavioral Health at 209-223-6412 (Monday to Friday, 8 to 5) to ask about counseling or mental health care. If you need to talk now, call 888-310-6555, any time, day or night. If you have Medicare, your doctor can also refer you to a counselor." Sources: amadorcounty.gov/services/behavioral-health/mental-health ; opa.ca.gov/FilingComplaints/Resources_Amador/
+110. **El Dorado c38 (optional):** "Call 530-621-6369..." -> "Call 530-621-6369 (toll-free in El Dorado County: 800-510-2020)..." Sources: eldoradocounty.ca.gov Senior-Services page ; county community-assistance brochure (community-assistance-brochure-rev-mp.pdf).
+111. **Sacramento c89 name (optional, same as item 64 for Placer):** "Agency on Aging Area 4 (AAA4)" -> "Aging and Disability Resource Connection (ADRC) of Sacramento County" (same 800-211-4545). Sources: aging.ca.gov ?cc=SAC ; adrc4.specialdistrict.org/adrc-of-sacramento-county
+112. **Del Norte c32 (optional):** add links https://redwoodcoasttransit.org/dial-a-ride/ and "ADA application (PDF): https://redwoodcoasttransit.org/wp-content/uploads/2026/01/RCTA-ADA-Application-7-1-2023.pdf" (both on the agency's site).
+
+### Links (reports branch, 2027-01-01)
+- Broken: mst.org (520, see item 95); countyofcolusaca.gov/440 (404, item 87 replaces it with /433/Transit-Information); cset.org/energy-assistance (404, item 53).
+- Moved: Sonoma MSSP (item 54, confirmed).
+- Check by hand: Tulare Behavioral Health (item 96, confirmed). Not opened by our tools today, so not added to links_confirmed.json: benefitscal.com, californialifeline.com, foodlocator.sfmfoodbank.org, the two Monterey AAA pages, lakecountyca.gov/783, nevadacountyca.gov/1311, sierraseniorproviders.com, tuolumnecounty.ca.gov/220 and /280 (sibling county pages show the same numbers). No browser was available in this run.
+
+### Could Not Confirm (check by phone or by hand)
+- Marin c59 which CAM line is for energy help (526-7550 vs 526-7500).
+- Tuolumne c264 ATCAA extension; c260 age 55 vs 60 and Groveland 209-962-4098; c258 209-984-3960.
+- Yuba c214 IHSS: yuba.gov now says call 877-652-0739 to apply; the site has 530-749-6471.
+- Nevada c74 Feeding the Foothills 916-783-0481 (CDSS lists Food Bank of Nevada County 530-272-3796); c225 Western Nevada 530-446-6853.
+- Health Net ride line 855-253-6863 (c19, c261, c127, c191, c249): Health Net's newest flyer (9/25) says call 800-675-6110 to book rides.
+- El Dorado c42: whether the 2027 HEAP year is open (recheck mid-January).
+- SF c115 Rebuilding Together after Dec 31, 2026 (SF's 2026-27 plan lists CDBG money for it; agency site would not open).
+- Contra Costa c22 855-234-7433 and Way to Go; Alameda c5 Spectrum ext. 245.
+- Merced c68 209-723-4565 (PG&E list shows 209-723-4595).
+- Santa Barbara c142 805-617-2897, c228 805-683-1565 (211 only); c145 805-681-4550 (one source).
+- Monterey c236/c243 King City 831-385-7400; c239 hours.
+- Del Norte c36 IHSS 707-464-3191 (no current county page); Lake c51 707-463-0303; Lake c222 senior center numbers.
+- Tulare c245 559-624-8000 (see item 97).
+- s23 Warm Line second source; s21 "ask your doctor for a referral"; s14 online application at californialifeline.com.
+- Carried over: "help you apply for CalFresh" and "photo ID" wording not stated by several agencies.
+
 ## 2026-12-31 (Triple Check)
 
 Checked: 295 resources on the site (27 counties plus 20 statewide; Monterey, Tuolumne and Colusa went live Dec 29), about 330 distinct phone numbers and 230 site links. Data check (scripts/check_data.py): no problems. Link check (reports branch, 2026-12-31): 3 broken, 1 moved, 7 check-by-hand; all resolved below. Staff app (SDOHresources data/resources.json): identical to data/sdoh_resources.json, so no staff-app updates to copy.
